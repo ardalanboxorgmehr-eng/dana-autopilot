@@ -21203,16 +21203,27 @@
     }
   },
   "_report": {
-    "at": "2026-11-29T04:26:01.811184+00:00",
+    "at": "2026-11-29T04:28:11.084791+00:00",
     "mode": "live",
-    "sent": 2,
-    "failed": 0,
+    "sent": 0,
+    "failed": 2,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": []
+    "failures": [
+      {
+        "post": "n2026-11-28-0600",
+        "user": "akbar.akhavann",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"AlX0_5PIr-5YWXGGRie5TQM\"}}"
+      },
+      {
+        "post": "n2026-11-27-1530",
+        "user": "shahin.13400815",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"ANlspJKPt_ShPsxq-3Tpxmu\"}}"
+      }
+    ]
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26243,19 +26254,22 @@
     "18116595788125065": "n2026-11-28-0600"
   },
   "_health": {
-    "last_sent_at": "2026-11-29T04:26:01.811184+00:00",
-    "at": "2026-11-29T04:26:01.811184+00:00",
+    "last_sent_at": "2026-11-29T04:11:02.023093+00:00",
+    "at": "2026-11-29T04:28:11.084791+00:00",
     "mode": "live",
-    "waiting": {},
-    "waiting_total": 0,
+    "waiting": {
+      "n2026-11-28-0600": 1,
+      "n2026-11-27-1530": 1
+    },
+    "waiting_total": 2,
     "unmatched_posts": [],
     "posts_read": 128,
     "posts_with_rule": 128,
     "problems": [],
     "queue_left": 0,
     "inbox_waiting": 2,
-    "oldest_waiting_at": null,
-    "oldest_waiting_hours": 0.0,
+    "oldest_waiting_at": "2026-11-29T04:15:49+0000",
+    "oldest_waiting_hours": 0.21,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -31652,10 +31666,12 @@
     "17914727355309555": 1,
     "18378302257241703": 1,
     "17994634575119994": 1,
-    "18136286437703108": 1
+    "18136286437703108": 1,
+    "17951307144072066": 1,
+    "18174527329474952": 1
   },
   "_desk": {
-    "at": "2026-11-29T04:26:01.811184+00:00",
+    "at": "2026-11-29T04:28:11.084791+00:00",
     "items": [
       {
         "id": "18103493198435948",
