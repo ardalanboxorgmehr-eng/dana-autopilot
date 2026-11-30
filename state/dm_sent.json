@@ -21203,16 +21203,37 @@
     }
   },
   "_report": {
-    "at": "2026-11-30T17:19:55.282692+00:00",
+    "at": "2026-11-30T17:21:36.602625+00:00",
     "mode": "live",
-    "sent": 4,
-    "failed": 0,
-    "skipped": 1,
+    "sent": 1,
+    "failed": 4,
+    "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
-    "queue_replies": 1,
+    "queue_replies": 0,
     "thanks": 0,
-    "failures": []
+    "failures": [
+      {
+        "post": "n2026-11-30-0600",
+        "user": "i_faezehhhh",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"A5XQ9E2ejRNsm7V0e7yWLpO\"}}"
+      },
+      {
+        "post": "n2026-11-30-0600",
+        "user": "dr_saiiddehghan",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"APnxm0GQ4NXuy3amRJEVCrr\"}}"
+      },
+      {
+        "post": "n2026-11-27-1530",
+        "user": "yalda_9390",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"AncDdge-GAbS43ILpYpp7wO\"}}"
+      },
+      {
+        "post": "n2026-11-19-1530",
+        "user": "sara_nabipoor",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"A_DTxXPV5QZHc7EmlFMwZ1B\"}}"
+      }
+    ]
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26253,19 +26274,23 @@
     "17943488508392281": "n2026-11-30-1530"
   },
   "_health": {
-    "last_sent_at": "2026-11-30T17:19:55.282692+00:00",
-    "at": "2026-11-30T17:19:55.282692+00:00",
+    "last_sent_at": "2026-11-30T17:21:36.602625+00:00",
+    "at": "2026-11-30T17:21:36.602625+00:00",
     "mode": "live",
-    "waiting": {},
-    "waiting_total": 0,
+    "waiting": {
+      "n2026-11-30-0600": 1,
+      "n2026-11-27-1530": 1,
+      "n2026-11-19-1530": 1
+    },
+    "waiting_total": 3,
     "unmatched_posts": [],
     "posts_read": 132,
     "posts_with_rule": 132,
     "problems": [],
-    "queue_left": 0,
+    "queue_left": 1,
     "inbox_waiting": 3,
-    "oldest_waiting_at": null,
-    "oldest_waiting_hours": 0.0,
+    "oldest_waiting_at": "2026-11-30T17:08:40+0000",
+    "oldest_waiting_hours": 0.22,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -31800,11 +31825,23 @@
     "18081227903458071": 1,
     "18122896574000187": 1,
     "18133145128875134": 1,
-    "18124601296946675": 1
+    "18124601296946675": 1,
+    "18083747408749325": 1,
+    "18032710862924727": 1,
+    "18114532481270136": 1,
+    "18098167799689898": 1
   },
   "_desk": {
-    "at": "2026-11-30T17:19:55.282692+00:00",
+    "at": "2026-11-30T17:21:36.602625+00:00",
     "items": [
+      {
+        "id": "18148465657606796",
+        "media": "17886067083629381",
+        "rule": "n2026-11-19-1530",
+        "user": "heydariiii1404",
+        "text": "دایرکت",
+        "at": "2026-11-30T17:02:31+0000"
+      },
       {
         "id": "17955885360311986",
         "media": "18017930855731657",
@@ -32854,7 +32891,7 @@
     "18128097274903290": "2026-11-28T08:06:45.390831+00:00",
     "18103493198435948": "2026-11-29T08:13:09.112934+00:00"
   },
-  "_alerted_dm": "2026-11-30T17:19:55.282692+00:00",
+  "_alerted_dm": "2026-11-30T17:21:36.602625+00:00",
   "18135383341710257": {
     "18097620227542206": {
       "user": "farshidjenabi",
@@ -68792,8 +68829,8 @@
     },
     "17933196810186257": {
       "user": "i_faezehhhh",
-      "at": "2026-11-30T17:19:55.282692+00:00",
-      "skipped": "already sent to this person"
+      "at": "2026-11-30T17:21:36.602625+00:00",
+      "c_at": "2026-11-30T17:14:13+0000"
     }
   },
   "17943488508392281": {
