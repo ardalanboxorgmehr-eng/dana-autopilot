@@ -21203,14 +21203,14 @@
     }
   },
   "_report": {
-    "at": "2026-11-30T07:48:55.203685+00:00",
+    "at": "2026-11-30T08:03:55.688345+00:00",
     "mode": "live",
-    "sent": 2,
+    "sent": 1,
     "failed": 0,
-    "skipped": 0,
+    "skipped": 1,
     "inbox_sent": 0,
     "bounce_backlog": 0,
-    "queue_replies": 0,
+    "queue_replies": 11,
     "thanks": 0,
     "failures": []
   },
@@ -26252,8 +26252,8 @@
     "18141123826654389": "n2026-11-30-0600"
   },
   "_health": {
-    "last_sent_at": "2026-11-30T07:48:55.203685+00:00",
-    "at": "2026-11-30T07:48:55.203685+00:00",
+    "last_sent_at": "2026-11-30T08:03:55.688345+00:00",
+    "at": "2026-11-30T08:03:55.688345+00:00",
     "mode": "live",
     "waiting": {},
     "waiting_total": 0,
@@ -31517,6 +31517,61 @@
       "at": "2026-11-29T08:13:09.112934+00:00",
       "kind": "dm",
       "via": "auto"
+    },
+    "18113424107191107": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "kind": "dm",
+      "via": "auto"
+    },
+    "18103493198435948": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "kind": "answer",
+      "via": "desk"
+    },
+    "18131415775852224": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "kind": "answer",
+      "via": "desk"
+    },
+    "17920716753261734": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "kind": "answer",
+      "via": "desk"
+    },
+    "18458292280123517": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "kind": "answer",
+      "via": "desk"
+    },
+    "18364263361217499": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "kind": "answer",
+      "via": "desk"
+    },
+    "18128097274903290": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "kind": "answer",
+      "via": "desk"
+    },
+    "18130516531967734": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "kind": "answer",
+      "via": "desk"
+    },
+    "18148508401598378": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "kind": "answer",
+      "via": "desk"
+    },
+    "18019814603747471": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "kind": "answer",
+      "via": "desk"
+    },
+    "18105427829355000": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "kind": "thanks",
+      "via": "desk"
     }
   },
   "_tries": {
@@ -31681,16 +31736,8 @@
     "18133145128875134": 1
   },
   "_desk": {
-    "at": "2026-11-30T07:48:55.203685+00:00",
+    "at": "2026-11-30T08:03:55.688345+00:00",
     "items": [
-      {
-        "id": "18113424107191107",
-        "media": "17886067083629381",
-        "rule": "n2026-11-19-1530",
-        "user": "alihaji664",
-        "text": "صبط",
-        "at": "2026-11-30T07:44:54+0000"
-      },
       {
         "id": "18103139750664845",
         "media": "17937654318147716",
@@ -31700,60 +31747,12 @@
         "at": "2026-11-30T02:39:41+0000"
       },
       {
-        "id": "18103493198435948",
-        "media": "18128956097304559",
-        "rule": "n2026-11-18-1530",
-        "user": "samar_azami",
-        "text": "خود این notebooklm چطور نصب میشه ؟؟",
-        "at": "2026-11-29T01:31:01+0000"
-      },
-      {
-        "id": "18131415775852224",
-        "media": "18171186823471174",
-        "rule": "n2026-11-27-1530",
-        "user": "drazitasajadian",
-        "text": "۵",
-        "at": "2026-11-28T14:26:25+0000"
-      },
-      {
-        "id": "17920716753261734",
-        "media": "18017930855731657",
-        "rule": "p00",
-        "user": "i.__solina",
-        "text": "6",
-        "at": "2026-11-28T13:47:00+0000"
-      },
-      {
-        "id": "18458292280123517",
-        "media": "18017930855731657",
-        "rule": "p00",
-        "user": "shelllni",
-        "text": "6",
-        "at": "2026-11-28T08:02:24+0000"
-      },
-      {
         "id": "17955885360311986",
         "media": "18017930855731657",
         "rule": "p00",
         "user": "shelllni",
         "text": "۶",
         "at": "2026-11-28T08:01:13+0000"
-      },
-      {
-        "id": "18364263361217499",
-        "media": "18171186823471174",
-        "rule": "n2026-11-27-1530",
-        "user": "farideh_km",
-        "text": "5",
-        "at": "2026-11-27T22:08:57+0000"
-      },
-      {
-        "id": "18128097274903290",
-        "media": "17886067083629381",
-        "rule": "n2026-11-19-1530",
-        "user": "sahellammm",
-        "text": "چرا برای،من جمنای کار نمی کنه؟",
-        "at": "2026-11-27T21:40:12+0000"
       },
       {
         "id": "17931676926426463",
@@ -31770,38 +31769,6 @@
         "user": "behdasht_everything",
         "text": "@ali_160996",
         "at": "2026-11-27T06:24:15+0000"
-      },
-      {
-        "id": "18130516531967734",
-        "media": "17924533371223372",
-        "rule": "n2026-11-07-0600",
-        "user": "himaheravi",
-        "text": "۵",
-        "at": "2026-11-26T22:30:31+0000"
-      },
-      {
-        "id": "18148508401598378",
-        "media": "17886067083629381",
-        "rule": "n2026-11-19-1530",
-        "user": "parimah_zarabadi",
-        "text": "۳۰",
-        "at": "2026-11-26T05:08:11+0000"
-      },
-      {
-        "id": "18019814603747471",
-        "media": "18387011989300991",
-        "rule": "n2026-11-18-0600",
-        "user": "ghahari.mahrokh",
-        "text": "وقتی ایران رو حساب نکرده دیگه به چه درد میخوره بلد باشیم و پرامپت بدیم",
-        "at": "2026-11-26T03:38:19+0000"
-      },
-      {
-        "id": "18105427829355000",
-        "media": "18103880999647606",
-        "rule": "n2026-11-25-1530",
-        "user": "anwar_khatami",
-        "text": "@danestani.ruzz ❤️",
-        "at": "2026-11-25T23:02:17+0000"
       },
       {
         "id": "17919701787482578",
@@ -31917,16 +31884,6 @@
       }
     ],
     "posts": {
-      "18171186823471174": {
-        "rule": "n2026-11-27-1530",
-        "keyword": "مکالمه",
-        "caption": "دیگه برای تمرین انگلیسی منتظر هم‌صحبت نمون."
-      },
-      "18103880999647606": {
-        "rule": "n2026-11-25-1530",
-        "keyword": "خط",
-        "caption": "از جزوه عکس بگیر، متن تایپ‌شده‌ش رو تحویل بگیر"
-      },
       "17937654318147716": {
         "rule": "n2026-11-21-1530",
         "keyword": "حافظه",
@@ -31942,20 +31899,10 @@
         "keyword": "مقاله",
         "caption": "مقاله‌ی ۳۰ صفحه‌ای انگلیسی داری؟ تو ۵ دقیقه بفهم درباره‌ی چیه و کدوم بخشش رو بای"
       },
-      "18387011989300991": {
-        "rule": "n2026-11-18-0600",
-        "keyword": "یادگیری",
-        "caption": "حالت معلم ChatGPT رو دیدی؟ جمنای هم یکی داره که جواب نمی‌ده، یادت می‌ده"
-      },
       "18156292165533423": {
         "rule": "n2026-11-08-0600",
         "keyword": "ریاضی",
         "caption": "رو مسئله‌ی ریاضی گیر کردی؟ عکسش رو بگیر، حل قدم‌به‌قدمش رو ببین"
-      },
-      "17924533371223372": {
-        "rule": "n2026-11-07-0600",
-        "keyword": "معلم",
-        "caption": "خداحافظ معلم خصوصی؟ ChatGPT یه حالت داره که جواب نمی‌ده، یادت می‌ده"
       },
       "18017930855731657": {
         "rule": "p00",
@@ -32943,7 +32890,7 @@
     "18128097274903290": "2026-11-28T08:06:45.390831+00:00",
     "18103493198435948": "2026-11-29T08:13:09.112934+00:00"
   },
-  "_alerted_dm": "2026-11-29T20:32:20.470602+00:00",
+  "_alerted_dm": "2026-11-30T08:03:55.688345+00:00",
   "18135383341710257": {
     "18097620227542206": {
       "user": "farshidjenabi",
@@ -37236,6 +37183,54 @@
     "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDA1MDE2NzI1NDM0NDEwMDozMzExOTkzNjk1MDAyMDEzMzEwNTUwNTMwMTE3NjUxNjYwOAZDZD": {
       "at": "2026-11-24T14:22:19.527490+00:00",
       "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"AutcKqHh7-pJ2t1GIu6CQwu\"}}"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDAyOTU0NDU1MzA4NTQ5MDozMzEyMTQ2NjM4MTM0MzQyNDU4MzIwNDkzNDU4MTc0NzcxMgZDZD": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"AyeWuEaToTaeQajjI-WxExc\"}}"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM3MTM2NzMyNjcxMzc4MDozMzEyMjczNDQ3NjMxMDk0MTcwNjI2NjQ4ODM2MzU0ODY3MgZDZD": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"ADZjJWHEf_Scv7XT7Ca7cgD\"}}"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDAwMjI2ODA3OTAxODc5MzozMzEyNDk5MDcxNjE1MTMzMjQ1NzI1NzYyOTE3NzA4NTk1MgZDZD": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"AKsahIWJd5pkZLiA6D8AoX9\"}}"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTI4MTkzMjU5NjAwMDMxMzozMzEyNDY5MjEyNTgxMjQ0OTU3ODYyNTU0MjY3NDk3MjY3MgZDZD": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"AFE-aWj1fmJMDv5gUD1wmQk\"}}"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY2MzA2OTMzMzY4NDkxODozMzEyNDYzMDA3MjczNzE0MDA0Nzc0MTQ4Nzc1NTAzNDYyNAZDZD": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"APufG4vN5vVVBWB3lI1GqSa\"}}"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MTUyNzg4MzM3MTk5NzQxNDozMzEyNDU3NTg0NDk0MjAxODM5MDE0OTkxNjM2NzI1NzYwMAZDZD": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"AdpKC8Nk5n2w-E-TetfP_4J\"}}"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY0NzQwNTMzODgyNDA5NDozMzEyNjE2ODU4ODcyOTExMjI5MzcyOTY3MDU3NTE2MTM0NAZDZD": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"AmCaXVtyI-k4BjvM5hQRs9z\"}}"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTg3MzE4MDU5NTQ2Mzg4MjozMzEyNjE0ODQ1ODQxNDc1NDA3MjEzMTE5ODE0NjA1MjA5NgZDZD": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"ARzneK-GmDaPix_C2rL6xVU\"}}"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MTUyNzg4MzM3MTk5NzQxNDozMzEyNjA4OTIzMjY4MTI5ODExMTQ0MzYzNzU3MjIwNjU5MgZDZD": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"AH6U0N78TwsAlzdtfzgnQpT\"}}"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM1OTY0NzQ2Nzg3MzI3MjozMzEyNzYxMjUyOTE0OTQwNDA5MTk2Nzc0NDcwNzEzMzQ0MAZDZD": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"ADc7byujmZGJRmNgtIzaupy\"}}"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTMzNTk3NDgzMDE3NTIyMzozMzEyNzU2MjE3NDM4MzQ1MjIzNzI0NDk3MzUzMTAwNDkyOAZDZD": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"ApyKdMxGdHE0U9O00tb2xVQ\"}}"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MjU2NDcwMjM5MTc4MTgyNDozMzEyOTE2NjU3NTQwNDQ2NTAwMTA4MDY1ODA2MTE2NDU0NAZDZD": {
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "failed": "POST /me/messages -> HTTP 403: {\"error\":{\"message\":\"This message is sent outside of allowed window.\",\"type\":\"IGApiException\",\"code\":10,\"error_subcode\":2534022,\"fbtrace_id\":\"A_vRzCquNzqq7bBGaffCwcY\"}}"
     }
   },
   "17909885199538481": {
@@ -37248,7 +37243,7 @@
       "at": "2026-10-15T17:06:26.373641+00:00"
     }
   },
-  "_weekly_push": "2026-W48",
+  "_weekly_push": "2026-W49",
   "18122833360929172": {
     "18107884703247000": {
       "user": "persian.gallery_",
@@ -65950,6 +65945,11 @@
       "user": "mohammad_605878",
       "at": "2026-11-30T06:48:06.393360+00:00",
       "c_at": "2026-11-30T06:38:24+0000"
+    },
+    "18113424107191107": {
+      "user": "alihaji664",
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "via": "desk"
     }
   },
   "18016878020987305": {
@@ -68515,6 +68515,16 @@
       "user": "soheila.dehghan__",
       "at": "2026-11-30T07:48:55.203685+00:00",
       "c_at": "2026-11-30T07:46:28+0000"
+    },
+    "18464495803193868": {
+      "user": "sepideh_tajdari",
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "c_at": "2026-11-30T07:57:00+0000"
+    },
+    "17991617154109119": {
+      "user": "sepideh_tajdari",
+      "at": "2026-11-30T08:03:55.688345+00:00",
+      "skipped": "already sent to this person"
     }
   }
 }
