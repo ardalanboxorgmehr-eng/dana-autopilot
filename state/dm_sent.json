@@ -21203,32 +21203,16 @@
     }
   },
   "_report": {
-    "at": "2026-12-01T14:27:29.988708+00:00",
+    "at": "2026-12-01T14:42:29.868907+00:00",
     "mode": "live",
-    "sent": 0,
-    "failed": 3,
+    "sent": 4,
+    "failed": 0,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": [
-      {
-        "post": "n2026-11-30-1530",
-        "user": "mobina_g.79",
-        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"ACKa5ZTI260G8Tss_bZzqFV\"}}"
-      },
-      {
-        "post": "n2026-11-30-0600",
-        "user": "mahboubeh.farrokhi",
-        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"Ao_iaRXe_-LIF7d_XiIEp0q\"}}"
-      },
-      {
-        "post": "n2026-11-15-1530",
-        "user": "elham_akhtarnma",
-        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"Ais_k_-fTgR1DzcQ5Q3KMN3\"}}"
-      }
-    ]
+    "failures": []
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26283,23 +26267,19 @@
     "17897179299617667": "n2026-12-01-0600"
   },
   "_health": {
-    "last_sent_at": "2026-12-01T14:10:57.454860+00:00",
-    "at": "2026-12-01T14:27:29.988708+00:00",
+    "last_sent_at": "2026-12-01T14:42:29.868907+00:00",
+    "at": "2026-12-01T14:42:29.868907+00:00",
     "mode": "live",
-    "waiting": {
-      "n2026-11-30-1530": 1,
-      "n2026-11-30-0600": 1,
-      "n2026-11-15-1530": 1
-    },
-    "waiting_total": 3,
+    "waiting": {},
+    "waiting_total": 0,
     "unmatched_posts": [],
     "posts_read": 133,
     "posts_with_rule": 133,
     "problems": [],
     "queue_left": 0,
     "inbox_waiting": 0,
-    "oldest_waiting_at": "2026-12-01T14:11:38+0000",
-    "oldest_waiting_hours": 0.26,
+    "oldest_waiting_at": null,
+    "oldest_waiting_hours": 0.0,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -31856,7 +31836,7 @@
     "17925269448241845": 1
   },
   "_desk": {
-    "at": "2026-12-01T14:27:29.988708+00:00",
+    "at": "2026-12-01T14:42:29.868907+00:00",
     "items": [
       {
         "id": "18003486338820726",
@@ -36990,6 +36970,11 @@
       "user": "yousefparsa.lawyer",
       "at": "2026-11-26T17:54:46.781709+00:00",
       "c_at": "2026-11-26T17:56:09+0000"
+    },
+    "18125289308077874": {
+      "user": "q1_dp1",
+      "at": "2026-12-01T14:42:29.868907+00:00",
+      "c_at": "2026-12-01T14:33:31+0000"
     }
   },
   "17949524649057536": {
@@ -67362,6 +67347,11 @@
       "user": "3556samaneh3556",
       "at": "2026-12-01T12:25:57.585773+00:00",
       "c_at": "2026-12-01T12:17:24+0000"
+    },
+    "18132095656889166": {
+      "user": "reza.abbasian",
+      "at": "2026-12-01T14:42:29.868907+00:00",
+      "c_at": "2026-12-01T14:39:25+0000"
     }
   },
   "18130111858893357": {
@@ -69750,6 +69740,16 @@
       "user": "mobina_g.79",
       "at": "2026-12-01T14:25:58.038055+00:00",
       "c_at": "2026-12-01T14:11:38+0000"
+    },
+    "18580116280074461": {
+      "user": "s.omd.301",
+      "at": "2026-12-01T14:42:29.868907+00:00",
+      "c_at": "2026-12-01T14:29:34+0000"
+    },
+    "18172903807475689": {
+      "user": "reza.abbasian",
+      "at": "2026-12-01T14:42:29.868907+00:00",
+      "c_at": "2026-12-01T14:33:11+0000"
     }
   },
   "17897179299617667": {
