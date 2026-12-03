@@ -1,0 +1,19 @@
+name: telegram-test
+# Manual only: sends one test message to the Dana Telegram channel through the bot.
+on:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Send test message
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_TEST: "1"
+        run: |
+          [ -n "$TELEGRAM_BOT_TOKEN" ] || { echo "TELEGRAM_BOT_TOKEN secret is missing"; exit 1; }
+          python scripts/telegram_post.py

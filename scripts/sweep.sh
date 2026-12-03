@@ -20,7 +20,7 @@ alerted=0
 
 record() {
   # Push this sweep's records. Never fatal: the next sweep merges and retries.
-  if [ -z "$(git status --porcelain state/dm_sent.json state/yt_desk.json state/desk_inbox.enc)" ]; then
+  if [ -z "$(git status --porcelain state/dm_sent.json state/yt_desk.json state/desk_inbox.enc state/telegram_sent.json)" ]; then
     echo "no new DMs"
     return 0
   fi
@@ -30,6 +30,7 @@ record() {
   cp state/dm_sent.json /tmp/ours/ 2>/dev/null || true
   cp state/yt_desk.json /tmp/ours/ 2>/dev/null || true
   cp state/desk_inbox.enc /tmp/ours/ 2>/dev/null || true
+  cp state/telegram_sent.json /tmp/ours/ 2>/dev/null || true
   for try in 1 2 3 4 5; do
     git fetch origin "${GITHUB_REF_NAME}" || true
     git reset --hard FETCH_HEAD
@@ -41,6 +42,7 @@ record() {
     git add state/dm_sent.json
     [ -f state/yt_desk.json ] && git add state/yt_desk.json
     [ -f state/desk_inbox.enc ] && git add state/desk_inbox.enc
+    [ -f state/telegram_sent.json ] && git add state/telegram_sent.json
     git commit -m "dm: record sent messages"
     if git push; then
       return 0
@@ -60,6 +62,7 @@ sweep() {
   # about, so the loop keeps going and the job reports the alert at the end.
   [ $rc -eq 1 ] && alerted=1
   python scripts/yt_comments.py || echo "yt_comments failed, carrying on"
+  python scripts/telegram_post.py || echo "telegram_post failed, carrying on"
   record || true
   [ $rc -ge 2 ] && return $rc
   return 0

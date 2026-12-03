@@ -69,10 +69,18 @@ def merge_yt(ours, theirs):
     return out
 
 
+def merge_tg(ours, theirs):
+    """telegram_sent.json: {rule id: record}, a plain union."""
+    out = dict(theirs)
+    out.update(ours)
+    return out
+
+
 def main():
     ours_dir = sys.argv[1]
     changed = []
-    for name, how in (("dm_sent.json", merge_sent), ("yt_desk.json", merge_yt)):
+    for name, how in (("dm_sent.json", merge_sent), ("yt_desk.json", merge_yt),
+                      ("telegram_sent.json", merge_tg)):
         mine = read(os.path.join(ours_dir, name))
         if mine is None:
             continue
