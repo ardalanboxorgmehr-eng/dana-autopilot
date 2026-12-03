@@ -21208,27 +21208,16 @@
     }
   },
   "_report": {
-    "at": "2026-12-03T19:11:28.941166+00:00",
+    "at": "2026-12-03T19:26:28.856080+00:00",
     "mode": "live",
     "sent": 1,
-    "failed": 2,
+    "failed": 0,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": [
-      {
-        "post": "n2026-12-03-1530",
-        "user": "b45m35",
-        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"AsHG4zligXxbiz6MYTF22y_\"}}"
-      },
-      {
-        "post": "n2026-12-03-0600",
-        "user": "katayoungghasemi",
-        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"Axys34y-CtZliESJQSQ5mjM\"}}"
-      }
-    ]
+    "failures": []
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26305,22 +26294,19 @@
     "18028454897867495": "n2026-12-03-1530"
   },
   "_health": {
-    "last_sent_at": "2026-12-03T19:11:28.941166+00:00",
-    "at": "2026-12-03T19:11:28.941166+00:00",
+    "last_sent_at": "2026-12-03T19:26:28.856080+00:00",
+    "at": "2026-12-03T19:26:28.856080+00:00",
     "mode": "live",
-    "waiting": {
-      "n2026-12-03-1530": 1,
-      "n2026-12-03-0600": 1
-    },
-    "waiting_total": 2,
+    "waiting": {},
+    "waiting_total": 0,
     "unmatched_posts": [],
     "posts_read": 137,
     "posts_with_rule": 137,
     "problems": [],
     "queue_left": 0,
     "inbox_waiting": 0,
-    "oldest_waiting_at": "2026-12-03T19:07:25+0000",
-    "oldest_waiting_hours": 0.07,
+    "oldest_waiting_at": null,
+    "oldest_waiting_hours": 0.0,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -31927,7 +31913,7 @@
     "18475202428185146": 1
   },
   "_desk": {
-    "at": "2026-12-03T19:11:28.941166+00:00",
+    "at": "2026-12-03T19:26:28.856080+00:00",
     "items": [
       {
         "id": "18117761483134157",
@@ -71538,6 +71524,11 @@
       "user": "miissqaazal",
       "at": "2026-12-03T11:22:32.014477+00:00",
       "c_at": "2026-12-03T11:12:10+0000"
+    },
+    "18134023223497942": {
+      "user": "hamideh_bn9",
+      "at": "2026-12-03T19:26:28.856080+00:00",
+      "c_at": "2026-12-03T19:17:24+0000"
     }
   },
   "17965301148253084": {
