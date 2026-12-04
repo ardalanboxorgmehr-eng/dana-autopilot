@@ -21208,22 +21208,16 @@
     }
   },
   "_report": {
-    "at": "2026-12-04T21:33:40.450005+00:00",
+    "at": "2026-12-04T21:48:40.454856+00:00",
     "mode": "live",
-    "sent": 0,
-    "failed": 1,
-    "skipped": 0,
+    "sent": 3,
+    "failed": 0,
+    "skipped": 1,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": [
-      {
-        "post": "n2026-11-27-1530",
-        "user": "la.alizad4",
-        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"A29Eu_bKpEw5gsVxmImUVIn\"}}"
-      }
-    ]
+    "failures": []
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26328,21 +26322,19 @@
     "18116015186177073": "n2026-12-04-1530"
   },
   "_health": {
-    "last_sent_at": "2026-12-04T21:17:31.875067+00:00",
-    "at": "2026-12-04T21:33:40.450005+00:00",
+    "last_sent_at": "2026-12-04T21:48:40.454856+00:00",
+    "at": "2026-12-04T21:48:40.454856+00:00",
     "mode": "live",
-    "waiting": {
-      "n2026-11-27-1530": 1
-    },
-    "waiting_total": 1,
+    "waiting": {},
+    "waiting_total": 0,
     "unmatched_posts": [],
     "posts_read": 139,
     "posts_with_rule": 139,
     "problems": [],
     "queue_left": 0,
     "inbox_waiting": 1,
-    "oldest_waiting_at": "2026-12-04T21:22:30+0000",
-    "oldest_waiting_hours": 0.19,
+    "oldest_waiting_at": null,
+    "oldest_waiting_hours": 0.0,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -31953,7 +31945,7 @@
     "18052267688821869": 1
   },
   "_desk": {
-    "at": "2026-12-04T21:33:40.450005+00:00",
+    "at": "2026-12-04T21:48:40.454856+00:00",
     "items": [
       {
         "id": "18185796727428923",
@@ -66625,6 +66617,11 @@
       "user": "rwnkh6226",
       "at": "2026-12-04T21:17:31.875067+00:00",
       "c_at": "2026-12-04T21:15:10+0000"
+    },
+    "18092892305687025": {
+      "user": "andiya_gharaeian",
+      "at": "2026-12-04T21:48:40.454856+00:00",
+      "c_at": "2026-12-04T21:44:48+0000"
     }
   },
   "18016878020987305": {
@@ -71759,6 +71756,16 @@
       "user": "mahdiyeh.aghdam",
       "at": "2026-12-04T21:02:31.846453+00:00",
       "c_at": "2026-12-04T20:53:56+0000"
+    },
+    "18111843508957205": {
+      "user": "rsrs42494",
+      "at": "2026-12-04T21:48:40.454856+00:00",
+      "c_at": "2026-12-04T21:46:24+0000"
+    },
+    "18110863784308946": {
+      "user": "rsrs42494",
+      "at": "2026-12-04T21:48:40.454856+00:00",
+      "skipped": "already sent to this person"
     }
   },
   "18183502786435384": {
@@ -72300,6 +72307,11 @@
       "user": "nasrindadgarr",
       "at": "2026-12-04T21:17:31.875067+00:00",
       "c_at": "2026-12-04T21:05:23+0000"
+    },
+    "17891037675492853": {
+      "user": "shakiba_eidkhani",
+      "at": "2026-12-04T21:48:40.454856+00:00",
+      "c_at": "2026-12-04T21:35:41+0000"
     }
   },
   "18028454897867495": {
