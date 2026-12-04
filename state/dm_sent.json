@@ -21208,22 +21208,16 @@
     }
   },
   "_report": {
-    "at": "2026-12-04T05:44:08.312112+00:00",
+    "at": "2026-12-04T05:59:08.303830+00:00",
     "mode": "live",
-    "sent": 0,
-    "failed": 1,
-    "skipped": 0,
+    "sent": 3,
+    "failed": 0,
+    "skipped": 1,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": [
-      {
-        "post": "n2026-12-03-0600",
-        "user": "mahsa_ah87",
-        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"ARww7W0UFjJRvb-XmUiz1v-\"}}"
-      }
-    ]
+    "failures": []
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26320,21 +26314,19 @@
     "18028454897867495": "n2026-12-03-1530"
   },
   "_health": {
-    "last_sent_at": "2026-12-04T05:27:19.107235+00:00",
-    "at": "2026-12-04T05:44:08.312112+00:00",
+    "last_sent_at": "2026-12-04T05:59:08.303830+00:00",
+    "at": "2026-12-04T05:59:08.303830+00:00",
     "mode": "live",
-    "waiting": {
-      "n2026-12-03-0600": 1
-    },
-    "waiting_total": 1,
+    "waiting": {},
+    "waiting_total": 0,
     "unmatched_posts": [],
     "posts_read": 137,
     "posts_with_rule": 137,
     "problems": [],
     "queue_left": 0,
     "inbox_waiting": 1,
-    "oldest_waiting_at": "2026-12-04T05:39:34+0000",
-    "oldest_waiting_hours": 0.08,
+    "oldest_waiting_at": null,
+    "oldest_waiting_hours": 0.0,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -31942,7 +31934,7 @@
     "18154646029480515": 1
   },
   "_desk": {
-    "at": "2026-12-04T05:44:08.312112+00:00",
+    "at": "2026-12-04T05:59:08.303830+00:00",
     "items": [
       {
         "id": "18185796727428923",
@@ -71047,6 +71039,16 @@
       "user": "titan194194",
       "at": "2026-12-04T04:42:19.263504+00:00",
       "c_at": "2026-12-04T04:39:21+0000"
+    },
+    "17958785214287956": {
+      "user": "saeed_khalaji_official",
+      "at": "2026-12-04T05:59:08.303830+00:00",
+      "c_at": "2026-12-04T05:44:49+0000"
+    },
+    "18017083133766555": {
+      "user": "saeed_khalaji_official",
+      "at": "2026-12-04T05:59:08.303830+00:00",
+      "skipped": "already sent to this person"
     }
   },
   "17897179299617667": {
@@ -71666,6 +71668,11 @@
       "user": "hamideh_bn9",
       "at": "2026-12-03T19:26:28.856080+00:00",
       "c_at": "2026-12-03T19:17:24+0000"
+    },
+    "18143099800725900": {
+      "user": "stor.mintt",
+      "at": "2026-12-04T05:59:08.303830+00:00",
+      "c_at": "2026-12-04T05:45:05+0000"
     }
   },
   "17965301148253084": {
@@ -71885,6 +71892,11 @@
       "user": "mahsa_ah87",
       "at": "2026-12-04T05:42:19.369891+00:00",
       "c_at": "2026-12-04T05:39:34+0000"
+    },
+    "17879865603584910": {
+      "user": "zahra_m833",
+      "at": "2026-12-04T05:59:08.303830+00:00",
+      "c_at": "2026-12-04T05:45:52+0000"
     }
   },
   "18028454897867495": {
