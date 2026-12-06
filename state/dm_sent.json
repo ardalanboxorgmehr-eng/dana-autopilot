@@ -21208,22 +21208,16 @@
     }
   },
   "_report": {
-    "at": "2026-12-06T15:44:42.207436+00:00",
+    "at": "2026-12-06T15:59:42.600669+00:00",
     "mode": "live",
-    "sent": 0,
-    "failed": 1,
+    "sent": 3,
+    "failed": 0,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": [
-      {
-        "post": "n2026-11-30-1530",
-        "user": "parvaneh_taghavi.ot",
-        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"AJb4YiHenPpADGN4TVIDkLD\"}}"
-      }
-    ]
+    "failures": []
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26374,21 +26368,19 @@
     "18224930545350194": "n2026-12-06-1530"
   },
   "_health": {
-    "last_sent_at": "2026-12-06T15:27:46.825490+00:00",
-    "at": "2026-12-06T15:44:42.207436+00:00",
+    "last_sent_at": "2026-12-06T15:59:42.600669+00:00",
+    "at": "2026-12-06T15:59:42.600669+00:00",
     "mode": "live",
-    "waiting": {
-      "n2026-11-30-1530": 1
-    },
-    "waiting_total": 1,
+    "waiting": {},
+    "waiting_total": 0,
     "unmatched_posts": [],
     "posts_read": 142,
     "posts_with_rule": 142,
     "problems": [],
     "queue_left": 0,
     "inbox_waiting": 2,
-    "oldest_waiting_at": "2026-12-06T15:35:09+0000",
-    "oldest_waiting_hours": 0.16,
+    "oldest_waiting_at": null,
+    "oldest_waiting_hours": 0.0,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -32001,7 +31993,7 @@
     "18074655752786296": 1
   },
   "_desk": {
-    "at": "2026-12-06T15:44:42.207436+00:00",
+    "at": "2026-12-06T15:59:42.600669+00:00",
     "items": [
       {
         "id": "17912756847671614",
@@ -72163,6 +72155,11 @@
       "user": "pink_pamm",
       "at": "2026-12-06T12:42:46.146761+00:00",
       "c_at": "2026-12-06T12:29:49+0000"
+    },
+    "18087936101359745": {
+      "user": "ebrahim.zarea2",
+      "at": "2026-12-06T15:59:42.600669+00:00",
+      "c_at": "2026-12-06T15:45:20+0000"
     }
   },
   "18183502786435384": {
@@ -72946,6 +72943,11 @@
       "user": "azitaportorogh",
       "at": "2026-12-05T11:52:01.870507+00:00",
       "c_at": "2026-12-05T11:47:08+0000"
+    },
+    "18135474766901791": {
+      "user": "kazemichem1",
+      "at": "2026-12-06T15:59:42.600669+00:00",
+      "c_at": "2026-12-06T15:53:30+0000"
     }
   },
   "18108160679368991": {
@@ -72977,6 +72979,13 @@
       "user": "dr.hamidrezaemadi",
       "at": "2026-12-06T09:11:21.566286+00:00",
       "c_at": "2026-12-06T09:02:45+0000"
+    }
+  },
+  "18224930545350194": {
+    "18117946160616786": {
+      "user": "masoumeh.kamran",
+      "at": "2026-12-06T15:59:42.600669+00:00",
+      "c_at": "2026-12-06T15:46:59+0000"
     }
   }
 }
