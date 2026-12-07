@@ -21213,16 +21213,22 @@
     }
   },
   "_report": {
-    "at": "2026-12-07T07:32:36.112339+00:00",
+    "at": "2026-12-07T07:33:33.088535+00:00",
     "mode": "live",
-    "sent": 1,
-    "failed": 0,
+    "sent": 0,
+    "failed": 1,
     "skipped": 0,
-    "inbox_sent": 0,
+    "inbox_sent": 1,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": []
+    "failures": [
+      {
+        "post": "n2026-12-07-0600",
+        "user": "niazimeska",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"AyDuJrAutYirdAvoPjahJLJ\"}}"
+      }
+    ]
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -23307,6 +23313,12 @@
       "uid": "988125160572198",
       "rule": "n2026-11-16-0600",
       "at": "2026-12-06T16:44:43.105428+00:00"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTMyNjUxNTU3NzYyNzQ1MjozMzE0MTk1MTYzODcwODA5NDY4MTU3NjI4MjI4MjUyNDY3MgZDZD": {
+      "user": "niazimeska",
+      "uid": "1081877858220327",
+      "rule": "n2026-11-19-0600",
+      "at": "2026-12-07T07:33:33.088535+00:00"
     }
   },
   "18630278164012008": {
@@ -26380,19 +26392,21 @@
     "18475577434140049": "n2026-12-07-0600"
   },
   "_health": {
-    "last_sent_at": "2026-12-07T07:32:36.112339+00:00",
-    "at": "2026-12-07T07:32:36.112339+00:00",
+    "last_sent_at": "2026-12-07T07:33:33.088535+00:00",
+    "at": "2026-12-07T07:33:33.088535+00:00",
     "mode": "live",
-    "waiting": {},
-    "waiting_total": 0,
+    "waiting": {
+      "n2026-12-07-0600": 1
+    },
+    "waiting_total": 1,
     "unmatched_posts": [],
     "posts_read": 143,
     "posts_with_rule": 143,
     "problems": [],
     "queue_left": 0,
-    "inbox_waiting": 2,
-    "oldest_waiting_at": null,
-    "oldest_waiting_hours": 0.0,
+    "inbox_waiting": 3,
+    "oldest_waiting_at": "2026-12-07T07:32:11+0000",
+    "oldest_waiting_hours": 0.02,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -32003,10 +32017,11 @@
     "18052267688821869": 1,
     "18116830901522238": 1,
     "18074655752786296": 1,
-    "18174525532474800": 1
+    "18174525532474800": 1,
+    "17887601097629387": 1
   },
   "_desk": {
-    "at": "2026-12-07T07:32:36.112339+00:00",
+    "at": "2026-12-07T07:33:33.088535+00:00",
     "items": [
       {
         "id": "17912756847671614",
@@ -33089,7 +33104,7 @@
       "at": "2026-11-06T05:13:35.810998+00:00"
     }
   },
-  "_inbox_hash": "03cbb470c07a5544",
+  "_inbox_hash": "5e825143255f8dba",
   "_alerted": {
     "18093324797690475": "2026-11-01T14:18:42.086579+00:00",
     "17877206406587822": "2026-11-04T11:19:43.103207+00:00",
