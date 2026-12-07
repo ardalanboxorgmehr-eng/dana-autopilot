@@ -21213,22 +21213,16 @@
     }
   },
   "_report": {
-    "at": "2026-12-07T07:33:33.088535+00:00",
+    "at": "2026-12-07T07:48:32.145022+00:00",
     "mode": "live",
     "sent": 0,
-    "failed": 1,
+    "failed": 0,
     "skipped": 0,
-    "inbox_sent": 1,
+    "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": [
-      {
-        "post": "n2026-12-07-0600",
-        "user": "niazimeska",
-        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"AyDuJrAutYirdAvoPjahJLJ\"}}"
-      }
-    ]
+    "failures": []
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26393,20 +26387,18 @@
   },
   "_health": {
     "last_sent_at": "2026-12-07T07:33:33.088535+00:00",
-    "at": "2026-12-07T07:33:33.088535+00:00",
+    "at": "2026-12-07T07:48:32.145022+00:00",
     "mode": "live",
-    "waiting": {
-      "n2026-12-07-0600": 1
-    },
-    "waiting_total": 1,
+    "waiting": {},
+    "waiting_total": 0,
     "unmatched_posts": [],
     "posts_read": 143,
     "posts_with_rule": 143,
     "problems": [],
     "queue_left": 0,
-    "inbox_waiting": 3,
-    "oldest_waiting_at": "2026-12-07T07:32:11+0000",
-    "oldest_waiting_hours": 0.02,
+    "inbox_waiting": 2,
+    "oldest_waiting_at": null,
+    "oldest_waiting_hours": 0.0,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -32021,7 +32013,7 @@
     "17887601097629387": 1
   },
   "_desk": {
-    "at": "2026-12-07T07:33:33.088535+00:00",
+    "at": "2026-12-07T07:48:32.145022+00:00",
     "items": [
       {
         "id": "17912756847671614",
@@ -33104,7 +33096,7 @@
       "at": "2026-11-06T05:13:35.810998+00:00"
     }
   },
-  "_inbox_hash": "5e825143255f8dba",
+  "_inbox_hash": "03cbb470c07a5544",
   "_alerted": {
     "18093324797690475": "2026-11-01T14:18:42.086579+00:00",
     "17877206406587822": "2026-11-04T11:19:43.103207+00:00",
