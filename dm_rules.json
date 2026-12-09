@@ -1,873 +1,886 @@
 {
-  "_note": "DM rules for posts published before the autopilot owned the queue (up to 1 Oct 2026). Autopilot posts use content/<id>/dm.json. Matched by the start of the Instagram caption. A rule with \"asked\" and \"after\" instead of caption_starts matches a post (published after \"after\") whose caption asks people to comment that word; use it for posts scheduled before their caption is in this repo.",
-  "exclude": [
-    "bad",
-    "horrible",
-    "disappointed"
-  ],
-  "rules": [
-    {
-      "id": "p00",
-      "caption_starts": "خداحافظ پاورپوینت",
-      "keywords": [
-        "پرامپت",
-        "prompt",
-        "پرامیت",
-        "پراپمت",
-        "پرایمت",
-        "پرامت",
-        "پرمپت",
-        "پرامپ",
-        "پروامپت",
-        "promt"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n۶ پرامپت ساخت ارائه با Claude، مرحله به مرحله. جای [topic] موضوع خودت رو بذار 👇\n\n۱. نقشه: Build a full blueprint for [topic]: goal, audience, key message, slide flow and the ideal slide count.\n\n۲. ترتیب: Design a slide-by-slide structure. For each slide give the title, one core idea and what goes on it.\n\n۳. قصه: Turn [topic] into a story: hook, tension, turning point, resolution, call to action.\n\n۴. طراحی: Give me a visual design system: layout grid, type scale, colour palette and chart style.\n\n۵. متن: Write the slide copy: short headlines, max three bullets a slide, plus speaker notes.\n\n۶. ساده‌سازی: Now cut it. Remove every slide that does not change the audience's mind, and tell me why.\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p01",
-      "caption_starts": "اولین مبارزه‌ی بوکس انسان و ربات",
-      "keywords": [
-        "ربات",
-        "robot"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاولین مبارزه‌ی بوکس انسان و ربات برگزار شد: فرانکی لاپنا رفت تو رینگ با ربات انسان‌نمای T800 و ربات زمینش زد.\n\nنکته‌ی مهم: ربات خودکار نبود، یه نفر از بیرون رینگ با هدست VR کنترلش می‌کرد.\n\nویدیو و گزارش کامل:\ntmz.com/2026/09/21/frankie-lapenna-robot-boxing-match/\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p02",
-      "caption_starts": "دیگه لازم نیست ساعت‌ها تو کپ‌کات",
-      "keywords": [
-        "جمنای",
-        "gemini",
-        "جمینای",
-        "جیمینای",
-        "جمنا",
-        "جمینا",
-        "چمنای",
-        "gemeni",
-        "جمنتی"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊 اینم ۴ پرامپت ادیت ویدیو با Gemini، ویدیوت رو آپلود کن و پرامپت رو بفرست 👇\n\n۱. سینمایی: Edit this video into a cinematic clip. Keep [subject] consistent, change the lighting to [golden hour], add depth of field and a smooth push-in.\n\n۲. لوکیشن: Replace the background with [place]. Keep [subject] unchanged and match the lighting, shadows and perspective.\n\n۳. پاک کردن: Remove [object or person] from this video and rebuild the background realistically, with no artifacts.\n\n۴. شب کردن: Turn this daytime video into a realistic night scene. Darken the sky, add streetlights and reflections, keep everything else the same.\n\nبرای Gemini Omni اشتراک Google AI لازمه.\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p03",
-      "caption_starts": "یکی با صدای دقیق زنش",
-      "keywords": [
-        "امنیت",
-        "security"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊 اینم چک‌لیست محافظت در برابر تماس با صدای جعلی 👇\n\n۱. با خانواده یه کلمه‌ی رمز بذارید که فقط خودتون بدونید و هر تماس مشکوک رو با اون بسنجید\n۲. اگه کسی پول، رمز، کد یا شماره‌ی کارت خواست، قطع کن و خودت با شماره‌ای که از قبل داری زنگ بزن\n۳. به شماره‌ای که رو صفحه میفته اعتماد نکن، شماره هم قابل جعل کردنه\n۴. عجله و ترس نشونه‌ی کلاهبرداریه، هیچ‌وقت تحت فشار تصمیم نگیر\n۵. کد تأیید پیامکی رو به هیچ‌کس نگو، حتی اگه صداش آشنا باشه\n۶. صدای بچه‌ها و بزرگ‌ترها رو کمتر عمومی پست کن، چند ثانیه صدا برای ساختن صدای جعلی کافیه\n۷. این رو برای پدر و مادرت هم بفرست، اونا بیشتر هدف این کلاهبرداری‌ها هستن\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p04",
-      "caption_starts": "دنبال کار دورکاری هستی",
-      "keywords": [
-        "دورکاری",
-        "remote",
-        "دور کاری"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊 اینم ۴ پرامپت کار دورکاری با Claude، کپی کن و بفرست 👇\n\n۱. نقشه: Act as an expert remote-job recruiter. Analyze my skills and interests, list 10 remote roles that fit me with typical salary and where to apply, then give me a 30-day plan. Ask about my background first.\n\n۲. شغل‌های مناسب: Find the remote jobs I'm most likely to get. Explain why I fit, what employers look for, and list companies and job boards to target.\n\n۳. رزومه: Rewrite my resume for remote jobs. Results-focused language, optimized for ATS with keywords for my target role. Resume: [paste]\n\n۴. مصاحبه: Act as an interview coach. Give me the likely questions with STAR answers, then run a mock interview one question at a time with feedback.\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p05",
-      "caption_starts": "یه برنامه‌نویس گفته هوش مصنو",
-      "keywords": [
-        "کدنویسی",
-        "code"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۵ قانون کدنویسی با هوش مصنوعی بدون اینکه فکر کردن رو فراموش کنی 👇\n\n۱. قبل از اینکه از AI کد بخوای، خودت مسئله رو تو دو سه خط بنویس. اگه نمی‌تونی توضیحش بدی، هنوز نفهمیدیش\n۲. هر کدی که AI نوشت رو خط به خط بخون. کدی که نمی‌فهمی رو قبول نکن\n۳. ازش بخواه تست هم بنویسه و خودت تست‌ها رو اجرا کن\n۴. تغییرها رو کوچیک نگه دار، یه تیکه کوچیک هر بار، نه کل پروژه یهو\n۵. هفته‌ای یه کار رو بدون AI انجام بده که مهارتت زنگ نزنه\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p06",
-      "caption_starts": "هنوز برای فتوشاپ و آفیس و Dr",
-      "keywords": [
-        "رایگان",
-        "free"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم لینک رسمی هر ۸ تا 👇\n\n۱. Penpot به‌جای Canva: penpot.app\n۲. GIMP به‌جای فتوشاپ: gimp.org\n۳. LibreOffice به‌جای آفیس: libreoffice.org\n۴. Nextcloud به‌جای Dropbox: nextcloud.com\n۵. Mattermost به‌جای Slack: mattermost.com\n۶. Matomo به‌جای گوگل آنالیتیکس: matomo.org\n۷. Navidrome به‌جای یوتیوب موزیک: navidrome.org\n۸. Immich به‌جای گوگل فوتوز: immich.app\n\nفقط از سایت رسمی دانلود کن 🔒\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p07",
-      "caption_starts": "قوی‌ترین هوش مصنوعی OpenAI ۱",
-      "keywords": [
-        "ماینکرفت",
-        "minecraft"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم گزارش کامل آزمایش ۱۴۱ ساعته‌ی GPT-6 Astra تو ماینکرفت 👇\nhttps://www.tomshardware.com/tech-industry/artificial-intelligence/defeated-gpt-6-astra-model-spent-several-hours-just-farming-potatoes-after-being-blown-up-by-a-creeper-in-minecraft-openai-offering-gets-further-than-any-other-ai-system-in-141-hour-test\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p08",
-      "caption_starts": "دیگه لازم نیست ده تا سایت کد",
-      "keywords": [
-        "تخفیف",
-        "discount"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nمرورگر داخلی تو اپ دسکتاپ ChatGPT هست: از نوار ابزار بازش کن یا Ctrl+Shift+B (تو مک Cmd+Shift+B) رو بزن. بعد پرامپت رو با اسم یا لینک محصول بفرست.\n\nاینم پرامپت، کپی کن و اسم یا لینک محصول رو اولش بنویس 👇\n\n@browser find every current discount code for this item. Open the retailer's site, add it to my cart, and test the codes one at a time. Compare the discounted totals and leave the code that saves me the most applied. Do not enter any payment details and do not complete the purchase. Stop once the best code is applied, then show me the original price, the discounted price and the amount saved.\n\nپرداخت رو همیشه خودت انجام بده 🔒\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p09",
-      "caption_starts": "این ۳ ابزار هوش مصنوعی رایگا",
-      "keywords": [
-        "گیت‌هاب",
-        "گیتهاب",
-        "github"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم لینک هر ۳ ابزار روی گیت‌هاب 👇\n\n۱. Open Notebook (جایگزین رایگان NotebookLM):\ngithub.com/lfnovo/open-notebook\n\n۲. No AI Slop (طبیعی کردن متن‌های AI):\ngithub.com/petergyang/no-ai-slop\n\n۳. Book to Skill (کتاب به مهارت دستیار برنامه‌نویسی):\ngithub.com/virgiliojr94/book-to-skill\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p10",
-      "caption_starts": "تو شانگهای دیگه پیک موتوری س",
-      "keywords": [
-        "پهپاد",
-        "drone"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم گزارش کامل مسیر پهپادی مک‌دونالد و میتوآن تو شانگهای 👇\nhttps://www.scmp.com/tech/big-tech/article/3367482/cloudy-chance-big-macs-mcdonalds-and-meituan-launch-drone-route-shanghai\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p11",
-      "caption_starts": "مدل جدید Anthropic اومد، Claude Opus 5.5",
-      "keywords": [
-        "اوپوس",
-        "opus",
-        "کلاد"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم معرفی رسمی مدل جدید 👇\nanthropic.com/claude-opus-5-5\n\nکجا می‌تونی امتحانش کنی:\n• claude.ai (تو اشتراک‌های Pro و Max و تیمی)\n• از طریق API با نام claude-opus-5-5\n\nنکته: حدود ۴۰٪ ارزون‌تر از Opus 5 و بیش از ۳۰٪ سریع‌تره ⚡\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p12",
-      "caption_starts": "با iOS 27 آیفونت می‌تونه کادر عکس",
-      "keywords": [
-        "آیفون",
-        "ios",
-        "ایفون"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nقابلیت‌های تازه‌ی iOS 27 که بیشتر به کار میان 👇\n\n۱. Reframe: زاویه و کادر عکس رو بعد از گرفتن عوض کن\n۲. Clean Up: آدم، شیء یا انعکاس اضافه رو از عکس پاک کن\n۳. سیری کاملا بازسازی‌شده، مکالمه‌ای و با درک بهتر موقعیت\n۴. Extend Wallpaper: گسترش عکس برای صفحه‌ی قفل\n۵. Visual Intelligence: درباره‌ی چیزی که رو صفحه‌ست از سیری بپرس\n۶. نوشتن با سیری هر جا که تایپ می‌کنی\n۷. ساختن یادآور و رویداد با زبان معمولی\n۸. جواب‌های پیشنهادی تو پیام‌ها و ایمیل\n۹. غلط‌گیری خودکار تو کل گوشی\n\nلیست کامل: 9to5mac.com/2026/09/18/apple-intelligence-has-20-brand-new-features-in-ios-27-heres-the-full-list/\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p13",
-      "caption_starts": "۹۵۰ عامل هوش مصنوعی ۲۱ ساعت ",
-      "keywords": [
-        "کشف",
-        "enzyme",
-        "آنزیم"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nحدود ۹۵۰ عامل Claude تو ۲۱ ساعت بیش از ۲۰۰ هزار آنزیم رو بررسی کردن، ۳۵۰۰ گزینه‌ی تازه پیدا کردن و آخرش به یه سیستم ناشناخته به اسم ART رسیدن: یه آنزیم، یه ژن همراه و یه ردیف تکرار منظم DNA، بیشتر تو ویروس‌های باکتری‌خوار.\n\nچیدمان این تکرارها شبیه CRISPR ـه و برای همین هیجان‌انگیزه. پروتئینش تو آزمایشگاه خود Anthropic ساخته و بررسی شده، ولی هنوز نمی‌دونن کارش چیه.\n\nگزارش رسمی:\nanthropic.com/news/claude-discovers-novel-enzyme-system\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "p14",
-      "caption_starts": "ChatGPT حالا وسط حرف زدن ایم",
-      "keywords": [
-        "صدا",
-        "voice",
-        "ویس"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n۵ دستور آماده برای حالت صوتی ChatGPT، فقط بگو 👇\n\n۱. ایمیل‌های امروزم رو خلاصه کن و بگو کدوم‌ها جواب فوری می‌خوان\n۲. از این اعداد یه جدول بساز و ستون جمع رو هم اضافه کن\n۳. برای جلسه‌ی فردا یه فهرست ۵ نکته‌ای آماده کن\n۴. تو تقویمم ببین هفته‌ی بعد کی وقت خالی دارم\n۵. این موضوع رو تو وب بگرد و یه خلاصه‌ی یه‌صفحه‌ای بده\n\nنکته: حالت صوتی فعلا ویدیو و اشتراک صفحه نداره و فایل‌های کتابخانه‌ت رو خودش پیدا نمی‌کنه.\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-01-0600",
-      "caption_starts": "می‌شه هوش مصنوعی رو روی لپ‌تاپ خودت اجرا کنی",
-      "keywords": [
-        "آفلاین",
-        "افلاین",
-        "آفلاين",
-        "offline",
-        "ollama"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nراهنمای نصب قدم‌به‌قدم 💻\n\nراه ساده، Ollama:\n1. برو ollama.com و نسخه‌ی ویندوز یا مک رو نصب کن.\n2. Ollama رو باز کن، یه پنجره‌ی چت داره. با ترمینال هم می‌شه:\nollama run gemma3:4b\n3. مدل یه بار دانلود می‌شه و بعدش بدون اینترنت کار می‌کنه.\n\nمدل مناسب رم خودت:\n• ۸ گیگ رم: ollama run phi4-mini یا ollama run qwen3:1.7b\n• ۱۶ گیگ رم: ollama run gemma3:4b یا ollama run qwen3:8b\n• ۳۲ گیگ یا کارت گرافیک: ollama run gemma3:12b یا ollama run gemma3:27b\n\nراه دوم، LM Studio (با رابط گرافیکی):\n1. از lmstudio.ai نصب کن.\n2. تو تب Discover اسم مدل رو بزن، مثلا Qwen3 8B.\n3. نسخه‌ی Q4_K_M رو بگیر، رم کمتری می‌خواد.\n4. مدل رو Load کن و چت کن.\n\nنکته‌ها:\n• فضای خالی رو چک کن: مدل ۴B حدود ۳ گیگ، ۸B حدود ۵ گیگ، ۲۷B حدود ۱۷ گیگ.\n• اگه کند بود، مدل کوچیک‌تر بردار.\n• فارسی می‌فهمه، ولی مدل‌های کوچیک گاهی اشتباه می‌کنن.\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-01-1530",
-      "caption_starts": "ChatGPT حالا خودش ارائه می‌سازه",
-      "keywords": [
-        "اسلاید",
-        "اسلايد",
-        "slide",
-        "slides",
-        "پاورپوینت"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nجایگزین‌های رایگان ChatGPT Slides 🎞\n\n1. Gamma (gamma.app)\nموضوع یا متنت رو می‌دی، کل ارائه رو با طرح و عکس می‌سازه. پلن رایگان ۴۰۰ امتیاز می‌ده که ماهانه تمدید نمی‌شه، هر ارائه تا ۱۰ اسلاید، خروجی PowerPoint و PDF. روی خروجی یه نشان کوچیک Gamma می‌مونه.\n\n2. Canva (canva.com)\nتو Magic Design for Presentations یه جمله می‌نویسی و چند طرح آماده می‌گیری. پلن رایگان ماهی ۱۰ بار اجازه می‌ده. بعدش خودت تو همون Canva ویرایش می‌کنی.\n\n3. ترکیب رایگان ChatGPT + Gamma\nتو ChatGPT رایگان بنویس:\n\"Write a 10-slide presentation outline about [موضوع]. For each slide give a title and 3 short bullet points.\"\nمتن رو کپی کن، تو Gamma گزینه‌ی Paste in text رو بزن و بچسبون. ارائه رو از روی همون متن می‌چینه.\n\n4. همون کار رو با Claude یا Gemini هم می‌تونی بکنی: پلن رایگان متن اسلایدها رو می‌نویسه، Gamma یا Canva طرحش می‌کنه.\n\nبرای پلن رایگان کارت لازم نیست، فقط ایمیل.\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-02-0600",
-      "caption_starts": "حالا می‌تونی چت‌های ChatGPT رو قفل کنی",
-      "keywords": [
-        "قفل",
-        "lock",
-        "قفل چت"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nقفل کردن یه چت، قدم‌به‌قدم 🔒\n\n1. چتی که می‌خوای قفل کنی رو باز کن.\n2. منوی سه‌نقطه‌ی اون چت رو بزن (تو گوشی بالای چت، تو وب کنار اسم چت تو لیست).\n3. Lock chat رو انتخاب کن و یه بار دیگه تاییدش کن.\n4. دفعه‌ی اول ازت می‌خواد یه رمز بسازی. تو گوشی می‌تونی Face ID یا اثر انگشت رو هم فعال کنی.\n\nبعدش اون چت از تاریخچه، جست‌وجو و پین‌شده‌ها حذف می‌شه و فقط با رمز باز می‌شه.\n\nبرای باز کردن قفل: همون منوی سه‌نقطه، گزینه‌ی Unlock chat.\n\nنکته‌ها:\n• تو پلن رایگان هم هست، ولی کم‌کم برای همه فعال می‌شه. اگه گزینه رو نمی‌بینی، برنامه رو آپدیت کن و چند روز بعد دوباره چک کن.\n• روی کامپیوتر فقط تو برنامه‌ی جدید ChatGPT برای ویندوز و مک کار می‌کنه، یا تو مرورگر.\n• چت قفل‌شده رو نمی‌شه پین، آرشیو یا شیر کرد. اول باید بازش کنی.\n• قفل یعنی رمز روی گوشی خودت. رمزنگاری سرتاسری نیست و روی سرور OpenAI همون‌طور که بود می‌مونه.\n\nمنبع: help.openai.com، مقاله‌ی Using locked chats in ChatGPT\n\nکانال تلگرام دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-03-0600",
-      "caption_starts": "برای زیرنویس کردن ویدیو لازم نیست پول بدی",
-      "keywords": [
-        "زیرنویس",
-        "زيرنويس",
-        "زیر نویس",
-        "subtitle",
-        "whisper",
-        "ویسپر"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nساده‌ترین راه نصب ویسپر 🎬\n\nراه ۱، بدون کدنویسی، با Buzz (رایگان):\n1. از sourceforge.net/projects/buzz-captions/files نسخه‌ی خودت رو نصب کن.\n2. ویندوز هشدار می‌ده چون برنامه امضا نداره: More info و بعد Run anyway.\n3. برنامه رو باز کن، Import رو بزن و فایلت رو بده.\n4. Task رو Transcribe، زبان رو Persian، مدل رو Whisper. اندازه: small برای شروع، medium برای دقت بیشتر. Run رو بزن.\n5. آخرش روی فایل کلیک کن و Export > SRT.\nمدل یه بار دانلود می‌شه، بعدش همه چی روی کامپیوتر خودته.\n\nراه ۲، خط فرمان، اگه پایتون داری:\nffmpeg رو از ffmpeg.org نصب کن، بعد:\npip install -U openai-whisper\nwhisper video.mp4 --language Persian --model medium --output_format srt\n\nنکته‌ها:\n• بدون کارت گرافیک، medium کنده. با small شروع کن.\n• ویدیوی انگلیسی و زیرنویس فارسی؟ اول SRT انگلیسی بگیر، بعد متنش رو به چت‌بات بده و بگو شماره و زمان‌ها رو دست نزنه، فقط ترجمه کنه.\n• اسم‌های خاص رو یه بار چک کن.\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-03-1530",
-      "caption_starts": "یه سایت هست که هزاران ابزار هوش مصنوعی رو همون‌جا توی مرورگر",
-      "keywords": [
-        "مدل",
-        "model",
-        "hugging",
-        "هاگینگ"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nبهترین Spaceهای رایگان Hugging Face 🤗\nآدرس هر کدوم: huggingface.co/spaces/ + اسمی که نوشتم\n\n۱. حذف پس‌زمینه‌ی عکس، توی مرورگر، بدون نوبت:\nXenova/remove-background-web\n\n۲. تبدیل صدا به متن (ویسپر رسمی OpenAI)، فارسی رو می‌فهمه:\nopenai/whisper\n\n۳. ساخت عکس از متن با FLUX:\nblack-forest-labs/FLUX.1-dev\n\n۴. ویرایش عکس با دستور متنی (عوض کردن پس‌زمینه، لباس، سبک):\nblack-forest-labs/FLUX.1-Kontext-Dev\n\n۵. بزرگ کردن و شفاف کردن عکس بی‌کیفیت:\njasperai/Flux.1-dev-Controlnet-Upscaler\n\n۶. متن به گفتار با صدای فارسی (صداهای مایکروسافت):\ninnoai/Edge-TTS-Text-to-Speech\n\n۷. چت با مدل تصویری دیپ‌سیک، عکس بده و سؤال بپرس:\ndeepseek-ai/Janus-Pro-7B\n\nنکته‌ها:\n• برای بیشترشون حساب لازم نیست؛ اگه خواست، فقط ایمیل.\n• روی ZeroGPU رایگان صف و سهمیه‌ی روزانه داری. نوشت quota؟ چند ساعت بعد برگرد.\n• huggingface.co/spaces رو با Trending مرتب کن تا تازه‌ها رو ببینی.\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-04-0600",
-      "caption_starts": "جزوه‌ات رو بده تبدیلش کنه به پادکست و توی راه گوش بده",
-      "keywords": [
-        "پادکست"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nقدم‌به‌قدم ساخت پادکست از جزوه 🎧\n\n۱. برو notebooklm.google.com (اسم جدیدش Gemini Notebook) و با اکانت گوگل وارد شو\n۲. New notebook > Add source > PDF جزوه، فایل Word، یا متنش رو کپی کن\n۳. سمت راست، تو پنل Studio گزینه‌ی Audio Overview رو بزن\n۴. قبل از ساختن، روی Customize بزن: زبان رو Persian بذار و بگو روی چی تمرکز کنه (مثلاً «فقط فصل ۳، برای امتحان»)\n۵. Generate رو بزن؛ چند دقیقه طول می‌کشه. فایل صوتی رو دانلود کن و تو راه گوش بده\n۶. نسخه‌ی تعاملی (Interactive mode): وسط پادکست دکمه‌ی Join رو بزن و با میکروفون سؤال بپرس\n۷. تو همون پنل Studio، Video Overview یه خلاصه‌ی ویدیویی و Flashcards و Quiz هم می‌سازن\n\nنکته‌ها:\n• رایگانه، با سقفی که هر چند ساعت تازه می‌شه\n• گاهی چیزی رو اشتباه می‌فهمه؛ عددها و اسم‌ها رو با جزوه چک کن\n• گوگل ایران رو تو لیست کشورهای پشتیبانی‌شده نذاشته\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-04-1530",
-      "caption_starts": "یه شرکت گفت ایجنت هوش مصنوعی‌مون براتون پیتزا سفارش می‌ده",
-      "keywords": [
-        "پیتزا"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nچک‌لیست امن کار کردن با ایجنت‌های هوش مصنوعی 🛡️\n\n۱. کارت اصلی رو وصل نکن. اگه لازمه، یه کارت جدا با موجودی کم یا کارت مجازی با سقف خرج بساز\n۲. ایمیل اصلی رو نده. یه اکانت جیمیل جدا فقط برای ابزارهای هوش مصنوعی بساز\n۳. قبل از «اجازه دادن»، لیست دسترسی‌ها رو بخون: خوندن ایمیل؟ فرستادن ایمیل؟ خرید؟ هر چیزی که لازم نیست رو تیک نزن\n۴. ایجنتی رو انتخاب کن که قبل از پرداخت یا فرستادن پیام، تأیید بخواد\n۵. بعد از تست، دسترسی رو قطع کن: Google Account > Security > Third-party access > Remove\n۶. تا چند روز بعد، تراکنش‌های کارت و پوشه‌ی Sent ایمیل رو چک کن\n۷. به ایجنت رمز عبور یا کد تأیید نده؛ هیچ ابزار درستی اینو نمی‌خواد\n۸. «رایگان» یعنی تبلیغ: هر چقدر داده‌ی بیشتری می‌خواد، بیشتر شک کن\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-05-0600",
-      "caption_starts": "هنوز مقاله‌ی انگلیسی رو صفحه‌به‌صفحه ترجمه می‌کنی؟ کل PDF رو",
-      "keywords": [
-        "ترجمه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nراهنمای ترجمه‌ی یه‌جای PDF 👇\n\n۱. روی کامپیوتر برو translate.google.com (روی گوشی نیست)\n۲. بالای صفحه تب «اسناد» (Documents) رو بزن\n۳. مبدأ انگلیسی، مقصد فارسی\n۴. فایل رو بکش بنداز (PDF، Word، PowerPoint، Excel؛ تا ۱۰ مگابایت)\n۵. «ترجمه» و بعد «دانلود ترجمه»\nنکته: صفحه‌ی اسکن‌شده ترجمه نمی‌شه، فایل باید متن واقعی داشته باشه.\n\n۳ پرامپت برای ترجمه‌ی روان تو جمنای، ChatGPT یا Claude:\n\n1. ترجمه‌ی دانشگاهی:\n\"Translate this into fluent, natural Persian for a university reader. Keep technical terms in English in parentheses the first time they appear, and do not shorten anything: ___\"\n2. ساده‌سازی:\n\"Translate this into simple spoken Persian, as if explaining to a first-year student. Then list the 5 key points: ___\"\n3. چک ترجمه:\n\"Here is an English text and my Persian translation. Find every place where the meaning changed or a sentence was dropped, and suggest the fix: ___\"\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-05-1530",
-      "caption_starts": "۵۰۰ تا پیام نخونده تو گروه؟ همه‌ش رو نخون، خلاصه‌ش رو بخون",
-      "keywords": [
-        "گروه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۴ پرامپت آماده برای خلاصه‌ی گروه 👇\nاول چت رو بیرون بکش: واتساپ > گروه > سه‌نقطه > بیشتر > Export chat > بدون رسانه. فایل رو تو جمنای یا ChatGPT آپلود کن.\n\n1. خلاصه‌ی کلی:\n\"Summarize this group chat in Persian in 5 bullet points. Then list every decision made, every task assigned to ___ with its deadline, and any question that was asked but never answered.\"\n2. فقط چیزهایی که به من مربوطه:\n\"I am ___. From this chat, extract only the messages that mention me or need my reply, in Persian, with the sender and date.\"\n3. گروه کلاس:\n\"This is a class group chat. List in Persian: exam dates, homework and deadlines, files that were shared, and what the teacher asked for.\"\n4. گروه کاری:\n\"Turn this work chat into meeting notes in Persian: topics, decisions, owners, deadlines, and open issues. Keep names as written.\"\n\nنکته: اگه چیزی خصوصیه، قبل از آپلود اسم‌ها و شماره‌ها رو پاک کن.\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-06-0600",
-      "caption_starts": "کوسه‌ها از درخت‌ها پیرترن. ۴۵۰ میلیون ساله رو زمین‌ان و از س",
-      "keywords": [
-        "کوسه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۵ حقیقت عجیب دیگه درباره‌ی کوسه‌ها 👇\n\n1. کوسه‌ی نهنگ بزرگ‌ترین ماهی دنیاست، تا حدود ۱۸ متر، ولی فقط پلانکتون و ماهی‌های ریز می‌خوره.\n2. کوسه‌ها می‌تونن میدان الکتریکی ضربان قلب شکار رو حس کنن؛ با حسگرهایی روی پوزه‌شون به اسم آمپول‌های لورنزینی.\n3. پوست کوسه از دندونه‌های ریز پوشیده شده و اگه از دم به سر دست بکشی مثل سمباده‌ست. همین ساختار الهام‌بخش لباس شنای مسابقه‌ای شد.\n4. بیشتر گونه‌های کوسه برای انسان خطرناک نیستن؛ تعداد حمله‌های مرگبار کوسه در کل دنیا معمولاً کمتر از ۱۰ تا در ساله، ولی آدم‌ها سالانه ده‌ها میلیون کوسه رو می‌کشن.\n5. بعضی کوسه‌ها تخم می‌ذارن، تخم‌هایی با پوشش چرمی که بهش «کیف پری دریایی» می‌گن و گاهی تو ساحل پیدا می‌شه.\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-06-1530",
-      "caption_starts": "هنوز لیست قیمت رو دستی تو اکسل تایپ می‌کنی؟ عکسش رو بگیر، جد",
-      "keywords": [
-        "جدول"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nراهنمای عکس به جدول 👇\n\n۱. gemini.google.com یا اپ جمنای رو باز کن\n۲. عکس لیست قیمت، فاکتور یا منو رو آپلود کن\n۳. یکی از پرامپت‌های زیر رو بنویس\n۴. زیر جدول، Export to Sheets رو بزن؛ فایل تو گوگل‌درایوت ساخته می‌شه و از File > Download می‌تونی Excel بگیری\nنکته: دست‌خط رو گاهی اشتباه می‌خونه، اعداد رو با عکس چک کن.\n\n۳ پرامپت:\n1. جدول ساده:\n\"Read this photo and turn it into a table with columns: item, unit, price. Keep the Persian names exactly as written, convert Persian digits to English digits, and add a total row.\"\n2. چند تا عکس با هم:\n\"These photos are pages of one price list. Merge them into one table, remove duplicates, sort by item name, and flag any item that appears with two different prices.\"\n3. برگه‌ی نمره یا حضور و غیاب:\n\"Turn this class sheet into a table with columns: name, score. Add a column that marks anyone under ___ as 'needs follow-up'.\"\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-07-0600",
-      "caption_starts": "خداحافظ معلم خصوصی؟ ChatGPT یه حالت داره که جواب نمی‌ده، یاد",
-      "keywords": [
-        "معلم"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۴ پرامپت آماده برای درس خوندن با هوش مصنوعی 👇\nتو ChatGPT از منوی + گزینه‌ی Study and learn رو روشن کن (جمنای: Guided Learning). جای ___ رو پر کن.\n\n1. شروع:\n\"I'm studying ___ for an exam in ___ days. Teach me in Persian, one concept at a time. Ask me a question after each part, don't move on until I answer correctly, and give me a 5-question quiz at the end.\"\n2. از روی جزوه:\n\"Here are my notes: ___. Make a study plan for ___ days in Persian, then start teaching the first topic. Quiz me at the end of each session.\"\n3. وقتی یه چیزی رو نمی‌فهمی:\n\"Explain ___ in Persian three ways: with a simple example from daily life, with a drawing described in words, and with the formal definition. Then ask me to explain it back.\"\n4. مرور شب امتحان:\n\"Give me 20 rapid-fire questions on ___ in Persian, one at a time. Tell me if I'm right, and at the end list the topics I got wrong.\"\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-07-1530",
-      "caption_starts": "جواب آزمایشت رو گرفتی و هیچی ازش نفهمیدی؟ عکسش رو بده به هوش",
-      "keywords": [
-        "آزمایش"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۳ پرامپت برای فهمیدن جواب آزمایش 👇\nاول اسم، کد ملی و شماره‌ی پرونده رو روی برگه بپوشون، بعد عکس رو تو جمنای یا ChatGPT آپلود کن.\n\n1. توضیح خط به خط:\n\"Explain each line of this lab report in simple Persian: what it measures, whether my value is inside the normal range printed on the sheet, and what questions I should ask my doctor. Do not diagnose.\"\n2. مقایسه با آزمایش قبلی:\n\"Here are my lab reports from two dates. In Persian, make a table of each value on both dates, mark what went up or down, and tell me which changes are worth asking my doctor about.\"\n3. آماده شدن برای نوبت دکتر:\n\"Based on this report, write 5 clear questions in Persian that I should ask my doctor, and a one-paragraph summary I can read to the doctor in 30 seconds.\"\n\nیادت باشه: هوش مصنوعی جای دکتر نیست؛ تشخیص و دارو فقط با پزشک.\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-08-0600",
-      "caption_starts": "رو مسئله‌ی ریاضی گیر کردی؟ عکسش رو بگیر، حل قدم‌به‌قدمش رو ب",
-      "keywords": [
-        "ریاضی"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nراهنمای حل مسئله از روی عکس 👇\n\n۱. اپ Photomath رو نصب کن (رایگان، فارسی داره). دوربین رو رو مسئله بگیر، جواب و مرحله‌ها رو ببین. مرحله‌های پایه رایگانه؛ انیمیشن و راهنمایی اضافه (Plus) پولیه.\n۲. مسئله‌ی متنی فارسی: عکسش رو تو جمنای یا ChatGPT آپلود کن و یکی از پرامپت‌های زیر رو بنویس.\n۳. جواب نهایی رو همیشه با ماشین‌حساب چک کن.\n\n۳ پرامپت:\n1. حل با توضیح:\n\"Solve this step by step in Persian. Before each step, say which rule you are using and why. At the end, give me a similar problem to solve myself and check my answer.\"\n2. فقط راهنمایی:\n\"Do not give me the answer. Give me only the first step and one hint in Persian, then wait for me to try.\"\n3. پیدا کردن اشتباه خودم:\n\"Here is my solution: ___. Find the first step where I went wrong, explain in Persian why it is wrong, and let me fix it myself.\"\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-08-1530",
-      "caption_starts": "یه محاسبه که ابرکامپیوتر براش ۱۰ میلیون میلیارد میلیارد سال ",
-      "keywords": [
-        "کوانتوم"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nکامپیوتر کوانتومی به زبون ساده 👇\n\n1. سکه‌ی چرخان: بیت معمولی مثل سکه‌ی افتاده روی میزه: شیر یا خط. کیوبیت مثل سکه‌ایه که هنوز می‌چرخه؛ تا نگاهش نکنی، ترکیبی از هر دوئه.\n2. هزارتو: کامپیوتر معمولی راه‌ها رو یکی‌یکی امتحان می‌کنه. کوانتومی جوری چیده می‌شه که راه‌های غلط همدیگه رو خنثی کنن و راه درست پررنگ بشه.\n3. گره خوردن (درهم‌تنیدگی): دو کیوبیت گره‌خورده مثل دو دستکش از یه جفتن تو دو جعبه؛ تا یکی رو باز کنی، اون یکی هم معلومه.\n4. خطا: کیوبیت مثل شمع تو باده؛ گرما و نویز خاموشش می‌کنه. برای همین تراشه رو تا نزدیک صفر مطلق سرد می‌کنن و چند کیوبیت فیزیکی با هم یه کیوبیت «منطقی» می‌سازن. خبر Willow این بود که هرچی این ترکیب بزرگ‌تر شد، خطا کمتر شد.\n5. به چه دردی می‌خوره: شبیه‌سازی مولکول برای دارو و باتری، بهینه‌سازی مسیر و زمان‌بندی، و شکستن بعضی رمزهای امروزی؛ برای همین رمزهای «مقاوم به کوانتوم» می‌سازن.\n\nمنبع: وبلاگ گوگل، دسامبر ۲۰۲۴ (Willow، ۱۰۵ کیوبیت، در Nature).\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-09-0600",
-      "caption_starts": "هنوز برای یه تحقیق ۲۰ تا تب باز می‌کنی؟ موضوع رو بده، گزارش ",
-      "keywords": [
-        "تحقیق"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nراهنمای Deep Research 👇\n۱. gemini.google.com > ابزارها > Deep Research\n۲. موضوع رو دقیق بنویس (پرامپت‌های زیر)\n۳. نقشه‌ی تحقیق رو ویرایش کن، Start بزن\n۴. چند دقیقه بعد گزارش با لینک منبع‌ها میاد\n۵. هر عدد مهم رو با منبعش چک کن\n\n۴ پرامپت:\n1. مقاله‌ی دانشگاهی:\n\"Research ___ for a university essay. Compare at least 5 sources, note where they disagree, give key numbers with dates, and write the report in Persian with a sources list.\"\n2. پیشینه‌ی پژوهش:\n\"Find the 10 most cited recent studies on ___. For each: authors, year, method, main finding, limitation. Write in Persian, keep titles in English.\"\n3. مقایسه برای تصمیم:\n\"Compare ___ and ___ for someone who wants ___. Table in Persian: price, pros, cons, who it suits, with sources.\"\n4. خلاصه‌ی یه موضوع داغ:\n\"What happened with ___ in the last 12 months? Timeline in Persian with dates and sources, then 3 open questions.\"\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-09-1530",
-      "caption_starts": "ویس ۵ دقیقه‌ای فرستادن؟ گوش نده، متنش رو بخون",
-      "keywords": [
-        "صوتی"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nراهنمای تبدیل ویس به متن 👇\n۱. تو واتساپ یا تلگرام ویس رو نگه دار > Share یا Save (تلگرام دسکتاپ: Save as)\n۲. gemini.google.com یا اپ جمنای > آپلود فایل صوتی (تا ۱۰ دقیقه تو نسخه‌ی رایگان)\n۳. یکی از پرامپت‌های زیر رو بنویس\nنکته: واتساپ خودش برای فارسی تبدیل به متن نداره و ChatGPT رایگان فایل صوتی قبول نمی‌کنه.\n\n۳ پرامپت:\n1. متن کامل و خلاصه:\n\"Transcribe this voice message in Persian exactly as spoken. Then give me: a 3-line summary, any question I was asked, and anything I need to do, with dates.\"\n2. فقط نکته‌ها:\n\"Don't transcribe. Just list in Persian the 5 most important points of this voice message and what the sender wants from me.\"\n3. کلاس یا جلسه:\n\"This is a recording of a class. Write clean Persian notes with headings, the key definitions, and any homework or dates mentioned. Mark anything you could not hear clearly.\"\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-10-0600",
-      "caption_starts": "می‌خوای به استاد خارجی ایمیل بزنی؟ اولین ایمیلت همه‌چیزه، با",
-      "keywords": [
-        "استاد"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۳ پرامپت ایمیل به استاد و انگیزه‌نامه 👇\nاول این‌ها رو آماده کن: چکیده‌ی ۲ مقاله‌ی اخیر استاد، رزومه‌ت، و یه خط که چرا این آزمایشگاه.\n\n1. ایمیل اول:\n\"Write a 150-word email to Professor ___ about PhD openings for ___ (term). Use my CV: ___ and two abstracts of their recent papers: ___. Name one idea from their work and tie it to my experience. Plain, polite, no flattery. Include a subject line.\"\n2. انگیزه‌نامه (SOP):\n\"My notes in Persian about my background and why this program: ___. Write a 600-word SOP in English: a concrete opening, my experience, why this program and professor, my plan after graduation. No clichés.\"\n3. نقد سخت‌گیرانه:\n\"Act as a strict admissions professor. Critique this email/SOP: ___. List every vague sentence, claim without evidence and cliché, then rewrite only the weak parts.\"\n\nیادت باشه: هر اسم مقاله یا عددی که نوشت رو با سایت استاد چک کن.\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-10-1530",
-      "caption_starts": "قرارداد اجاره رو قبل از امضا بده هوش مصنوعی بخونه؛ بندهای به",
-      "keywords": [
-        "قرارداد"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۳ پرامپت برای چک کردن قرارداد 👇\nاول اسم، کد ملی، شماره‌ی حساب و آدرس رو بپوشون، بعد عکس یا PDF قرارداد رو تو جمنای یا ChatGPT آپلود کن. جای tenant نقش خودت رو بنویس (employee، buyer...).\n\n1. بندهای به ضرر من:\n\"I am the tenant. Read this Persian rental contract and list in Persian: every clause that favors the other side, every penalty and its amount, how either side can cancel, and anything a standard contract has that this one lacks.\"\n2. ترجمه به زبون ساده:\n\"Rewrite each clause of this contract in simple spoken Persian, one line per clause, keeping the clause numbers. Mark with ⚠️ any clause a careful person should ask about.\"\n3. سؤال‌ها برای جلسه‌ی امضا:\n\"Give me 7 questions in Persian to ask before signing, ordered by importance, each with the clause number.\"\n\nیادت باشه: هوش مصنوعی جای وکیل نیست؛ برای قرارداد بزرگ با وکیل چک کن.\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-10-29-0600",
-      "caption_starts": "هفت تا برنامه‌ی رایگان اومده که جای فتوشاپ و ایلاستریتور و پریمیر رو می‌گیرن",
-      "keywords": [
-        "طراحی",
-        "آرت‌کرفت",
-        "artcraft",
-        "photocraft"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nهر هفت تا برنامه‌ی ArtCraft و لینکشون 🎨\n\nهمه از یه جا نصب می‌شن: getartcraft.com/apps\nسورس‌کد و نسخه‌های تازه: github.com/storytold/artcraft\n\n۱. PhotoCraft، جای فتوشاپ، ویرایش عکس\n۲. VectorCraft، جای ایلاستریتور، کار وکتور\n۳. FilmCraft، جای پریمیر، تدوین ویدیو\n۴. LightCraft، جای لایت‌روم، رتوش و مدیریت عکس\n۵. EffectCraft، جای افترافکتس، موشن گرافیک\n۶. DesignCraft، جای ایندیزاین، صفحه‌آرایی\n۷. PdfCraft، جای اکروبات، کار با PDF\n\nنکته‌ها:\n• رایگان و متن‌باز، بدون اشتراک و بدون حساب. ویندوز و مک و لینوکس، چندتاش تو مرورگر هم اجرا می‌شه.\n• با Rust و از صفر نوشته شده، نه از کد خود ادوبی.\n• آلفاست. فایل پروژه‌ی پریمیر و ایندیزاین رو باز نمی‌کنه، پس فعلا کنار نرم‌افزار اصلیت نگهش دار، نه جاش.\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-10-29-1530",
-      "caption_starts": "افزونه‌ی ChatGPT توی کروم دیگه فقط حرف نمی‌زنه، خودش تب‌ها رو دست می‌گیره",
-      "keywords": [
-        "تب",
-        "tab",
-        "افزونه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nراه انداختن افزونه‌ی ChatGPT تو کروم 🧩\n\n۱. افزونه‌ی ChatGPT رو از Chrome Web Store نصب کن و با حساب خودت وارد شو. روی همه‌ی پلن‌ها، حتی رایگان، کار می‌کنه.\n۲. آیکون افزونه رو بزن تا پنل کناری باز شه. بالای پنل دو حالت داری: Chat و Work.\n۳. Chat تب‌های بازت رو می‌خونه. تو سؤالت @chrome رو بنویس، مثلا «این سه تا محصول رو از نظر قیمت و گارانتی مقایسه کن».\n۴. Work خودش کار می‌کنه: فرم پر می‌کنه، پیام می‌فرسته، فایل دانلود می‌کنه و تب‌ها رو دسته‌بندی می‌کنه.\n۵. از اپ دسکتاپ ChatGPT هم می‌شه: Settings بعد Computer Use، مرورگرت رو انتخاب کن.\n\nمهم:\n• تو Work به هر تبی که توش لاگین هستی دسترسی داره. قبلش تب بانک و ایمیل اصلی رو ببند.\n• یه پنجره‌ی جدا باز کن و فقط تب‌هایی که لازمه توش بذار.\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-10-30-0600",
-      "caption_starts": "به‌جای اینکه ده بار جزوه رو بخونی، بذار ازت امتحان بگیره",
-      "keywords": [
-        "جزوه",
-        "آزمون",
-        "quiz"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nساخت آزمون و فلش‌کارت از جزوه، قدم به قدم 📝\n\n۱. برو notebooklm.google.com و با حساب گوگل وارد شو\n۲. New notebook رو بزن، بعد Add source: PDF جزوه، فایل Word، لینک، یا ویدیوی یوتیوب\n۳. چند منبع از یه درس رو با هم بریز، جواب‌ها بهتر می‌شه\n۴. تو پنل Studio گزینه‌ی Quiz یا Flashcards رو بزن\n۵. روی Customize بزن: زبان رو فارسی بذار، تعداد سؤال رو بگو و بگو از کدوم فصل\n۶. سؤال‌ها رو می‌تونی ویرایش کنی و درباره‌ی هر جواب باهاش چت کنی\n۷. سؤالی که غلط زدی رو علامت بزن و آخرش فقط همون‌ها رو دوباره بزن\n\nنکته‌ها:\n• با حساب معمولی گوگل کار می‌کنه، سقف مصرف داره و بعضی قابلیت‌ها پولیه\n• گاهی چیزی رو اشتباه می‌فهمه، عددها و تعریف‌ها رو با جزوه چک کن\n• گوگل ایران رو تو لیست کشورهای پشتیبانی‌شده نذاشته\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-10-30-1530",
-      "caption_starts": "اگه جمینای رو رایگان استفاده می‌کنی، از ۹ اکتبر فقط Flash-Lite برات مونده",
-      "keywords": [
-        "فلش",
-        "flash",
-        "فلش‌لایت"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nجایگزین‌های رایگانی که کار رو راه می‌ندازن 🆓\n\n۱. Kimi (kimi.com)\nچت رایگان، ساخت اسلاید و سایت، و Researcher برای تحقیق با منبع\n\n۲. DeepSeek (chat.deepseek.com)\nرایگان، برای ریاضی و کد خوبه، فارسی هم می‌فهمه\n\n۳. Qwen (chat.qwen.ai)\nرایگان، فایل و عکس قبول می‌کنه، متن بلند رو خوب خلاصه می‌کنه\n\n۴. Claude (claude.ai)\nپلن رایگان داره، برای نوشتن و ویرایش متن از همه بهتره\n\n۵. Copilot (copilot.microsoft.com)\nرایگان، جست‌وجوی وب داره و منبع می‌ذاره\n\n۶. Perplexity (perplexity.ai)\nبرای سؤالی که منبع می‌خواد، نسخه‌ی رایگانش کافیه\n\nنکته‌ها:\n• برای کار روزمره همون Flash-Lite کافیه. سراغ بقیه برو وقتی جواب کوتاه و سطحی شد.\n• هیچ‌کدومشون رو برای اطلاعات حساس و شخصی استفاده نکن.\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-10-31-1530",
-      "caption_starts": "کیمی یه دستیار هوش مصنوعی رایگانه که برات اسلاید و سایت چندصفحه‌ای می‌سازه",
-      "keywords": [
-        "کیمی",
-        "kimi"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nشروع کار با کیمی 🚀\n\n۱. برو kimi.com و با ایمیل یا حساب گوگل ثبت‌نام کن. اپ اندروید و آیفون و نسخه‌ی دسکتاپ هم داره.\n۲. چت معمولی رایگانه، فایل و PDF و عکس هم می‌تونی بدی.\n۳. برای اسلاید یا سایت، حالت OK Computer رو بزن و بگو چی می‌خوای، مثلا «یه ارائه‌ی ۱۰ اسلایدی درباره‌ی X بساز». خروجی قابل ویرایشه.\n۴. برای تحقیق، Researcher رو بزن. خودش می‌گرده و جمع‌بندی با منبع می‌ده.\n۵. فایل اکسل و داده‌ی بزرگ رو هم آپلود کن و بخواه تحلیلش کنه.\n\nنکته‌ها:\n• رایگانه با سقف مصرف. OK Computer تو پلن رایگان چند بار در روزه، پس درخواستت رو کامل بنویس تا هدر نره.\n• ساخت یه شرکت چینیه، پس اطلاعات شخصی و کاری حساس رو نده.\n• فارسی جواب می‌ده ولی اسم‌های خاص رو یه بار چک کن.\n\nکانال دانستنی روز: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-12-1530",
-      "caption_starts": "فردا مصاحبه‌ی کاری داری؟ امشب با هوش مصنوعی تمرینش کن، سؤال ",
-      "keywords": [
-        "مصاحبه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۳ پرامپت تمرین مصاحبه 👇\nاول آگهی و رزومه‌ت رو بچسبون.\n\n1. \"Act as a strict interviewer for this job. One question at a time, score my answer out of 10 and show a stronger version.\"\n2. \"Ask me only the 5 hardest questions for this role, including salary and why I left my last job.\"\n3. \"Here is my answer: ___. Make it shorter and clearer but keep my real experience.\"\n\n۵ سؤال پرتکرار:\n• خودت رو معرفی کن\n• چرا این شرکت؟\n• نقطه‌ضعفت چیه؟\n• یه مشکل سخت که حل کردی\n• چقدر حقوق می‌خوای؟\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-13-0600",
-      "caption_starts": "دانشمندها تو استخون یه دایناسور ۱۱۵ میلیون ساله ردِ گلبول قر",
-      "keywords": [
-        "دایناسور"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nخلاصه‌ی مقاله 👇\n• دایناسور: آراتاسوروس، گوشت‌خوار، حدود ۱۱۵ میلیون سال پیش، سازند رومووالدو، شمال شرق برزیل\n• جای کشف: استخون‌های پا، داخل کانال‌های قدیمی رگ‌ها\n• چی دیدن: ساختارهای بیضی حدود ۲۳ در ۲۰ میکرون، هم‌اندازه‌ی گلبول قرمز\n• شاهد شیمیایی: مولکول هِم B و یه شکل تغییریافته‌ش\n• محافظ: کانی منگنزدار هاوسمانیت\n• تیم: به سرپرستی پروفسور کلیتی گرایس، دانشگاه کرتین استرالیا\n• مجله: PNAS، نوامبر ۲۰۲۶\n• احتیاط: خون یا پروتئین سالم نمونده؛ ردِ شیمیایی و شکل سلول مونده\n\nلینک مقاله: doi.org/10.1073/pnas.2614248123\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-13-1530",
-      "caption_starts": "حقوقت تا آخر ماه نمی‌رسه؟ خرج‌هات رو بده به هوش مصنوعی تا بب",
-      "keywords": [
-        "بودجه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۳ پرامپت بودجه 👇\nقبلش شماره کارت و رمز رو از متن پاک کن.\n\n1. \"Here are my expenses for one month in toman. My income is ___. Group them by category with totals and % of income, and find my 3 biggest leaks. Answer in Persian.\"\n2. \"Make a realistic budget for next month as a table I can paste into Excel: category, limit, last month, difference.\"\n3. \"I want to save ___ toman a month. Which 3 changes would get me there with the least pain?\"\n\nقالب جدول: دسته | سقف ماه | خرج ماه قبل | اختلاف\nجمع‌ها رو یه بار خودت چک کن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-14-0600",
-      "caption_starts": "بچه‌ت هر شب قصه‌ی تازه می‌خواد؟ یه قصه بساز که قهرمانش خودشه",
-      "keywords": [
-        "قصه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۳ پرامپت قصه‌ی شب 👇\n\n1. ۳ تا ۵ سال:\n\"Write a 3-minute bedtime story in very simple Persian for a ___-year-old named ___. Short sentences, lots of repetition, a gentle animal friend, sleepy ending.\"\n2. ۶ تا ۹ سال:\n\"Write a 5-minute bedtime story in Persian where ___ is the brave hero who solves a small problem about ___. End with one kind lesson.\"\n3. قصه‌ی سریالی:\n\"Continue last night's story as chapter ___ with the same hero. Keep it calm, 5 minutes, and end with a small mystery for tomorrow.\"\n\nقبل از خوندن، یه بار خودت قصه رو بخون.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-14-1530",
-      "caption_starts": "برای پیجت کپشن نداری؟ کپشن‌های یه ماه رو تو ۵ دقیقه بگیر",
-      "keywords": [
-        "کپشن"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۳ پرامپت کپشن 👇\n\n1. یه ماه:\n\"I run an Instagram shop selling ___ to ___. Write 30 Persian captions for one month: product posts, behind-the-scenes, questions to followers and one offer a week. Friendly tone, call to action.\"\n2. خط اول:\n\"For this caption, write 5 different first lines in Persian that make people stop scrolling: ___\"\n3. تقویم:\n\"Make a 4-week content calendar for my page as a table: day, post idea, format (post, reel, story), caption hook.\"\n\nقیمت و موجودی رو خودت چک کن و هشتگ‌ها رو تو اینستاگرام سرچ کن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-15-0600",
-      "caption_starts": "عکس قدیمی خانواده رو دوباره زنده کن؛ خش‌ها پاک، رنگ‌ها برگشت",
-      "keywords": [
-        "ترمیم"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۳ پرامپت ترمیم عکس 👇\nعکس رو بدون فلاش و صاف بگیر، بعد تو جمنای یا ChatGPT آپلود کن:\n\n1. ترمیم کامل:\n\"Restore this old photo: remove scratches, dust and stains, fix faded areas and add natural colour. Keep every face exactly the same.\"\n2. فقط تمیز کردن:\n\"Only remove scratches and dust. Do not colour it and do not change any face or detail.\"\n3. رنگ طبیعی:\n\"Colourise this black-and-white photo with realistic colours for the ___s. Keep faces, clothes and background unchanged.\"\n\nهمیشه با عکس اصلی مقایسه کن و اصلش رو نگه دار.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-15-1530",
-      "caption_starts": "لغت انگلیسی حفظ می‌کنی و یادت می‌ره؟ هوش مصنوعی رو معلم خصوص",
-      "keywords": [
-        "لغت"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۳ پرامپت لغت 👇\n\n1. معلم روزانه:\n\"Be my English vocabulary coach. My level is ___ and my goal is ___. Each day give me 10 words with Persian meaning and an example, then quiz me on yesterday's words first.\"\n2. امتحان:\n\"Quiz me on all the words from this chat. One at a time. If I get one wrong, explain it again and ask it later.\"\n3. داستان:\n\"Write a short story in easy English using these words: ___. Bold each one and add the Persian meaning at the end.\"\n\nبرنامه‌ی ۳۰ روزه: روزی ۱۰ لغت، هر جمعه امتحان کل هفته، آخر ماه امتحان ۳۰۰ لغت.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-16-0600",
-      "caption_starts": "تا امتحان چند هفته مونده و نمی‌دونی از کجا شروع کنی؟ برنامه‌",
-      "keywords": [
-        "برنامه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۳ پرامپت برنامه‌ی درسی 👇\n\n1. برنامه:\n\"I have these exams: ___ on these dates: ___. I can study ___ hours a day. Make a day-by-day plan in Persian as a table with breaks, review days and a full revision before each exam.\"\n2. گزارش شب:\n\"Today I finished ___ but not ___. Adjust the rest of my plan without adding more hours.\"\n3. روز آخر:\n\"It is the day before my ___ exam. Make a 6-hour revision plan with short breaks and the 10 most likely topics.\"\n\nقالب جدول: روز | درس | فصل | مرور | تست\nیه روز در هفته رو خالی بذار.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-16-1530",
-      "caption_starts": "یه حیوون یه میلی‌متری ۱۲ روز بدون هیچ محافظی تو فضا موند و ز",
-      "keywords": [
-        "خرس"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۵ حقیقت دیگه درباره‌ی خرس آبی 👇\n\n1. هشت تا پا داره، هر کدوم با چنگک‌های ریز.\n2. اسم «خرس آبی کوچیک» رو یوهان گوتسه، طبیعی‌دان آلمانی، سال ۱۷۷۳ روش گذاشت؛ چون شبیه خرس آروم راه می‌ره.\n3. آزمایش فضایی سال ۲۰۰۷ اسمش TARDIS بود و دانشمندهای سوئدی و آلمانی انجامش دادن.\n4. موقع خشک شدن، بدنش جمع می‌شه و مثل یه دونه‌ی ریز می‌مونه تا دوباره آب برسه.\n5. تحمل تابشش هم خیلی بالاست؛ برای همین دانشمندها دارن بررسی می‌کنن سلول‌هاش چطور DNA و غشا رو سالم نگه می‌دارن.\n\nمنبع: آژانس فضایی اروپا (ESA)\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-17-0600",
-      "caption_starts": "ایمیل انگلیسیت غلط داره؟ قبل از فرستادن، تو ۱۰ ثانیه بده چکش",
-      "keywords": [
-        "گرامر"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۳ پرامپت گرامر 👇\n\n1. چک با دلیل:\n\"Fix the grammar and spelling of my text. Keep my words and tone. Then list each change with a one-line reason in Persian: ___\"\n2. لحن رسمی:\n\"Rewrite this email to sound polite and professional for a professor or manager. Keep it short and keep all facts: ___\"\n3. از فارسی به ایمیل:\n\"Here is what I want to say in Persian: ___. Write it as a clear, natural English email with a subject line.\"\n\nاسم‌ها و عددها رو بعدش خودت چک کن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-17-1530",
-      "caption_starts": "عکس محصول پیجت رو بدون عکاس استودیویی کن؛ فقط با گوشی و یه پ",
-      "keywords": [
-        "محصول"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\n۳ پرامپت عکس محصول 👇\nعکس رو تو نور روز بگیر و تو جمنای یا ChatGPT آپلود کن:\n\n1. سفید استودیویی:\n\"Put this exact product on a clean white studio background with a soft shadow. Do not change the product, logo or label.\"\n2. صحنه:\n\"Place this exact product on a wooden café table with warm morning light. Keep the product unchanged.\"\n3. رنگی برای پست:\n\"Put this exact product on a plain ___ background for an Instagram post, centred, with space at the top for text.\"\n\nقبل از پست، برچسب رو زوم کن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-18-0600",
-      "caption_starts": "حالت معلم ChatGPT رو دیدی؟ جمنای هم یکی دا",
-      "keywords": [
-        "یادگیری",
-        "یاد گیری"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nراهنمای حالت معلم جمنای (Guided Learning) 👇\n۱. برو gemini.google.com یا اپ جمنای\n۲. ابزارها (Tools) > Guided Learning\n۳. موضوع یا سوالت رو بنویس، یا PDF و عکس جزوه رو بفرست\n۴. به‌جای جواب آماده، قدم‌به‌قدم سوال می‌پرسه تا خودت برسی\nتو ChatGPT هم: دکمه‌ی + > Study and learn\n\n۳ پرامپت:\n1. یاد گرفتن از صفر:\n\"Teach me ___ step by step. Don't give me the answer. Ask me one question at a time and wait for my reply. Explain in Persian.\"\n2. حل تمرین:\n\"Here is my homework problem: ___. Don't solve it. Give me one hint at a time and check each step I write.\"\n3. آزمون قبل از امتحان:\n\"Quiz me on this chapter: ___. 10 questions, one by one. After each answer tell me what I got wrong and why, in Persian.\"\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-18-1530",
-      "caption_starts": "مقاله‌ی ۳۰ صفحه‌ای انگلیسی داری؟ تو ۵ دقیقه",
-      "keywords": [
-        "مقاله",
-        "مقالە"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nراهنمای خلاصه‌ی مقاله با NotebookLM 👇\n۱. برو notebooklm.google.com (رایگانه)\n۲. New notebook بزن و PDF مقاله رو آپلود کن\n۳. تو چت سوالت رو بپرس (پرامپت‌های زیر)\n۴. کنار هر جواب شماره‌ی منبع هست؛ بزنی همون تیکه از مقاله رو نشون می‌ده\nجمنای، ChatGPT یا Claude هم PDF می‌گیرن، همین پرامپت‌ها اون‌جا هم کار می‌کنه.\n\n۳ پرامپت:\n1. خلاصه‌ی ۵ دقیقه‌ای:\n\"Summarize this paper in Persian: the question, the method, the 3 main findings and the limitations. Keep technical terms in English in parentheses.\"\n2. فقط بخش مهم:\n\"Which sections and figures of this paper should I read first if I only have 10 minutes? Explain each in 2 lines in Persian.\"\n3. چک فهمیدن:\n\"Ask me 5 questions to test if I understood this paper, then correct my answers in Persian.\"\n\nنکته: عدد و نتیجه‌ی مهم رو با خود مقاله چک کن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-19-0600",
-      "asked": "سوال",
-      "after": "2026-11-19T05:00:00+0000",
-      "keywords": [
-        "سوال",
-        "سؤال",
-        "سوآل"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم بسته‌ی نمونه‌سوال:\n\n۱) از نمونه‌سوال سال قبل یه عکس صاف و واضح بگیر و تو ChatGPT یا جمنای آپلود کن.\n\n۲) پرامپت اول:\n«این نمونه‌سوال امتحان پارساله. سبک سؤال‌ها، سطح سختی و مبحث هر سؤال رو برام لیست کن.»\n\n۳) پرامپت دوم:\n«حالا ۲۰ تا سؤال تازه دقیقاً به همین سبک و همین سطح از همین مبحث‌ها بساز. جواب‌ها رو فعلاً نده.»\n\n۴) بعد از اینکه جواب دادی:\n«جواب‌های من اینه: ... . تصحیح کن، بگو کجا اشتباه کردم و کدوم مبحث رو باید دوباره بخونم.»\n\nنکته: جواب‌های عددی و فرمول‌ها رو خودت با جزوه چک کن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-19-1530",
-      "asked": "ضبط",
-      "after": "2026-11-19T14:30:00+0000",
-      "keywords": [
-        "ضبط"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم جزوه‌ساز کلاس:\n\n۱) فایل صوتی جلسه رو تو notebooklm.google.com به‌عنوان منبع اضافه کن.\n\n۲) این سه تا رو پشت سر هم بفرست:\n\n«از این فایل صوتی یه جزوه‌ی مرتب فارسی بساز: سرفصل‌ها، تعریف‌ها، فرمول‌ها و چیزهایی که استاد تأکید کرد.»\n\n«هر جای فایل که استاد گفت این مهمه یا امتحان میاد رو جدا لیست کن.»\n\n«از همین محتوا ۲۰ تا سؤال کوتاه با جواب بساز، از آسون به سخت.»\n\n۳) از بخش Studio فلش‌کارت و آزمون بگیر.\n\nنکته: روی فارسیِ تند اشتباه می‌کنه، عدد و فرمول رو خودت چک کن."
-    },
-    {
-      "id": "n2026-11-20-0600",
-      "asked": "فلش",
-      "after": "2026-11-20T05:00:00+0000",
-      "keywords": [
-        "فلش"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم بسته‌ی فلش‌کارت:\n\n۱) جزوه یا PDF فصل رو آپلود کن.\n\n۲) این رو بفرست:\n\n«از این فصل ۵۰ تا فلش‌کارت بساز. یه طرف سؤال کوتاه، طرف دیگه جواب حداکثر دو خط. فقط مفاهیم امتحانی. خروجی رو جدول دو ستونی بده: سؤال | جواب.»\n\n۳) بعدش:\n\n«۱۰ تا از سخت‌ترین‌هاش رو جدا کن و برای هرکدوم یه مثال بزن.»\n\n۴) جدول رو کپی کن تو یه فایل txt، تو Anki بزن Import و جداکننده رو Tab یا | بذار.\n\nانکی رایگانه و آفلاین هم کار می‌کنه."
-    },
-    {
-      "id": "n2026-11-20-1530",
-      "asked": "منبع",
-      "after": "2026-11-20T14:30:00+0000",
-      "keywords": [
-        "منبع"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم بسته‌ی منبع‌یابی:\n\n۱) برای پیدا کردن مقاله: consensus.app، elicit.com، semanticscholar.org و scholar.google.com\n\n۲) پرامپت مرور ادبیات:\n\n«سؤال پژوهشی من اینه: ... . مقاله‌های کلیدی این حوزه رو با عنوان، نویسنده، سال و DOI بیار و برای هرکدوم یافته‌ی اصلی رو یه خط بنویس.»\n\n۳) بعدش:\n\n«این مقاله‌ها رو بر اساس رویکردشون دسته‌بندی کن و بگو کجاها با هم اختلاف نظر دارن.»\n\n۴) قانون همیشگی: هر منبع رو با DOI یا عنوان تو Google Scholar سرچ کن. باز نشد، تو مقاله‌ت ننویس."
-    },
-    {
-      "id": "n2026-11-21-0600",
-      "asked": "ایمیل",
-      "after": "2026-11-21T05:00:00+0000",
-      "keywords": [
-        "ایمیل"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم سه قالب ایمیل:\n\n۱) ایمیل عادی به استاد:\n«این متن فارسی رو به ایمیل رسمی انگلیسی به استاد دانشگاه تبدیل کن. کوتاه، مؤدب، بدون اغراق. موضوع ایمیل رو هم بنویس: ...»\n\n۲) کوتاه‌کردن:\n«همین ایمیل رو ۳۰ درصد کوتاه‌تر کن و جمله‌های تعارفی رو بردار.»\n\n۳) درخواست پذیرش:\n«رزومه و علاقه‌ی پژوهشی من اینه: ... . یه ایمیل درخواست پذیرش به این استاد بنویس و به یکی از مقاله‌هاش اشاره کن. حداکثر ۱۵۰ کلمه.»\n\nقبل از ارسال، اسم و عنوان استاد و اسم دانشگاه رو خودت چک کن."
-    },
-    {
-      "id": "n2026-11-21-1530",
-      "asked": "حافظه",
-      "after": "2026-11-21T14:30:00+0000",
-      "keywords": [
-        "حافظه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم برنامه‌ی مرور:\n\nجدول فاصله‌ها برای هر مبحث:\nمرور ۱: همون روز، شب\nمرور ۲: فردا\nمرور ۳: سه روز بعد\nمرور ۴: یک هفته بعد\nمرور ۵: دو هفته بعد\n\nروش پنج دقیقه‌ای:\n۱) کتاب و جزوه رو ببند.\n۲) پنج دقیقه هرچی از مبحث یادته روی کاغذ سفید بنویس.\n۳) بعد جزوه رو باز کن و فقط چیزهایی که جا انداختی رو با رنگ دیگه اضافه کن.\n۴) دفعه‌ی بعد فقط همون رنگ دیگه‌ها رو مرور کن.\n\nهمین کار ساده جای ساعت‌ها دوباره‌خوانی رو می‌گیره."
-    },
-    {
-      "id": "n2026-11-22-0600",
-      "asked": "پایان",
-      "after": "2026-11-22T05:00:00+0000",
-      "keywords": [
-        "پایان"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم بسته‌ی پایان‌نامه:\n\n۱) اسکلت:\n«موضوع پایان‌نامه‌ی من اینه: ... . رشته: ... . روش: ... . یه ساختار کامل بده: فصل‌ها، زیربخش‌ها، یک خط توضیح برای هر زیربخش و تعداد صفحه‌ی تقریبی.»\n\n۲) تیز کردن سؤال:\n«سه نسخه از سؤال اصلی پژوهش من بنویس، از کلی به دقیق، و بگو هرکدوم چه داده‌ای لازم داره.»\n\n۳) نقد فصل خودت:\n«این بخش رو خودم نوشتم. متن رو بازنویسی نکن. فقط بگو ساختارش کجا می‌لنگه، کدوم ادعا بدون پشتوانه‌ست و کجا تکرار داره.»\n\nمتن نهایی رو خودت بنویس، همون چیزیه که ازت می‌پرسن."
-    },
-    {
-      "id": "n2026-11-22-1530",
-      "asked": "ویدیو",
-      "after": "2026-11-22T14:30:00+0000",
-      "keywords": [
-        "ویدیو"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم روش ویدیو:\n\n۱) لینک ویدیو رو تو notebooklm.google.com به‌عنوان منبع اضافه کن.\n\n۲) پرامپت اول:\n«از این ویدیو یه خلاصه‌ی فارسی بساز و کنار هر بخش دقیقه‌ی مربوطه رو بنویس.»\n\n۳) پرامپت دوم:\n«فقط دنبال این مفهومم: ... . بگو تو کدوم دقیقه‌ها توضیح داده شده و خلاصه‌ی همون قسمت رو بنویس.»\n\n۴) پرامپت سوم:\n«از همین ویدیو ۱۰ تا سؤال امتحانی با جواب بساز.»\n\nاگه ویدیو زیرنویس نداشته باشه جواب نمی‌ده، چون متن رو از زیرنویس می‌خونه."
-    },
-    {
-      "id": "n2026-11-23-0600",
-      "asked": "ساده",
-      "after": "2026-11-23T05:00:00+0000",
-      "keywords": [
-        "ساده"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم سه پرامپت فهمیدن:\n\n۱) سه سطح:\n«این مفهوم رو سه بار توضیح بده: برای بچه‌ی ده ساله، برای دانشجوی همین رشته، و در حد جواب امتحان. مفهوم: ...»\n\n۲) مثال روزمره:\n«همین رو با یه مثال از زندگی روزمره و بدون فرمول توضیح بده.»\n\n۳) امتحان خودت:\n«من این مفهوم رو اینجوری فهمیدم: ... . بهم نگو آفرین. فقط بگو کجاش غلطه، کجاش ناقصه و چی رو جا انداختم.»\n\nتو ChatGPT از منوی ابزارها حالت مطالعه (study and learn) رو هم روشن کن، رو نسخه‌ی رایگان هست."
-    },
-    {
-      "id": "n2026-11-23-1530",
-      "asked": "بورسیه",
-      "after": "2026-11-23T14:30:00+0000",
-      "keywords": [
-        "بورسیه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم بسته‌ی انگیزه‌نامه:\n\n۱) ساختار:\n«این یادداشت‌های خام من رو به ساختار انگیزه‌نامه تبدیل کن: پاراگراف اول، سوابق، چرا این دانشگاه، برنامه‌ی آینده. متن نهایی ننویس، فقط بگو هر پاراگراف چی باید بگه. یادداشت‌ها: ...»\n\n۲) نقد متن خودت:\n«این انگیزه‌نامه رو خودم نوشتم. بازنویسی نکن. جمله‌های کلیشه‌ای و ادعاهای بدون مثال رو علامت بزن و بگو کجا باید ماجرای واقعی اضافه کنم.»\n\n۳) مخصوص‌سازی:\n«این برنامه‌ی تحصیلی دانشگاه رو بخون و بگو کجای متن من باید به استاد یا درس مشخص اشاره کنم.»"
-    },
-    {
-      "id": "n2026-11-24-0600",
-      "asked": "خواب",
-      "after": "2026-11-24T05:00:00+0000",
-      "keywords": [
-        "خواب"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم برنامه‌ی شب امتحان:\n\n۱) سخت‌ترین مبحث رو برای یک ساعت آخر قبل خواب بذار، نه اول شب.\n\n۲) بعد از مرور، گوشی رو کنار بذار. نیم ساعت فاصله بین صفحه و خواب.\n\n۳) صبح، قبل از هر چیز، همون مبحث رو پنج دقیقه با کتاب بسته مرور کن.\n\n۴) اگه شب کم خوابیدی، چرت بیست دقیقه‌ای بعدازظهر. بیشتر از سی دقیقه نه، چون گیج بیدار می‌شی.\n\n۵) شب قبل امتحان، بیداری کامل بدترین انتخابه. سه ساعت خواب هم از صفر بهتره."
-    },
-    {
-      "id": "n2026-11-24-1530",
-      "asked": "خلاصه",
-      "after": "2026-11-24T14:30:00+0000",
-      "keywords": [
-        "خلاصه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم بسته‌ی شب امتحان:\n\n۱) همه‌ی جزوه‌ها و PDFها رو تو یه نوت‌بوک تو notebooklm.google.com بریز.\n\n۲) برگه‌ی خلاصه:\n«از همه‌ی این منبع‌ها یه برگه‌ی خلاصه‌ی یک صفحه‌ای بساز: فقط تعریف‌ها، فرمول‌ها و نکته‌هایی که بیشترین احتمال سؤال دارن.»\n\n۳) نقشه‌ی ذهنی: از بخش Studio گزینه‌ی Mind Map رو بزن.\n\n۴) آزمون آخر:\n«۳۰ تا سؤال کوتاه ازم بپرس، یکی یکی. بعد از هر جواب بگو درسته یا نه و کجای جزوه رو دوباره بخونم.»\n\nخلاصه رو یه بار با دست بازنویسی کن، چند برابر بیشتر می‌مونه."
-    },
-    {
-      "id": "n2026-11-25-0600",
-      "asked": "کد",
-      "after": "2026-11-25T05:00:00+0000",
-      "keywords": [
-        "کد"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم سه پرامپت کد:\n\n۱) دیباگ یاد بده:\n«این کد و این ارور رو ببین. جواب درست رو ننویس. فقط بگو ارور یعنی چی و اولین جایی که باید دنبال مشکل بگردم کجاست.»\n\n۲) بعد از حل شدن:\n«کدم کار می‌کنه. بگو کجاش رو می‌شد تمیزتر یا سریع‌تر نوشت و چرا، در حد کسی که تازه یاد می‌گیره.»\n\n۳) تمرین:\n«سه تمرین شبیه همین بساز، از ساده به سخت، بدون جواب. جواب‌ها رو فقط وقتی خواستم بده.»\n\nکدی که نمی‌فهمی چی کار می‌کنه رو تحویل نده."
-    },
-    {
-      "id": "n2026-11-25-1530",
-      "asked": "خط",
-      "after": "2026-11-25T14:30:00+0000",
-      "keywords": [
-        "خط"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم روش تایپ جزوه:\n\n۱) از صفحه‌ها عکس عمود و با نور یکدست بگیر.\n\n۲) پرامپت اول:\n«این عکس‌ها جزوه‌ی دست‌نویسه. متنش رو دقیق تایپ کن و چیزی از خودت اضافه نکن. هر جا ناخوانا بود بنویس [ناخوانا].»\n\n۳) پرامپت دوم:\n«همین متن رو با عنوان و زیرعنوان مرتب کن و فرمول‌ها رو جدا بنویس.»\n\n۴) پرامپت سوم:\n«از همین متن ۱۵ تا سؤال کوتاه با جواب بساز.»\n\nعدد و فرمول رو خودت با عکس تطبیق بده، بیشترین اشتباه همون‌جاست."
-    },
-    {
-      "id": "n2026-11-26-0600",
-      "asked": "ورد",
-      "after": "2026-11-26T05:00:00+0000",
-      "keywords": [
-        "ورد"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم راه آوردن هوش مصنوعی داخل سند:\n\n۱) Google Docs: منوی Extensions بعد Add-ons بعد Get add-ons، دنبال افزونه‌های نوشتن بگرد و رایگان‌هاش رو نصب کن.\n\n۲) Word: تب Insert بعد Add-ins بعد Get Add-ins.\n\n۳) بدون نصب: فایل رو مستقیم تو ChatGPT یا جمنای آپلود کن.\n\n۴) پرامپت‌ها:\n«این متن رو روان‌تر کن ولی لحن و معنی رو عوض نکن.»\n«بگو کدوم پاراگراف‌ها اضافه‌ان و چرا.»\n«این متن رو به یه خلاصه‌ی ده خطی تبدیل کن.»\n\nسند محرمانه رو آپلود نکن."
-    },
-    {
-      "id": "n2026-11-26-1530",
-      "asked": "رزومه",
-      "after": "2026-11-26T14:30:00+0000",
-      "keywords": [
-        "رزومه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم سه پرامپت رزومه:\n\n۱) ساختن:\n«این‌ها همه‌ی کارهاییه که کردم: [درس‌ها، پروژه‌ها، کار پاره‌وقت، کار داوطلبانه]. برام بولت‌پوینت رزومه بنویس، با فعل‌های قوی و عدد هر جا که می‌شه.»\n\n۲) تنظیم برای آگهی:\n«این متن آگهیه: [...]. رزومه‌م رو برای همین آگهی تنظیم کن. هیچ چیزی که انجام ندادم رو اضافه نکن.»\n\n۳) نقد:\n«مثل یه استخدام‌کننده به رزومه‌م از ۱۰ نمره بده و سه خط ضعیفش رو بگو.»\n\nقالب: تو canva.com بنویس Resume و یه قالب ساده‌ی یک‌صفحه‌ای بردار.\n\nپرامپت‌های انگلیسی هم تو اسلایدهاست.\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-27-0600",
-      "asked": "نمودار",
-      "after": "2026-11-27T05:00:00+0000",
-      "keywords": [
-        "نمودار"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم روش Napkin:\n\n۱) برو napkin.ai و با ایمیل یا حساب گوگل ثبت‌نام کن. پلن رایگان کارت نمی‌خواد.\n۲) یه صفحه‌ی جدید بساز و متنت رو بچسبون.\n۳) کنار پاراگراف دکمه‌ی Generate Visual رو بزن و یکی از مدل‌ها رو انتخاب کن.\n۴) خروجی PNG یا PDF بگیر.\n\nسه پرامپت برای ساختن متن نمودارپسند با ChatGPT:\n«[مبحث] رو در ۵ قدم کوتاه توضیح بده، هر قدم یه خط.»\n«[الف] و [ب] رو در ۴ ویژگی با هم مقایسه کن، هر ویژگی یه خط.»\n«مراحل [فرایند] رو به ترتیب زمانی، هر مرحله یه خط بنویس.»\n\nاگه فارسی تو نمودار به‌هم ریخت، متن رو انگلیسی بده.\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-27-1530",
-      "asked": "مکالمه",
-      "after": "2026-11-27T14:30:00+0000",
-      "keywords": [
-        "مکالمه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم ۵ سناریوی تمرین. حالت صوتی رو روشن کن و یکی رو بگو:\n\n۱) «You are my English speaking partner. Talk about my day. Ask one question at a time.»\n۲) «Role-play: you are the interviewer for my student visa. Ask me the usual questions.»\n۳) «Role-play: you are a professor. I'm asking for an extension on my assignment.»\n۴) «Role-play: we're at an airport check-in and my bag is overweight.»\n۵) «Role-play: a job interview for a part-time job in a café.»\n\nبعد از هر کدوم بگو:\n«After each answer, repeat my sentence back the correct way.»\nو آخرش:\n«List 10 words I needed today and didn't know.»\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-28-0600",
-      "asked": "فرمول",
-      "after": "2026-11-28T05:00:00+0000",
-      "keywords": [
-        "فرمول"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم ۱۰ فرمول پرکاربرد اکسل:\n\nSUM جمع\nAVERAGE میانگین\nAVERAGEIF میانگین با شرط\nCOUNTIF شمارش با شرط\nIF اگر... آنگاه\nVLOOKUP یا XLOOKUP پیدا کردن از جدول دیگه\nROUND گرد کردن\nMAX و MIN بیشترین و کمترین\nRANK رتبه‌بندی\nCONCAT چسبوندن متن\n\nپرامپت:\n«شیت من: ستون A ...، ستون B ...، داده‌ها از ردیف ۲ تا ... . این رو می‌خوام: ... . فرمول و مراحلش رو بده.»\nفرمول ارور داد:\n«این فرمول #N/A می‌ده: ... . چرا؟ درستش کن.»\n\nاگه ارور داد، کاما رو به نقطه‌ویرگول عوض کن.\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-29-0600",
-      "asked": "نمره",
-      "after": "2026-11-29T05:00:00+0000",
-      "keywords": [
-        "نمره"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم چهار پرامپت نمره:\n\n۱) «این صورت تکلیف و معیارهای نمره‌دهیه: [...]. یادت بمونه.»\n۲) «مقاله‌م رو با همین معیارها نمره بده. برای هر معیار نمره بده و جمله‌ای که نمره‌م رو کم کرده عیناً بیار.»\n۳) «متنم رو بازنویسی نکن. فقط سه تغییری که بیشترین نمره رو اضافه می‌کنه بگو.»\n۴) «یه استاد سخت‌گیر چه سه سؤالی درباره‌ی استدلال من می‌پرسه؟»\n\nنمره‌ش تقریبیه، ولی ضعف‌ها رو قبل از تحویل نشون می‌ده.\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-29-1530",
-      "asked": "داده",
-      "after": "2026-11-29T14:30:00+0000",
-      "keywords": [
-        "داده"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم پرامپت‌های تحلیل داده:\n\nقبلش: ردیف اول اسم ستون‌ها، هر ردیف یه نمونه.\n\n۱) «یه نمودار میله‌ای از میانگین [ستون] برای هر [ستون] بکش. محورها رو واضح نام‌گذاری کن.»\n۲) «سه روند مهم این داده‌ها رو به فارسی ساده توضیح بده.»\n۳) «داده‌ی پرت یا عجیب داره؟ کدوم ردیف‌ها؟»\n۴) «نمودار رو PNG بده و یه پاراگراف برای گزارش کار درباره‌ش بنویس.»\n\nعکس جدول نده، خود فایل اکسل یا CSV رو بده.\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-30-0600",
-      "asked": "ارائه",
-      "after": "2026-11-30T05:00:00+0000",
-      "keywords": [
-        "ارائه",
-        "ارایه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم چهار پرامپت تمرین ارائه:\n\n۱) «یه ارائه‌ی ۵ دقیقه‌ای درباره‌ی [موضوع] دارم. نقش استادم رو بازی کن: گوش بده، بعد سه سؤال سخت یکی‌یکی بپرس.»\n۲) حالت صوتی رو روشن کن و با صدای بلند ارائه بده.\n۳) «بگو کجا گنگ، طولانی یا تکراری بودم.»\n۴) «یه جمله‌ی شروع قوی و یه جمله‌ی پایان برای این ارائه بده.»\n\nسؤالی که جوابش رو بلد نبودی رو قبل از کلاس بخون.\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-11-30-1530",
-      "asked": "رفرنس",
-      "after": "2026-11-30T14:30:00+0000",
-      "keywords": [
-        "رفرنس"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n\nاینم پرامپت‌ها و چک‌لیست رفرنس:\n\n۱) «این منبع‌ها رو به سبک APA ویرایش ۷ بنویس. فقط از اطلاعاتی که دادم استفاده کن. هر چی کم بود بنویس [missing]، حدس نزن.»\n۲) «به ترتیب الفبا مرتبشون کن و ارجاع داخل متن هر کدوم رو بده.»\n۳) «همین فهرست رو به سبک Harvard تبدیل کن.»\n\nچک‌لیست:\n✔️ نویسنده‌ها، سال، عنوان، مجله، شماره، صفحه، DOI\n✔️ هر DOI رو یه بار تو مرورگر باز کن\n✔️ هیچ‌وقت نخواه خودش منبع پیدا کنه\n✔️ فقط منبعی که خوندی\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-01-0600",
-      "asked": "مسئله",
-      "after": "2026-12-01T05:00:00+0000",
-      "keywords": [
-        "مسئله",
-        "مساله"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nاینم پرامپت‌های حل قدم‌به‌قدم:\n\n۱) معادله‌ها: Photomath، از مسئله عکس بگیر و Steps رو بزن. رایگانه و فارسی داره.\n\n۲) مسئله‌ی متنی، عکسش رو تو جمنای بفرست:\n«قدم به قدم حلش کن و هر قدم رو به فارسی ساده توضیح بده.»\n\n۳) یادگرفتن به‌جای جواب گرفتن:\n«فقط قدم اول رو بگو. صبر کن من قدم بعدی رو بنویسم.»\n\n۴) پیدا کردن اشتباه خودت:\n«این راه‌حل منه. بگو اولین اشتباهم کدوم خطه و چرا.»\n\n۵) بعد از حل:\n«یه مسئله‌ی شبیه همین ولی کمی سخت‌تر بده، بدون جواب.»\n\nجواب آخر رو با ماشین‌حساب یا جواب کتاب چک کن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-01-1530",
-      "asked": "چکیده",
-      "after": "2026-12-01T14:30:00+0000",
-      "keywords": [
-        "چکیده"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nاینم ۶ سؤال مقاله‌خوانی. PDF رو تو ChatGPT یا جمنای بفرست و یکی‌یکی بپرس:\n\n۱) «سؤال اصلی این مقاله چیه و جوابش در سه خط چیه؟»\n۲) «روش تحقیق، تعداد نمونه و داده‌هاش رو بگو و بگو کجای مقاله نوشته.»\n۳) «یافته‌ی اصلی با عددش چیه؟ جدول یا شکلش رو هم بگو.»\n۴) «محدودیت‌هایی که خود نویسنده‌ها گفتن چیه؟ عین جمله رو بیار.»\n۵) «این مقاله به این سؤال تحقیق من کمک می‌کنه یا نه؟ سؤال من: ...»\n۶) «سه منبع مهمی که این مقاله بهشون ارجاع داده رو بگو.»\n\nهر عدد یا جمله‌ای که می‌خوای بیاری رو تو خود PDF پیدا کن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-02-1530",
-      "asked": "معادله",
-      "after": "2026-12-02T14:30:00+0000",
-      "keywords": [
-        "معادله"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nاینم مراحل فرمول در ورد:\n\n۱) از فرمول عکس بگیر و تو جمنای یا ChatGPT بفرست:\n«Convert this formula to LaTeX. Output only the LaTeX code.»\n\n۲) چند فرمول با هم:\n«Convert each formula in this photo to LaTeX, one per line, numbered.»\n\n۳) تو ورد Alt و = رو بزن. از تب Equation گزینه‌ی LaTeX رو انتخاب کن.\n\n۴) کد رو بچسبون و از Convert گزینه‌ی Professional رو بزن.\n\n۵) راه دوم: Insert بعد Equation بعد Ink Equation و فرمول رو با موس بنویس.\n\nاندیس‌ها و پرانتزها رو با عکس اصلی چک کن. ورد ۲۰۱۶ به بعد این رو داره.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-03-0600",
-      "asked": "تقویم",
-      "after": "2026-12-03T05:00:00+0000",
-      "keywords": [
-        "تقویم"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nاینم ۴ پرامپت برنامه‌ریزی:\n\n۱) «امتحان‌هام: [درس و تاریخ]. فصل‌ها: [...]. روزی [ساعت] وقت دارم. برنامه‌ی روزبه‌روز بده و دو روز آخر فقط مرور باشه.»\n\n۲) «درس‌هایی که توش ضعیف‌ترم: [...]. وقت بیشتری بهشون بده و روزهای مرورشون رو جدا کن.»\n\n۳) «همین رو جدول کن: تاریخ، درس، فصل، نوع کار (خوندن، تست، مرور).»\nتو جمنای زیر جدول Export to Sheets رو بزن.\n\n۴) «دیروز نتونستم بخونم. بقیه‌ی برنامه رو دوباره بچین ولی مرور آخر رو حذف نکن.»\n\nبرنامه رو واقعی بچین: از ساعت‌هایی که واقعاً آزادی بنویس، نه ایده‌آل.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-03-1530",
-      "asked": "تایپ",
-      "after": "2026-12-03T14:30:00+0000",
-      "keywords": [
-        "تایپ"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nاینم مراحل تایپ صوتی فارسی:\n\n۱) تو docs.google.com یه سند باز کن (کروم، اج یا سافاری روی کامپیوتر).\n۲) منوی Tools بعد Voice typing.\n۳) بالای میکروفون زبان رو فارسی کن و روی میکروفون بزن.\n۴) آروم و واضح حرف بزن. علامت‌ها رو آخر کار خودت بذار.\n\nبعدش متن رو تو ChatGPT یا جمنای بچسبون:\n«این متن رو نوشتاری و مرتب کن و نقطه‌گذاری کن، ولی حرفی اضافه نکن.»\n«همین رو به پاراگراف‌های کوتاه با تیتر تقسیم کن.»\n\nاسم‌ها و اصطلاح‌های تخصصی رو آخر کار یه بار چک کن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-04-0600",
-      "asked": "پیام",
-      "after": "2026-12-04T05:00:00+0000",
-      "keywords": [
-        "پیام"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nاینم روش خوندن ویس:\n\n۱) تو تلگرام یا واتساپ ویس رو ذخیره یا Share کن.\n۲) تو gemini.google.com یا اپ جمنای فایل رو آپلود کن. نسخه‌ی رایگان تا ۱۰ دقیقه صوت قبول می‌کنه.\n۳) پرامپت:\n«متن کامل این ویس رو بنویس، بعد در ۵ خط خلاصه‌ش کن و کارهایی که باید انجام بدم رو جدا لیست کن.»\n۴) برای جواب دادن:\n«یه جواب کوتاه و مؤدبانه به این ویس بنویس.»\n\nنسخه‌ی رایگان ChatGPT فایل صوتی نمی‌گیره.\nاسم‌ها و تاریخ‌ها رو با خود ویس چک کن و ویس خصوصی بقیه رو آپلود نکن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-04-1530",
-      "asked": "گزارش",
-      "after": "2026-12-04T14:30:00+0000",
-      "keywords": [
-        "گزارش"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nاینم ۴ پرامپت گزارش کار:\n\n۱) «آزمایشم این بود: [...]. اسکلت گزارش کار بده و زیر هر بخش بنویس چی باید بیاد. متن نهایی ننویس.»\n\n۲) «این اعداد اندازه‌گیری منه: [...]. یه جدول با واحد بساز و خطای نسبی رو با فرمولش حساب کن.»\n\n۳) «نتیجه‌ی من با مقدار مرجع [...] فرق داره. سه منبع خطای احتمالی تو این آزمایش رو بگو.»\n\n۴) «این بخش بحث رو خودم نوشتم. بازنویسی نکن، فقط بگو کجا ادعای بدون عدد دارم.»\n\nساختار: عنوان، هدف، تئوری، وسایل، روش کار، داده‌ها، محاسبات، بحث و نتیجه‌گیری، منابع.\nعدد از خودش نسازه، داده‌ها مال آزمایش خودته.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-05-0600",
-      "asked": "پروژه",
-      "after": "2026-12-05T05:00:00+0000",
-      "keywords": [
-        "پروژه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nاینم ۵ پرامپت پروژه‌ی گروهی:\n\n۱) «پروژه‌مون اینه: [...]. مهلت: [...]. کل کار رو به کارهای کوچیک با زمان تقریبی تقسیم کن.»\n\n۲) «ما [تعداد] نفریم. مهارت‌ها: [...]. کارها رو طوری تقسیم کن که حجم کار هر نفر تقریباً برابر باشه.»\n\n۳) «همین رو جدول کن: کار، مسئول، مهلت، وضعیت.» جدول رو تو یه گوگل شیت مشترک بذار.\n\n۴) «این یادداشت‌های جلسه‌ست: [...]. تصمیم‌ها و کار هر نفر تا جلسه‌ی بعد رو لیست کن.»\n\n۵) «این بخش‌ها رو چند نفر نوشتن. لحن رو یکی کن ولی محتوا رو عوض نکن.»\n\nجدول رو از روز اول با همه به اشتراک بذار.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-06-0600",
-      "asked": "شیت",
-      "after": "2026-12-06T05:00:00+0000",
-      "keywords": [
-        "شیت"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nاینم روش عکس به جدول:\n\n۱) از جدول یه عکس صاف و روشن بگیر.\n۲) تو gemini.google.com آپلودش کن و بنویس:\n«این رو جدول کن. ستون‌ها و عددها رو دقیقاً همون‌طور بنویس.»\n۳) زیر جدول Export to Sheets رو بزن.\n۴) تو گوگل شیت از File بعد Download فایل اکسل (xlsx) بگیر.\n\nپرامپت‌های بعدی:\n«ستون جمع و میانگین هر ردیف رو اضافه کن.»\n«عددهای فارسی رو به انگلیسی تبدیل کن.»\n\nدست‌خط رو خوب نمی‌خونه. چند عدد رو با عکس تطبیق بده، مخصوصاً ممیزها.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-06-1530",
-      "asked": "کتاب",
-      "after": "2026-12-06T14:30:00+0000",
-      "keywords": [
-        "کتاب"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nاینم ۴ پرامپت کتاب انگلیسی. از صفحه عکس بگیر و تو ChatGPT، جمنای یا Claude بفرست:\n\n۱) «این صفحه رو به فارسی ساده توضیح بده. اصطلاح‌های تخصصی رو انگلیسی نگه دار و کنارش معنی کن.»\n\n۲) «از همین صفحه یه واژه‌نامه‌ی ۱۰ تایی بساز: اصطلاح انگلیسی، معنی فارسی، یه مثال.»\n\n۳) «سه سؤالی که استاد ممکنه از همین صفحه بپرسه رو با جواب کوتاه بنویس.»\n\n۴) «این مفهوم رو با یه مثال از زندگی روزمره توضیح بده: ...»\n\nاصطلاح‌ها رو با واژه‌نامه‌ی آخر کتاب چک کن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-07-0600",
-      "asked": "تست",
-      "after": "2026-12-07T05:00:00+0000",
-      "keywords": [
-        "تست"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nاینم ۴ پرامپت تست‌ساز. جزوه رو تو Claude، ChatGPT یا جمنای آپلود کن:\n\n۱) «از این جزوه ۳۰ تست چهارگزینه‌ای بساز، از آسون به سخت. جواب‌ها رو آخر بده.»\n\n۲) «گزینه‌های غلط رو از اشتباه‌های رایج دانشجوها بساز، نه گزینه‌های بی‌ربط.»\n\n۳) «تست‌ها رو یکی‌یکی ازم بپرس و بعد از هر جواب بگو درسته یا نه.»\n\n۴) «تست‌های [شماره‌ها] رو غلط زدم. بگو چرا گزینه‌ی درست درسته و جواب من کجا اشتباه بود.»\n\nگاهی تستی با دو جواب درست می‌سازه، با جزوه چک کن.\nتست‌های واقعی سال‌های قبل رو هم حتماً بزن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-07-1530",
-      "asked": "نامه",
-      "after": "2026-12-07T14:30:00+0000",
-      "keywords": [
-        "نامه"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nاینم ۴ پرامپت نامه‌ی اداری:\n\n۱) «حرف من اینه، خودمونی: [...]. یه نامه‌ی اداری رسمی فارسی به [مدیر آموزش] بنویس، با موضوع، متن و پایان.»\n\n۲) «نامه رو نصف کن. تعارف‌های اضافه رو بردار ولی مؤدب بمونه.»\n\n۳) «برای این درخواست چه مدرکی ضمیمه کنم که قبول بشه؟»\n\n۴) «همین نامه رو برای ایمیل رسمی به استاد بازنویسی کن، کوتاه‌تر.»\n\nقبل از ارسال، اسم، شماره‌ی دانشجویی، تاریخ و سمت مسئول رو خودت بنویس.\nاگه دانشگاه قالب رسمی داره، همون رو استفاده کن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-08-0600",
-      "asked": "گیف",
-      "after": "2026-12-08T05:00:00+0000",
-      "keywords": [
-        "گیف",
-        "gif",
-        "GIF",
-        "جیف"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n۵ تا پرامپت گیف برای ChatGPT:\n\n۱) «از این عکس یه گیف حلقه‌ای بساز که توش دست تکون می‌دم و لبخند می‌زنم.»\n۲) «یه گیف کارتونی از یه گربه که پشت لپ‌تاپ تند تند تایپ می‌کنه.»\n۳) «از این عکس منظره یه گیف بساز که ابرها آروم حرکت کنن و آب موج بزنه.»\n۴) «یه گیف تبریک تولد با کیک و شمعی که خاموش میشه، متن فارسی: تولدت مبارک.»\n۵) «لوگوی من رو (عکس ضمیمه) یه گیف ۲ ثانیه‌ای کن که آروم بچرخه.»\n\nنکته: بعد از ساخت، سرعت رو عوض کن یا بگو فقط فریم آخر رو درست کن.\nاگه گزینه‌ی گیف هنوز برات نیومده، چند روز دیگه دوباره امتحان کن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-08-1530",
-      "asked": "شروع",
-      "after": "2026-12-08T14:30:00+0000",
-      "keywords": [
-        "شروع",
-        "شروغ"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n۱۰ پرامپت ساده برای هفته‌ی اول:\n\n۱) «من [شغل/رشته] هستم. با زبان ساده توضیح بده [موضوع] چیه.»\n۲) «قبل از جواب، ۳ سؤال ازم بپرس.»\n۳) «اینو مثل یه بچه‌ی ۱۲ ساله برام توضیح بده.»\n۴) «این متن رو کوتاه‌تر و رسمی‌تر کن: [...]»\n۵) «یه برنامه‌ی ۷ روزه برای یاد گرفتن [مهارت] بده، روزی ۲۰ دقیقه.»\n۶) «از این متن ۵ تا نکته‌ی اصلی دربیار: [...]»\n۷) «سه تا ایده برای [کار] بده و بگو هر کدوم چه ضعفی داره.»\n۸) «جوابت رو جدول کن.»\n۹) «کجای جوابت رو مطمئن نیستی؟»\n۱۰) «حالا همینو با یه مثال واقعی توضیح بده.»\n\nهر جواب رو پیش‌نویس بدون و با یکی دو بار «بهترش کن» صیقلش بده.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-09-0600",
-      "asked": "دنیا",
-      "after": "2026-12-09T05:00:00+0000",
-      "keywords": [
-        "دنیا",
-        "دنیآ"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nGenie 4 هنوز عمومی نشده، ولی می‌تونی دنیای خودت رو با چت‌بات‌های رایگان (ChatGPT یا Gemini) طراحی کنی:\n\n۱) «یه دنیای خیالی برای یه بازی طراحی کن: جغرافیا، آب‌وهوا، ۳ شهر و قانون‌های عجیبش. همه‌چی با جزئیات.»\n\n۲) «توی همین دنیا نقش راوی رو بازی کن. من یه مسافر تازه‌واردم. هر بار ۳ گزینه بهم بده که چیکار کنم و بعد از انتخابم، بگو دنیا چه واکنشی نشون میده.»\n\n۳) «از مهم‌ترین شهر این دنیا یه عکس سینمایی بساز، از نمای بالا، موقع غروب.»\n\nنکته: پرامپت ۲ رو چند بار ادامه بده؛ تقریباً شبیه همون تجربه‌ایه که Genie 4 با تصویر می‌سازه، فقط با متن.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-09-1530",
-      "asked": "کدوم",
-      "after": "2026-12-09T14:30:00+0000",
-      "keywords": [
-        "کدوم",
-        "کدام"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nلینک‌ها و اولین پرامپت هر کدوم:\n\nChatGPT: chatgpt.com\n«یه برنامه‌ی هفتگی برای [هدفم] بنویس.»\n\nGemini: gemini.google.com\n«آخرین ۵ ایمیلم رو خلاصه کن.» (باید Gmail رو وصل کرده باشی)\n\nClaude: claude.ai\n«این فایل رو بخون و ۱۰ نکته‌ی اصلیش رو بگو.»\n\nPerplexity: perplexity.ai\n«[سؤالت] رو با منبع جواب بده.»\n\nNotebookLM: notebooklm.google.com\nجزوه‌ت رو آپلود کن و بنویس: «ازش ۱۰ سؤال امتحانی بساز.»\n\nهمه نسخه‌ی رایگان دارن. از ایران معمولاً برای بازکردنشون فیلترشکن لازمه.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-10-0600",
-      "asked": "حریم",
-      "after": "2026-12-10T05:00:00+0000",
-      "keywords": [
-        "حریم",
-        "حريم"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\nتنظیمات حریم خصوصی، قدم‌به‌قدم:\n\nChatGPT:\n۱) Settings ← Data controls\n۲) گزینه‌ی Improve the model for everyone رو خاموش کن.\n۳) برای حرفای حساس، از Temporary chat استفاده کن؛ توی تاریخچه نمی‌مونه.\n۴) چت‌های قدیمی حساس رو جدا جدا پاک کن.\n\nGemini:\n۱) برو به myactivity.google.com/product/gemini\n۲) فعالیت Gemini (Keep Activity) رو خاموش کن.\n۳) از همون‌جا تاریخچه‌ی قبلی رو پاک کن.\n\nیادت باشه: رمز، شماره کارت، کد ملی و عکس مدارک رو هیچ‌وقت توی هیچ چت‌باتی ننویس.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    },
-    {
-      "id": "n2026-12-10-1530",
-      "asked": "چک",
-      "after": "2026-12-10T14:30:00+0000",
-      "keywords": [
-        "چک",
-        "چِک"
-      ],
-      "message": "سلام! مرسی که کامنت گذاشتی 😊\n۵ روش سریع برای چک کردن جواب هوش مصنوعی:\n\n۱) روی لینک منبع بزن و دنبال همون جمله بگرد (Ctrl+F یا Find in page).\n۲) عدد، تاریخ و اسم رو جدا توی گوگل سرچ کن.\n۳) همون سؤال رو از یه هوش مصنوعی دیگه بپرس؛ اگه جواب‌ها فرق داشت، بیشتر بگرد.\n۴) این پرامپت رو بزن:\n«کنار هر جمله‌ی جوابت منبعش رو بذار و بگو کدوم قسمت رو مطمئن نیستی.»\n۵) بپرس: «اگه بخوای جواب خودت رو رد کنی، قوی‌ترین دلیلت چیه؟»\n\nبرای هر چیزی درباره‌ی پول، سلامتی یا قانون، همیشه منبع اصلی رو خودت ببین.\n\nکانال تلگرام: t.me/danestani_ruzz"
-    }
-  ]
+ "_note": "DM rules for posts published before the autopilot owned the queue (up to 1 Oct 2026). Autopilot posts use content/<id>/dm.json. Matched by the start of the Instagram caption. A rule with \"asked\" and \"after\" instead of caption_starts matches a post (published after \"after\") whose caption asks people to comment that word; use it for posts scheduled before their caption is in this repo.",
+ "exclude": [
+  "bad",
+  "horrible",
+  "disappointed"
+ ],
+ "rules": [
+  {
+   "id": "p00",
+   "caption_starts": "خداحافظ پاورپوینت",
+   "keywords": [
+    "پرامپت",
+    "prompt",
+    "پرامیت",
+    "پراپمت",
+    "پرایمت",
+    "پرامت",
+    "پرمپت",
+    "پرامپ",
+    "پروامپت",
+    "promt"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp00\n\n۶ پرامپت ساخت ارائه با Claude، مرحله به مرحله. جای [topic] موضوع خودت رو بذار 👇\n\n۱. نقشه: Build a full blueprint for [topic]: goal, audience, key message, slide flow and the ideal slide count.\n\n۲. ترتیب: Design a slide-by-slide structure. For each slide give the title, one core idea and what goes on it.\n\n۳. قصه: Turn [topic] into a story: hook, tension, turning point, resolution, call to action.\n\n۴. طراحی: Give me a visual design system: layout grid, type scale, colour palette and chart style.\n\n۵. متن: Write the slide copy: short headlines, max three bullets a slide, plus speaker notes.\n\n۶. ساده‌سازی: Now cut it. Remove every slide that does not change the audience's mind, and tell me why."
+  },
+  {
+   "id": "p01",
+   "caption_starts": "اولین مبارزه‌ی بوکس انسان و ربات",
+   "keywords": [
+    "ربات",
+    "robot"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp01\n\n\nاولین مبارزه‌ی بوکس انسان و ربات برگزار شد: فرانکی لاپنا رفت تو رینگ با ربات انسان‌نمای T800 و ربات زمینش زد.\n\nنکته‌ی مهم: ربات خودکار نبود، یه نفر از بیرون رینگ با هدست VR کنترلش می‌کرد.\n\nویدیو و گزارش کامل:\ntmz.com/2026/09/21/frankie-lapenna-robot-boxing-match/"
+  },
+  {
+   "id": "p02",
+   "caption_starts": "دیگه لازم نیست ساعت‌ها تو کپ‌کات",
+   "keywords": [
+    "جمنای",
+    "gemini",
+    "جمینای",
+    "جیمینای",
+    "جمنا",
+    "جمینا",
+    "چمنای",
+    "gemeni",
+    "جمنتی"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊 اینم ۴ پرامپت ادیت ویدیو با Gemini، ویدیوت رو آپلود کن و پرامپت رو بفرست 👇\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp02\n\n\n۱. سینمایی: Edit this video into a cinematic clip. Keep [subject] consistent, change the lighting to [golden hour], add depth of field and a smooth push-in.\n\n۲. لوکیشن: Replace the background with [place]. Keep [subject] unchanged and match the lighting, shadows and perspective.\n\n۳. پاک کردن: Remove [object or person] from this video and rebuild the background realistically, with no artifacts.\n\n۴. شب کردن: Turn this daytime video into a realistic night scene. Darken the sky, add streetlights and reflections, keep everything else the same.\n\nبرای Gemini Omni اشتراک Google AI لازمه."
+  },
+  {
+   "id": "p03",
+   "caption_starts": "یکی با صدای دقیق زنش",
+   "keywords": [
+    "امنیت",
+    "security"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊 اینم چک‌لیست محافظت در برابر تماس با صدای جعلی 👇\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp03\n\n\n۱. با خانواده یه کلمه‌ی رمز بذارید که فقط خودتون بدونید و هر تماس مشکوک رو با اون بسنجید\n۲. اگه کسی پول، رمز، کد یا شماره‌ی کارت خواست، قطع کن و خودت با شماره‌ای که از قبل داری زنگ بزن\n۳. به شماره‌ای که رو صفحه میفته اعتماد نکن، شماره هم قابل جعل کردنه\n۴. عجله و ترس نشونه‌ی کلاهبرداریه، هیچ‌وقت تحت فشار تصمیم نگیر\n۵. کد تأیید پیامکی رو به هیچ‌کس نگو، حتی اگه صداش آشنا باشه\n۶. صدای بچه‌ها و بزرگ‌ترها رو کمتر عمومی پست کن، چند ثانیه صدا برای ساختن صدای جعلی کافیه\n۷. این رو برای پدر و مادرت هم بفرست، اونا بیشتر هدف این کلاهبرداری‌ها هستن"
+  },
+  {
+   "id": "p04",
+   "caption_starts": "دنبال کار دورکاری هستی",
+   "keywords": [
+    "دورکاری",
+    "remote",
+    "دور کاری"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊 اینم ۴ پرامپت کار دورکاری با Claude، کپی کن و بفرست 👇\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp04\n\n\n۱. نقشه: Act as an expert remote-job recruiter. Analyze my skills and interests, list 10 remote roles that fit me with typical salary and where to apply, then give me a 30-day plan. Ask about my background first.\n\n۲. شغل‌های مناسب: Find the remote jobs I'm most likely to get. Explain why I fit, what employers look for, and list companies and job boards to target.\n\n۳. رزومه: Rewrite my resume for remote jobs. Results-focused language, optimized for ATS with keywords for my target role. Resume: [paste]\n\n۴. مصاحبه: Act as an interview coach. Give me the likely questions with STAR answers, then run a mock interview one question at a time with feedback."
+  },
+  {
+   "id": "p05",
+   "caption_starts": "یه برنامه‌نویس گفته هوش مصنو",
+   "keywords": [
+    "کدنویسی",
+    "code"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp05\n\n\n۵ قانون کدنویسی با هوش مصنوعی بدون اینکه فکر کردن رو فراموش کنی 👇\n\n۱. قبل از اینکه از AI کد بخوای، خودت مسئله رو تو دو سه خط بنویس. اگه نمی‌تونی توضیحش بدی، هنوز نفهمیدیش\n۲. هر کدی که AI نوشت رو خط به خط بخون. کدی که نمی‌فهمی رو قبول نکن\n۳. ازش بخواه تست هم بنویسه و خودت تست‌ها رو اجرا کن\n۴. تغییرها رو کوچیک نگه دار، یه تیکه کوچیک هر بار، نه کل پروژه یهو\n۵. هفته‌ای یه کار رو بدون AI انجام بده که مهارتت زنگ نزنه"
+  },
+  {
+   "id": "p06",
+   "caption_starts": "هنوز برای فتوشاپ و آفیس و Dr",
+   "keywords": [
+    "رایگان",
+    "free"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp06\n\n\nاینم لینک رسمی هر ۸ تا 👇\n\n۱. Penpot به‌جای Canva: penpot.app\n۲. GIMP به‌جای فتوشاپ: gimp.org\n۳. LibreOffice به‌جای آفیس: libreoffice.org\n۴. Nextcloud به‌جای Dropbox: nextcloud.com\n۵. Mattermost به‌جای Slack: mattermost.com\n۶. Matomo به‌جای گوگل آنالیتیکس: matomo.org\n۷. Navidrome به‌جای یوتیوب موزیک: navidrome.org\n۸. Immich به‌جای گوگل فوتوز: immich.app\n\nفقط از سایت رسمی دانلود کن 🔒"
+  },
+  {
+   "id": "p07",
+   "caption_starts": "قوی‌ترین هوش مصنوعی OpenAI ۱",
+   "keywords": [
+    "ماینکرفت",
+    "minecraft"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp07\n\n\nاینم گزارش کامل آزمایش ۱۴۱ ساعته‌ی GPT-6 Astra تو ماینکرفت 👇\nhttps://www.tomshardware.com/tech-industry/artificial-intelligence/defeated-gpt-6-astra-model-spent-several-hours-just-farming-potatoes-after-being-blown-up-by-a-creeper-in-minecraft-openai-offering-gets-further-than-any-other-ai-system-in-141-hour-test"
+  },
+  {
+   "id": "p08",
+   "caption_starts": "دیگه لازم نیست ده تا سایت کد",
+   "keywords": [
+    "تخفیف",
+    "discount"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp08\n\n\nمرورگر داخلی تو اپ دسکتاپ ChatGPT هست: از نوار ابزار بازش کن یا Ctrl+Shift+B (تو مک Cmd+Shift+B) رو بزن. بعد پرامپت رو با اسم یا لینک محصول بفرست.\n\nاینم پرامپت، کپی کن و اسم یا لینک محصول رو اولش بنویس 👇\n\n@browser find every current discount code for this item. Open the retailer's site, add it to my cart, and test the codes one at a time. Compare the discounted totals and leave the code that saves me the most applied. Do not enter any payment details and do not complete the purchase. Stop once the best code is applied, then show me the original price, the discounted price and the amount saved.\n\nپرداخت رو همیشه خودت انجام بده 🔒"
+  },
+  {
+   "id": "p09",
+   "caption_starts": "این ۳ ابزار هوش مصنوعی رایگا",
+   "keywords": [
+    "گیت‌هاب",
+    "گیتهاب",
+    "github"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp09\n\n\nاینم لینک هر ۳ ابزار روی گیت‌هاب 👇\n\n۱. Open Notebook (جایگزین رایگان NotebookLM):\ngithub.com/lfnovo/open-notebook\n\n۲. No AI Slop (طبیعی کردن متن‌های AI):\ngithub.com/petergyang/no-ai-slop\n\n۳. Book to Skill (کتاب به مهارت دستیار برنامه‌نویسی):\ngithub.com/virgiliojr94/book-to-skill"
+  },
+  {
+   "id": "p10",
+   "caption_starts": "تو شانگهای دیگه پیک موتوری س",
+   "keywords": [
+    "پهپاد",
+    "drone"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp10\n\n\nاینم گزارش کامل مسیر پهپادی مک‌دونالد و میتوآن تو شانگهای 👇\nhttps://www.scmp.com/tech/big-tech/article/3367482/cloudy-chance-big-macs-mcdonalds-and-meituan-launch-drone-route-shanghai"
+  },
+  {
+   "id": "p11",
+   "caption_starts": "مدل جدید Anthropic اومد، Claude Opus 5.5",
+   "keywords": [
+    "اوپوس",
+    "opus",
+    "کلاد"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp11\n\n\nاینم معرفی رسمی مدل جدید 👇\nanthropic.com/claude-opus-5-5\n\nکجا می‌تونی امتحانش کنی:\n• claude.ai (تو اشتراک‌های Pro و Max و تیمی)\n• از طریق API با نام claude-opus-5-5\n\nنکته: حدود ۴۰٪ ارزون‌تر از Opus 5 و بیش از ۳۰٪ سریع‌تره ⚡"
+  },
+  {
+   "id": "p12",
+   "caption_starts": "با iOS 27 آیفونت می‌تونه کادر عکس",
+   "keywords": [
+    "آیفون",
+    "ios",
+    "ایفون"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp12\n\n\nقابلیت‌های تازه‌ی iOS 27 که بیشتر به کار میان 👇\n\n۱. Reframe: زاویه و کادر عکس رو بعد از گرفتن عوض کن\n۲. Clean Up: آدم، شیء یا انعکاس اضافه رو از عکس پاک کن\n۳. سیری کاملا بازسازی‌شده، مکالمه‌ای و با درک بهتر موقعیت\n۴. Extend Wallpaper: گسترش عکس برای صفحه‌ی قفل\n۵. Visual Intelligence: درباره‌ی چیزی که رو صفحه‌ست از سیری بپرس\n۶. نوشتن با سیری هر جا که تایپ می‌کنی\n۷. ساختن یادآور و رویداد با زبان معمولی\n۸. جواب‌های پیشنهادی تو پیام‌ها و ایمیل\n۹. غلط‌گیری خودکار تو کل گوشی\n\nلیست کامل: 9to5mac.com/2026/09/18/apple-intelligence-has-20-brand-new-features-in-ios-27-heres-the-full-list/"
+  },
+  {
+   "id": "p13",
+   "caption_starts": "۹۵۰ عامل هوش مصنوعی ۲۱ ساعت ",
+   "keywords": [
+    "کشف",
+    "enzyme",
+    "آنزیم"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp13\n\n\nحدود ۹۵۰ عامل Claude تو ۲۱ ساعت بیش از ۲۰۰ هزار آنزیم رو بررسی کردن، ۳۵۰۰ گزینه‌ی تازه پیدا کردن و آخرش به یه سیستم ناشناخته به اسم ART رسیدن: یه آنزیم، یه ژن همراه و یه ردیف تکرار منظم DNA، بیشتر تو ویروس‌های باکتری‌خوار.\n\nچیدمان این تکرارها شبیه CRISPR ـه و برای همین هیجان‌انگیزه. پروتئینش تو آزمایشگاه خود Anthropic ساخته و بررسی شده، ولی هنوز نمی‌دونن کارش چیه.\n\nگزارش رسمی:\nanthropic.com/news/claude-discovers-novel-enzyme-system"
+  },
+  {
+   "id": "p14",
+   "caption_starts": "ChatGPT حالا وسط حرف زدن ایم",
+   "keywords": [
+    "صدا",
+    "voice",
+    "ویس"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kp14\n\n۵ دستور آماده برای حالت صوتی ChatGPT، فقط بگو 👇\n\n۱. ایمیل‌های امروزم رو خلاصه کن و بگو کدوم‌ها جواب فوری می‌خوان\n۲. از این اعداد یه جدول بساز و ستون جمع رو هم اضافه کن\n۳. برای جلسه‌ی فردا یه فهرست ۵ نکته‌ای آماده کن\n۴. تو تقویمم ببین هفته‌ی بعد کی وقت خالی دارم\n۵. این موضوع رو تو وب بگرد و یه خلاصه‌ی یه‌صفحه‌ای بده\n\nنکته: حالت صوتی فعلا ویدیو و اشتراک صفحه نداره و فایل‌های کتابخانه‌ت رو خودش پیدا نمی‌کنه."
+  },
+  {
+   "id": "n2026-11-01-0600",
+   "caption_starts": "می‌شه هوش مصنوعی رو روی لپ‌تاپ خودت اجرا کنی",
+   "keywords": [
+    "آفلاین",
+    "افلاین",
+    "آفلاين",
+    "offline",
+    "ollama"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611010600\n\n\nراهنمای نصب قدم‌به‌قدم 💻\n\nراه ساده، Ollama:\n1. برو ollama.com و نسخه‌ی ویندوز یا مک رو نصب کن.\n2. Ollama رو باز کن، یه پنجره‌ی چت داره. با ترمینال هم می‌شه:\nollama run gemma3:4b\n3. مدل یه بار دانلود می‌شه و بعدش بدون اینترنت کار می‌کنه.\n\nمدل مناسب رم خودت:\n• ۸ گیگ رم: ollama run phi4-mini یا ollama run qwen3:1.7b\n• ۱۶ گیگ رم: ollama run gemma3:4b یا ollama run qwen3:8b\n• ۳۲ گیگ یا کارت گرافیک: ollama run gemma3:12b یا ollama run gemma3:27b\n\nراه دوم، LM Studio (با رابط گرافیکی):\n1. از lmstudio.ai نصب کن.\n2. تو تب Discover اسم مدل رو بزن، مثلا Qwen3 8B.\n3. نسخه‌ی Q4_K_M رو بگیر، رم کمتری می‌خواد.\n4. مدل رو Load کن و چت کن.\n\nنکته‌ها:\n• فضای خالی رو چک کن: مدل ۴B حدود ۳ گیگ، ۸B حدود ۵ گیگ، ۲۷B حدود ۱۷ گیگ.\n• اگه کند بود، مدل کوچیک‌تر بردار.\n• فارسی می‌فهمه، ولی مدل‌های کوچیک گاهی اشتباه می‌کنن."
+  },
+  {
+   "id": "n2026-11-01-1530",
+   "caption_starts": "ChatGPT حالا خودش ارائه می‌سازه",
+   "keywords": [
+    "اسلاید",
+    "اسلايد",
+    "slide",
+    "slides",
+    "پاورپوینت"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611011530\n\n\nجایگزین‌های رایگان ChatGPT Slides 🎞\n\n1. Gamma (gamma.app)\nموضوع یا متنت رو می‌دی، کل ارائه رو با طرح و عکس می‌سازه. پلن رایگان ۴۰۰ امتیاز می‌ده که ماهانه تمدید نمی‌شه، هر ارائه تا ۱۰ اسلاید، خروجی PowerPoint و PDF. روی خروجی یه نشان کوچیک Gamma می‌مونه.\n\n2. Canva (canva.com)\nتو Magic Design for Presentations یه جمله می‌نویسی و چند طرح آماده می‌گیری. پلن رایگان ماهی ۱۰ بار اجازه می‌ده. بعدش خودت تو همون Canva ویرایش می‌کنی.\n\n3. ترکیب رایگان ChatGPT + Gamma\nتو ChatGPT رایگان بنویس:\n\"Write a 10-slide presentation outline about [موضوع]. For each slide give a title and 3 short bullet points.\"\nمتن رو کپی کن، تو Gamma گزینه‌ی Paste in text رو بزن و بچسبون. ارائه رو از روی همون متن می‌چینه.\n\n4. همون کار رو با Claude یا Gemini هم می‌تونی بکنی: پلن رایگان متن اسلایدها رو می‌نویسه، Gamma یا Canva طرحش می‌کنه."
+  },
+  {
+   "id": "n2026-11-02-0600",
+   "caption_starts": "حالا می‌تونی چت‌های ChatGPT رو قفل کنی",
+   "keywords": [
+    "قفل",
+    "lock",
+    "قفل چت"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611020600\n\n\nقفل کردن یه چت، قدم‌به‌قدم 🔒\n\n1. چتی که می‌خوای قفل کنی رو باز کن.\n2. منوی سه‌نقطه‌ی اون چت رو بزن (تو گوشی بالای چت، تو وب کنار اسم چت تو لیست).\n3. Lock chat رو انتخاب کن و یه بار دیگه تاییدش کن.\n4. دفعه‌ی اول ازت می‌خواد یه رمز بسازی. تو گوشی می‌تونی Face ID یا اثر انگشت رو هم فعال کنی.\n\nبعدش اون چت از تاریخچه، جست‌وجو و پین‌شده‌ها حذف می‌شه و فقط با رمز باز می‌شه.\n\nبرای باز کردن قفل: همون منوی سه‌نقطه، گزینه‌ی Unlock chat.\n\nنکته‌ها:\n• تو پلن رایگان هم هست، ولی کم‌کم برای همه فعال می‌شه. اگه گزینه رو نمی‌بینی، برنامه رو آپدیت کن و چند روز بعد دوباره چک کن.\n• روی کامپیوتر فقط تو برنامه‌ی جدید ChatGPT برای ویندوز و مک کار می‌کنه، یا تو مرورگر.\n• چت قفل‌شده رو نمی‌شه پین، آرشیو یا شیر کرد. اول باید بازش کنی.\n• قفل یعنی رمز روی گوشی خودت. رمزنگاری سرتاسری نیست و روی سرور OpenAI همون‌طور که بود می‌مونه."
+  },
+  {
+   "id": "n2026-11-03-0600",
+   "caption_starts": "برای زیرنویس کردن ویدیو لازم نیست پول بدی",
+   "keywords": [
+    "زیرنویس",
+    "زيرنويس",
+    "زیر نویس",
+    "subtitle",
+    "whisper",
+    "ویسپر"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611030600\n\n\nساده‌ترین راه نصب ویسپر 🎬\n\nراه ۱، بدون کدنویسی، با Buzz (رایگان):\n1. از sourceforge.net/projects/buzz-captions/files نسخه‌ی خودت رو نصب کن.\n2. ویندوز هشدار می‌ده چون برنامه امضا نداره: More info و بعد Run anyway.\n3. برنامه رو باز کن، Import رو بزن و فایلت رو بده.\n4. Task رو Transcribe، زبان رو Persian، مدل رو Whisper. اندازه: small برای شروع، medium برای دقت بیشتر. Run رو بزن.\n5. آخرش روی فایل کلیک کن و Export > SRT.\nمدل یه بار دانلود می‌شه، بعدش همه چی روی کامپیوتر خودته.\n\nراه ۲، خط فرمان، اگه پایتون داری:\nffmpeg رو از ffmpeg.org نصب کن، بعد:\npip install -U openai-whisper\nwhisper video.mp4 --language Persian --model medium --output_format srt\n\nنکته‌ها:\n• بدون کارت گرافیک، medium کنده. با small شروع کن."
+  },
+  {
+   "id": "n2026-11-03-1530",
+   "caption_starts": "یه سایت هست که هزاران ابزار هوش مصنوعی رو همون‌جا توی مرورگر",
+   "keywords": [
+    "مدل",
+    "model",
+    "hugging",
+    "هاگینگ"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611031530\n\n\nبهترین Spaceهای رایگان Hugging Face 🤗\nآدرس هر کدوم: huggingface.co/spaces/ + اسمی که نوشتم\n\n۱. حذف پس‌زمینه‌ی عکس، توی مرورگر، بدون نوبت:\nXenova/remove-background-web\n\n۲. تبدیل صدا به متن (ویسپر رسمی OpenAI)، فارسی رو می‌فهمه:\nopenai/whisper\n\n۳. ساخت عکس از متن با FLUX:\nblack-forest-labs/FLUX.1-dev\n\n۴. ویرایش عکس با دستور متنی (عوض کردن پس‌زمینه، لباس، سبک):\nblack-forest-labs/FLUX.1-Kontext-Dev\n\n۵. بزرگ کردن و شفاف کردن عکس بی‌کیفیت:\njasperai/Flux.1-dev-Controlnet-Upscaler\n\n۶. متن به گفتار با صدای فارسی (صداهای مایکروسافت):\ninnoai/Edge-TTS-Text-to-Speech\n\n۷. چت با مدل تصویری دیپ‌سیک، عکس بده و سؤال بپرس:\ndeepseek-ai/Janus-Pro-7B\n\nنکته‌ها:\n• برای بیشترشون حساب لازم نیست؛ اگه خواست، فقط ایمیل.\n• روی ZeroGPU رایگان صف و سهمیه‌ی روزانه داری. نوشت quota؟ چند ساعت بعد برگرد."
+  },
+  {
+   "id": "n2026-11-04-0600",
+   "caption_starts": "جزوه‌ات رو بده تبدیلش کنه به پادکست و توی راه گوش بده",
+   "keywords": [
+    "پادکست"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611040600\n\n\nقدم‌به‌قدم ساخت پادکست از جزوه 🎧\n\n۱. برو notebooklm.google.com (اسم جدیدش Gemini Notebook) و با اکانت گوگل وارد شو\n۲. New notebook > Add source > PDF جزوه، فایل Word، یا متنش رو کپی کن\n۳. سمت راست، تو پنل Studio گزینه‌ی Audio Overview رو بزن\n۴. قبل از ساختن، روی Customize بزن: زبان رو Persian بذار و بگو روی چی تمرکز کنه (مثلاً «فقط فصل ۳، برای امتحان»)\n۵. Generate رو بزن؛ چند دقیقه طول می‌کشه. فایل صوتی رو دانلود کن و تو راه گوش بده\n۶. نسخه‌ی تعاملی (Interactive mode): وسط پادکست دکمه‌ی Join رو بزن و با میکروفون سؤال بپرس\n۷. تو همون پنل Studio، Video Overview یه خلاصه‌ی ویدیویی و Flashcards و Quiz هم می‌سازن\n\nنکته‌ها:\n• رایگانه، با سقفی که هر چند ساعت تازه می‌شه\n• گاهی چیزی رو اشتباه می‌فهمه؛ عددها و اسم‌ها رو با جزوه چک کن\n• گوگل ایران رو تو لیست کشورهای پشتیبانی‌شده نذاشته"
+  },
+  {
+   "id": "n2026-11-04-1530",
+   "caption_starts": "یه شرکت گفت ایجنت هوش مصنوعی‌مون براتون پیتزا سفارش می‌ده",
+   "keywords": [
+    "پیتزا"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611041530\n\n\nچک‌لیست امن کار کردن با ایجنت‌های هوش مصنوعی 🛡️\n\n۱. کارت اصلی رو وصل نکن. اگه لازمه، یه کارت جدا با موجودی کم یا کارت مجازی با سقف خرج بساز\n۲. ایمیل اصلی رو نده. یه اکانت جیمیل جدا فقط برای ابزارهای هوش مصنوعی بساز\n۳. قبل از «اجازه دادن»، لیست دسترسی‌ها رو بخون: خوندن ایمیل؟ فرستادن ایمیل؟ خرید؟ هر چیزی که لازم نیست رو تیک نزن\n۴. ایجنتی رو انتخاب کن که قبل از پرداخت یا فرستادن پیام، تأیید بخواد\n۵. بعد از تست، دسترسی رو قطع کن: Google Account > Security > Third-party access > Remove\n۶. تا چند روز بعد، تراکنش‌های کارت و پوشه‌ی Sent ایمیل رو چک کن\n۷. به ایجنت رمز عبور یا کد تأیید نده؛ هیچ ابزار درستی اینو نمی‌خواد\n۸. «رایگان» یعنی تبلیغ: هر چقدر داده‌ی بیشتری می‌خواد، بیشتر شک کن"
+  },
+  {
+   "id": "n2026-11-05-0600",
+   "caption_starts": "هنوز مقاله‌ی انگلیسی رو صفحه‌به‌صفحه ترجمه می‌کنی؟ کل PDF رو",
+   "keywords": [
+    "ترجمه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611050600\n\n\nراهنمای ترجمه‌ی یه‌جای PDF 👇\n\n۱. روی کامپیوتر برو translate.google.com (روی گوشی نیست)\n۲. بالای صفحه تب «اسناد» (Documents) رو بزن\n۳. مبدأ انگلیسی، مقصد فارسی\n۴. فایل رو بکش بنداز (PDF، Word، PowerPoint، Excel؛ تا ۱۰ مگابایت)\n۵. «ترجمه» و بعد «دانلود ترجمه»\nنکته: صفحه‌ی اسکن‌شده ترجمه نمی‌شه، فایل باید متن واقعی داشته باشه.\n\n۳ پرامپت برای ترجمه‌ی روان تو جمنای، ChatGPT یا Claude:\n\n1. ترجمه‌ی دانشگاهی:\n\"Translate this into fluent, natural Persian for a university reader. Keep technical terms in English in parentheses the first time they appear, and do not shorten anything: ___\"\n2. ساده‌سازی:\n\"Translate this into simple spoken Persian, as if explaining to a first-year student. Then list the 5 key points: ___\"\n3. چک ترجمه:"
+  },
+  {
+   "id": "n2026-11-05-1530",
+   "caption_starts": "۵۰۰ تا پیام نخونده تو گروه؟ همه‌ش رو نخون، خلاصه‌ش رو بخون",
+   "keywords": [
+    "گروه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611051530\n\n\n۴ پرامپت آماده برای خلاصه‌ی گروه 👇\nاول چت رو بیرون بکش: واتساپ > گروه > سه‌نقطه > بیشتر > Export chat > بدون رسانه. فایل رو تو جمنای یا ChatGPT آپلود کن.\n\n1. خلاصه‌ی کلی:\n\"Summarize this group chat in Persian in 5 bullet points. Then list every decision made, every task assigned to ___ with its deadline, and any question that was asked but never answered.\"\n2. فقط چیزهایی که به من مربوطه:\n\"I am ___. From this chat, extract only the messages that mention me or need my reply, in Persian, with the sender and date.\"\n3. گروه کلاس:\n\"This is a class group chat. List in Persian: exam dates, homework and deadlines, files that were shared, and what the teacher asked for.\"\n4. گروه کاری:\n\"Turn this work chat into meeting notes in Persian: topics, decisions, owners, deadlines, and open issues. Keep names as written.\""
+  },
+  {
+   "id": "n2026-11-06-0600",
+   "caption_starts": "کوسه‌ها از درخت‌ها پیرترن. ۴۵۰ میلیون ساله رو زمین‌ان و از س",
+   "keywords": [
+    "کوسه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611060600\n\n\n۵ حقیقت عجیب دیگه درباره‌ی کوسه‌ها 👇\n\n1. کوسه‌ی نهنگ بزرگ‌ترین ماهی دنیاست، تا حدود ۱۸ متر، ولی فقط پلانکتون و ماهی‌های ریز می‌خوره.\n2. کوسه‌ها می‌تونن میدان الکتریکی ضربان قلب شکار رو حس کنن؛ با حسگرهایی روی پوزه‌شون به اسم آمپول‌های لورنزینی.\n3. پوست کوسه از دندونه‌های ریز پوشیده شده و اگه از دم به سر دست بکشی مثل سمباده‌ست. همین ساختار الهام‌بخش لباس شنای مسابقه‌ای شد.\n4. بیشتر گونه‌های کوسه برای انسان خطرناک نیستن؛ تعداد حمله‌های مرگبار کوسه در کل دنیا معمولاً کمتر از ۱۰ تا در ساله، ولی آدم‌ها سالانه ده‌ها میلیون کوسه رو می‌کشن.\n5. بعضی کوسه‌ها تخم می‌ذارن، تخم‌هایی با پوشش چرمی که بهش «کیف پری دریایی» می‌گن و گاهی تو ساحل پیدا می‌شه."
+  },
+  {
+   "id": "n2026-11-06-1530",
+   "caption_starts": "هنوز لیست قیمت رو دستی تو اکسل تایپ می‌کنی؟ عکسش رو بگیر، جد",
+   "keywords": [
+    "جدول"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611061530\n\n\nراهنمای عکس به جدول 👇\n\n۱. gemini.google.com یا اپ جمنای رو باز کن\n۲. عکس لیست قیمت، فاکتور یا منو رو آپلود کن\n۳. یکی از پرامپت‌های زیر رو بنویس\n۴. زیر جدول، Export to Sheets رو بزن؛ فایل تو گوگل‌درایوت ساخته می‌شه و از File > Download می‌تونی Excel بگیری\nنکته: دست‌خط رو گاهی اشتباه می‌خونه، اعداد رو با عکس چک کن.\n\n۳ پرامپت:\n1. جدول ساده:\n\"Read this photo and turn it into a table with columns: item, unit, price. Keep the Persian names exactly as written, convert Persian digits to English digits, and add a total row.\"\n2. چند تا عکس با هم:\n\"These photos are pages of one price list. Merge them into one table, remove duplicates, sort by item name, and flag any item that appears with two different prices.\"\n3. برگه‌ی نمره یا حضور و غیاب:"
+  },
+  {
+   "id": "n2026-11-07-0600",
+   "caption_starts": "خداحافظ معلم خصوصی؟ ChatGPT یه حالت داره که جواب نمی‌ده، یاد",
+   "keywords": [
+    "معلم"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611070600\n\n\n۴ پرامپت آماده برای درس خوندن با هوش مصنوعی 👇\nتو ChatGPT از منوی + گزینه‌ی Study and learn رو روشن کن (جمنای: Guided Learning). جای ___ رو پر کن.\n\n1. شروع:\n\"I'm studying ___ for an exam in ___ days. Teach me in Persian, one concept at a time. Ask me a question after each part, don't move on until I answer correctly, and give me a 5-question quiz at the end.\"\n2. از روی جزوه:\n\"Here are my notes: ___. Make a study plan for ___ days in Persian, then start teaching the first topic. Quiz me at the end of each session.\"\n3. وقتی یه چیزی رو نمی‌فهمی:\n\"Explain ___ in Persian three ways: with a simple example from daily life, with a drawing described in words, and with the formal definition. Then ask me to explain it back.\"\n4. مرور شب امتحان:"
+  },
+  {
+   "id": "n2026-11-07-1530",
+   "caption_starts": "جواب آزمایشت رو گرفتی و هیچی ازش نفهمیدی؟ عکسش رو بده به هوش",
+   "keywords": [
+    "آزمایش"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611071530\n\n\n۳ پرامپت برای فهمیدن جواب آزمایش 👇\nاول اسم، کد ملی و شماره‌ی پرونده رو روی برگه بپوشون، بعد عکس رو تو جمنای یا ChatGPT آپلود کن.\n\n1. توضیح خط به خط:\n\"Explain each line of this lab report in simple Persian: what it measures, whether my value is inside the normal range printed on the sheet, and what questions I should ask my doctor. Do not diagnose.\"\n2. مقایسه با آزمایش قبلی:\n\"Here are my lab reports from two dates. In Persian, make a table of each value on both dates, mark what went up or down, and tell me which changes are worth asking my doctor about.\"\n3. آماده شدن برای نوبت دکتر:\n\"Based on this report, write 5 clear questions in Persian that I should ask my doctor, and a one-paragraph summary I can read to the doctor in 30 seconds.\"\n\nیادت باشه: هوش مصنوعی جای دکتر نیست؛ تشخیص و دارو فقط با پزشک."
+  },
+  {
+   "id": "n2026-11-08-0600",
+   "caption_starts": "رو مسئله‌ی ریاضی گیر کردی؟ عکسش رو بگیر، حل قدم‌به‌قدمش رو ب",
+   "keywords": [
+    "ریاضی"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611080600\n\n\nراهنمای حل مسئله از روی عکس 👇\n\n۱. اپ Photomath رو نصب کن (رایگان، فارسی داره). دوربین رو رو مسئله بگیر، جواب و مرحله‌ها رو ببین. مرحله‌های پایه رایگانه؛ انیمیشن و راهنمایی اضافه (Plus) پولیه.\n۲. مسئله‌ی متنی فارسی: عکسش رو تو جمنای یا ChatGPT آپلود کن و یکی از پرامپت‌های زیر رو بنویس.\n۳. جواب نهایی رو همیشه با ماشین‌حساب چک کن.\n\n۳ پرامپت:\n1. حل با توضیح:\n\"Solve this step by step in Persian. Before each step, say which rule you are using and why. At the end, give me a similar problem to solve myself and check my answer.\"\n2. فقط راهنمایی:\n\"Do not give me the answer. Give me only the first step and one hint in Persian, then wait for me to try.\"\n3. پیدا کردن اشتباه خودم:\n\"Here is my solution: ___. Find the first step where I went wrong, explain in Persian why it is wrong, and let me fix it myself.\""
+  },
+  {
+   "id": "n2026-11-08-1530",
+   "caption_starts": "یه محاسبه که ابرکامپیوتر براش ۱۰ میلیون میلیارد میلیارد سال ",
+   "keywords": [
+    "کوانتوم"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611081530\n\n\nکامپیوتر کوانتومی به زبون ساده 👇\n\n1. سکه‌ی چرخان: بیت معمولی مثل سکه‌ی افتاده روی میزه: شیر یا خط. کیوبیت مثل سکه‌ایه که هنوز می‌چرخه؛ تا نگاهش نکنی، ترکیبی از هر دوئه.\n2. هزارتو: کامپیوتر معمولی راه‌ها رو یکی‌یکی امتحان می‌کنه. کوانتومی جوری چیده می‌شه که راه‌های غلط همدیگه رو خنثی کنن و راه درست پررنگ بشه.\n3. گره خوردن (درهم‌تنیدگی): دو کیوبیت گره‌خورده مثل دو دستکش از یه جفتن تو دو جعبه؛ تا یکی رو باز کنی، اون یکی هم معلومه.\n4. خطا: کیوبیت مثل شمع تو باده؛ گرما و نویز خاموشش می‌کنه. برای همین تراشه رو تا نزدیک صفر مطلق سرد می‌کنن و چند کیوبیت فیزیکی با هم یه کیوبیت «منطقی» می‌سازن. خبر Willow این بود که هرچی این ترکیب بزرگ‌تر شد، خطا کمتر شد.\n5. به چه دردی می‌خوره: شبیه‌سازی مولکول برای دارو و باتری، بهینه‌سازی مسیر و زمان‌بندی، و شکستن بعضی رمزهای امروزی؛ برای همین رمزهای «مقاوم به کوانتوم» می‌سازن."
+  },
+  {
+   "id": "n2026-11-09-0600",
+   "caption_starts": "هنوز برای یه تحقیق ۲۰ تا تب باز می‌کنی؟ موضوع رو بده، گزارش ",
+   "keywords": [
+    "تحقیق"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611090600\n\n\nراهنمای Deep Research 👇\n۱. gemini.google.com > ابزارها > Deep Research\n۲. موضوع رو دقیق بنویس (پرامپت‌های زیر)\n۳. نقشه‌ی تحقیق رو ویرایش کن، Start بزن\n۴. چند دقیقه بعد گزارش با لینک منبع‌ها میاد\n۵. هر عدد مهم رو با منبعش چک کن\n\n۴ پرامپت:\n1. مقاله‌ی دانشگاهی:\n\"Research ___ for a university essay. Compare at least 5 sources, note where they disagree, give key numbers with dates, and write the report in Persian with a sources list.\"\n2. پیشینه‌ی پژوهش:\n\"Find the 10 most cited recent studies on ___. For each: authors, year, method, main finding, limitation. Write in Persian, keep titles in English.\"\n3. مقایسه برای تصمیم:\n\"Compare ___ and ___ for someone who wants ___. Table in Persian: price, pros, cons, who it suits, with sources.\"\n4. خلاصه‌ی یه موضوع داغ:"
+  },
+  {
+   "id": "n2026-11-09-1530",
+   "caption_starts": "ویس ۵ دقیقه‌ای فرستادن؟ گوش نده، متنش رو بخون",
+   "keywords": [
+    "صوتی"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611091530\n\n\nراهنمای تبدیل ویس به متن 👇\n۲. gemini.google.com یا اپ جمنای > آپلود فایل صوتی (تا ۱۰ دقیقه تو نسخه‌ی رایگان)\n۳. یکی از پرامپت‌های زیر رو بنویس\nنکته: واتساپ خودش برای فارسی تبدیل به متن نداره و ChatGPT رایگان فایل صوتی قبول نمی‌کنه.\n\n۳ پرامپت:\n1. متن کامل و خلاصه:\n\"Transcribe this voice message in Persian exactly as spoken. Then give me: a 3-line summary, any question I was asked, and anything I need to do, with dates.\"\n2. فقط نکته‌ها:\n\"Don't transcribe. Just list in Persian the 5 most important points of this voice message and what the sender wants from me.\"\n3. کلاس یا جلسه:\n\"This is a recording of a class. Write clean Persian notes with headings, the key definitions, and any homework or dates mentioned. Mark anything you could not hear clearly.\""
+  },
+  {
+   "id": "n2026-11-10-0600",
+   "caption_starts": "می‌خوای به استاد خارجی ایمیل بزنی؟ اولین ایمیلت همه‌چیزه، با",
+   "keywords": [
+    "استاد"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611100600\n\n\n۳ پرامپت ایمیل به استاد و انگیزه‌نامه 👇\nاول این‌ها رو آماده کن: چکیده‌ی ۲ مقاله‌ی اخیر استاد، رزومه‌ت، و یه خط که چرا این آزمایشگاه.\n\n1. ایمیل اول:\n\"Write a 150-word email to Professor ___ about PhD openings for ___ (term). Use my CV: ___ and two abstracts of their recent papers: ___. Name one idea from their work and tie it to my experience. Plain, polite, no flattery. Include a subject line.\"\n2. انگیزه‌نامه (SOP):\n\"My notes in Persian about my background and why this program: ___. Write a 600-word SOP in English: a concrete opening, my experience, why this program and professor, my plan after graduation. No clichés.\"\n3. نقد سخت‌گیرانه:\n\"Act as a strict admissions professor. Critique this email/SOP: ___. List every vague sentence, claim without evidence and cliché, then rewrite only the weak parts.\""
+  },
+  {
+   "id": "n2026-11-10-1530",
+   "caption_starts": "قرارداد اجاره رو قبل از امضا بده هوش مصنوعی بخونه؛ بندهای به",
+   "keywords": [
+    "قرارداد"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611101530\n\n\n۳ پرامپت برای چک کردن قرارداد 👇\nاول اسم، کد ملی، شماره‌ی حساب و آدرس رو بپوشون، بعد عکس یا PDF قرارداد رو تو جمنای یا ChatGPT آپلود کن. جای tenant نقش خودت رو بنویس (employee، buyer...).\n\n1. بندهای به ضرر من:\n\"I am the tenant. Read this Persian rental contract and list in Persian: every clause that favors the other side, every penalty and its amount, how either side can cancel, and anything a standard contract has that this one lacks.\"\n2. ترجمه به زبون ساده:\n\"Rewrite each clause of this contract in simple spoken Persian, one line per clause, keeping the clause numbers. Mark with ⚠️ any clause a careful person should ask about.\"\n3. سؤال‌ها برای جلسه‌ی امضا:\n\"Give me 7 questions in Persian to ask before signing, ordered by importance, each with the clause number.\""
+  },
+  {
+   "id": "n2026-10-29-0600",
+   "caption_starts": "هفت تا برنامه‌ی رایگان اومده که جای فتوشاپ و ایلاستریتور و پریمیر رو می‌گیرن",
+   "keywords": [
+    "طراحی",
+    "آرت‌کرفت",
+    "artcraft",
+    "photocraft"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kn202610290600\n\n\nهر هفت تا برنامه‌ی ArtCraft و لینکشون 🎨\n\nهمه از یه جا نصب می‌شن: getartcraft.com/apps\nسورس‌کد و نسخه‌های تازه: github.com/storytold/artcraft\n\n۱. PhotoCraft، جای فتوشاپ، ویرایش عکس\n۲. VectorCraft، جای ایلاستریتور، کار وکتور\n۳. FilmCraft، جای پریمیر، تدوین ویدیو\n۴. LightCraft، جای لایت‌روم، رتوش و مدیریت عکس\n۵. EffectCraft، جای افترافکتس، موشن گرافیک\n۶. DesignCraft، جای ایندیزاین، صفحه‌آرایی\n۷. PdfCraft، جای اکروبات، کار با PDF\n\nنکته‌ها:\n• رایگان و متن‌باز، بدون اشتراک و بدون حساب. ویندوز و مک و لینوکس، چندتاش تو مرورگر هم اجرا می‌شه.\n• با Rust و از صفر نوشته شده، نه از کد خود ادوبی.\n• آلفاست. فایل پروژه‌ی پریمیر و ایندیزاین رو باز نمی‌کنه، پس فعلا کنار نرم‌افزار اصلیت نگهش دار، نه جاش."
+  },
+  {
+   "id": "n2026-10-29-1530",
+   "caption_starts": "افزونه‌ی ChatGPT توی کروم دیگه فقط حرف نمی‌زنه، خودش تب‌ها رو دست می‌گیره",
+   "keywords": [
+    "تب",
+    "tab",
+    "افزونه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kn202610291530\n\n\nراه انداختن افزونه‌ی ChatGPT تو کروم 🧩\n\n۱. افزونه‌ی ChatGPT رو از Chrome Web Store نصب کن و با حساب خودت وارد شو. روی همه‌ی پلن‌ها، حتی رایگان، کار می‌کنه.\n۲. آیکون افزونه رو بزن تا پنل کناری باز شه. بالای پنل دو حالت داری: Chat و Work.\n۳. Chat تب‌های بازت رو می‌خونه. تو سؤالت @chrome رو بنویس، مثلا «این سه تا محصول رو از نظر قیمت و گارانتی مقایسه کن».\n۴. Work خودش کار می‌کنه: فرم پر می‌کنه، پیام می‌فرسته، فایل دانلود می‌کنه و تب‌ها رو دسته‌بندی می‌کنه.\n۵. از اپ دسکتاپ ChatGPT هم می‌شه: Settings بعد Computer Use، مرورگرت رو انتخاب کن.\n\nمهم:\n• تو Work به هر تبی که توش لاگین هستی دسترسی داره. قبلش تب بانک و ایمیل اصلی رو ببند.\n• یه پنجره‌ی جدا باز کن و فقط تب‌هایی که لازمه توش بذار."
+  },
+  {
+   "id": "n2026-10-30-0600",
+   "caption_starts": "به‌جای اینکه ده بار جزوه رو بخونی، بذار ازت امتحان بگیره",
+   "keywords": [
+    "جزوه",
+    "آزمون",
+    "quiz"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kn202610300600\n\n\nساخت آزمون و فلش‌کارت از جزوه، قدم به قدم 📝\n\n۱. برو notebooklm.google.com و با حساب گوگل وارد شو\n۲. New notebook رو بزن، بعد Add source: PDF جزوه، فایل Word، لینک، یا ویدیوی یوتیوب\n۳. چند منبع از یه درس رو با هم بریز، جواب‌ها بهتر می‌شه\n۴. تو پنل Studio گزینه‌ی Quiz یا Flashcards رو بزن\n۵. روی Customize بزن: زبان رو فارسی بذار، تعداد سؤال رو بگو و بگو از کدوم فصل\n۶. سؤال‌ها رو می‌تونی ویرایش کنی و درباره‌ی هر جواب باهاش چت کنی\n۷. سؤالی که غلط زدی رو علامت بزن و آخرش فقط همون‌ها رو دوباره بزن\n\nنکته‌ها:\n• با حساب معمولی گوگل کار می‌کنه، سقف مصرف داره و بعضی قابلیت‌ها پولیه\n• گاهی چیزی رو اشتباه می‌فهمه، عددها و تعریف‌ها رو با جزوه چک کن\n• گوگل ایران رو تو لیست کشورهای پشتیبانی‌شده نذاشته"
+  },
+  {
+   "id": "n2026-10-30-1530",
+   "caption_starts": "اگه جمینای رو رایگان استفاده می‌کنی، از ۹ اکتبر فقط Flash-Lite برات مونده",
+   "keywords": [
+    "فلش",
+    "flash",
+    "فلش‌لایت"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kn202610301530\n\n\nجایگزین‌های رایگانی که کار رو راه می‌ندازن 🆓\n\n۱. Kimi (kimi.com)\nچت رایگان، ساخت اسلاید و سایت، و Researcher برای تحقیق با منبع\n\n۲. DeepSeek (chat.deepseek.com)\nرایگان، برای ریاضی و کد خوبه، فارسی هم می‌فهمه\n\n۳. Qwen (chat.qwen.ai)\nرایگان، فایل و عکس قبول می‌کنه، متن بلند رو خوب خلاصه می‌کنه\n\n۴. Claude (claude.ai)\nپلن رایگان داره، برای نوشتن و ویرایش متن از همه بهتره\n\n۵. Copilot (copilot.microsoft.com)\nرایگان، جست‌وجوی وب داره و منبع می‌ذاره\n\n۶. Perplexity (perplexity.ai)\nبرای سؤالی که منبع می‌خواد، نسخه‌ی رایگانش کافیه\n\nنکته‌ها:\n• برای کار روزمره همون Flash-Lite کافیه. سراغ بقیه برو وقتی جواب کوتاه و سطحی شد.\n• هیچ‌کدومشون رو برای اطلاعات حساس و شخصی استفاده نکن."
+  },
+  {
+   "id": "n2026-10-31-1530",
+   "caption_starts": "کیمی یه دستیار هوش مصنوعی رایگانه که برات اسلاید و سایت چندصفحه‌ای می‌سازه",
+   "keywords": [
+    "کیمی",
+    "kimi"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz-2#viewer-kn202610311530\n\n\nشروع کار با کیمی 🚀\n\n۱. برو kimi.com و با ایمیل یا حساب گوگل ثبت‌نام کن. اپ اندروید و آیفون و نسخه‌ی دسکتاپ هم داره.\n۲. چت معمولی رایگانه، فایل و PDF و عکس هم می‌تونی بدی.\n۳. برای اسلاید یا سایت، حالت OK Computer رو بزن و بگو چی می‌خوای، مثلا «یه ارائه‌ی ۱۰ اسلایدی درباره‌ی X بساز». خروجی قابل ویرایشه.\n۴. برای تحقیق، Researcher رو بزن. خودش می‌گرده و جمع‌بندی با منبع می‌ده.\n۵. فایل اکسل و داده‌ی بزرگ رو هم آپلود کن و بخواه تحلیلش کنه.\n\nنکته‌ها:\n• رایگانه با سقف مصرف. OK Computer تو پلن رایگان چند بار در روزه، پس درخواستت رو کامل بنویس تا هدر نره.\n• ساخت یه شرکت چینیه، پس اطلاعات شخصی و کاری حساس رو نده.\n• فارسی جواب می‌ده ولی اسم‌های خاص رو یه بار چک کن."
+  },
+  {
+   "id": "n2026-11-12-1530",
+   "caption_starts": "فردا مصاحبه‌ی کاری داری؟ امشب با هوش مصنوعی تمرینش کن، سؤال ",
+   "keywords": [
+    "مصاحبه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611121530\n\n\n۳ پرامپت تمرین مصاحبه 👇\nاول آگهی و رزومه‌ت رو بچسبون.\n\n1. \"Act as a strict interviewer for this job. One question at a time, score my answer out of 10 and show a stronger version.\"\n2. \"Ask me only the 5 hardest questions for this role, including salary and why I left my last job.\"\n3. \"Here is my answer: ___. Make it shorter and clearer but keep my real experience.\"\n\n۵ سؤال پرتکرار:\n• خودت رو معرفی کن\n• چرا این شرکت؟\n• نقطه‌ضعفت چیه؟\n• یه مشکل سخت که حل کردی\n• چقدر حقوق می‌خوای؟"
+  },
+  {
+   "id": "n2026-11-13-0600",
+   "caption_starts": "دانشمندها تو استخون یه دایناسور ۱۱۵ میلیون ساله ردِ گلبول قر",
+   "keywords": [
+    "دایناسور"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611130600\n\n\nخلاصه‌ی مقاله 👇\n• دایناسور: آراتاسوروس، گوشت‌خوار، حدود ۱۱۵ میلیون سال پیش، سازند رومووالدو، شمال شرق برزیل\n• جای کشف: استخون‌های پا، داخل کانال‌های قدیمی رگ‌ها\n• چی دیدن: ساختارهای بیضی حدود ۲۳ در ۲۰ میکرون، هم‌اندازه‌ی گلبول قرمز\n• شاهد شیمیایی: مولکول هِم B و یه شکل تغییریافته‌ش\n• محافظ: کانی منگنزدار هاوسمانیت\n• تیم: به سرپرستی پروفسور کلیتی گرایس، دانشگاه کرتین استرالیا\n• مجله: PNAS، نوامبر ۲۰۲۶\n• احتیاط: خون یا پروتئین سالم نمونده؛ ردِ شیمیایی و شکل سلول مونده\n\nلینک مقاله: doi.org/10.1073/pnas.2614248123"
+  },
+  {
+   "id": "n2026-11-13-1530",
+   "caption_starts": "حقوقت تا آخر ماه نمی‌رسه؟ خرج‌هات رو بده به هوش مصنوعی تا بب",
+   "keywords": [
+    "بودجه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611131530\n\n\n۳ پرامپت بودجه 👇\nقبلش شماره کارت و رمز رو از متن پاک کن.\n\n1. \"Here are my expenses for one month in toman. My income is ___. Group them by category with totals and % of income, and find my 3 biggest leaks. Answer in Persian.\"\n2. \"Make a realistic budget for next month as a table I can paste into Excel: category, limit, last month, difference.\"\n3. \"I want to save ___ toman a month. Which 3 changes would get me there with the least pain?\"\n\nقالب جدول: دسته | سقف ماه | خرج ماه قبل | اختلاف\nجمع‌ها رو یه بار خودت چک کن."
+  },
+  {
+   "id": "n2026-11-14-0600",
+   "caption_starts": "بچه‌ت هر شب قصه‌ی تازه می‌خواد؟ یه قصه بساز که قهرمانش خودشه",
+   "keywords": [
+    "قصه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611140600\n\n\n۳ پرامپت قصه‌ی شب 👇\n\n1. ۳ تا ۵ سال:\n\"Write a 3-minute bedtime story in very simple Persian for a ___-year-old named ___. Short sentences, lots of repetition, a gentle animal friend, sleepy ending.\"\n2. ۶ تا ۹ سال:\n\"Write a 5-minute bedtime story in Persian where ___ is the brave hero who solves a small problem about ___. End with one kind lesson.\"\n3. قصه‌ی سریالی:\n\"Continue last night's story as chapter ___ with the same hero. Keep it calm, 5 minutes, and end with a small mystery for tomorrow.\"\n\nقبل از خوندن، یه بار خودت قصه رو بخون."
+  },
+  {
+   "id": "n2026-11-14-1530",
+   "caption_starts": "برای پیجت کپشن نداری؟ کپشن‌های یه ماه رو تو ۵ دقیقه بگیر",
+   "keywords": [
+    "کپشن"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611141530\n\n\n۳ پرامپت کپشن 👇\n\n1. یه ماه:\n\"I run an Instagram shop selling ___ to ___. Write 30 Persian captions for one month: product posts, behind-the-scenes, questions to followers and one offer a week. Friendly tone, call to action.\"\n2. خط اول:\n\"For this caption, write 5 different first lines in Persian that make people stop scrolling: ___\"\n3. تقویم:\n\"Make a 4-week content calendar for my page as a table: day, post idea, format (post, reel, story), caption hook.\"\n\nقیمت و موجودی رو خودت چک کن و هشتگ‌ها رو تو اینستاگرام سرچ کن."
+  },
+  {
+   "id": "n2026-11-15-0600",
+   "caption_starts": "عکس قدیمی خانواده رو دوباره زنده کن؛ خش‌ها پاک، رنگ‌ها برگشت",
+   "keywords": [
+    "ترمیم"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611150600\n\n\n۳ پرامپت ترمیم عکس 👇\nعکس رو بدون فلاش و صاف بگیر، بعد تو جمنای یا ChatGPT آپلود کن:\n\n1. ترمیم کامل:\n\"Restore this old photo: remove scratches, dust and stains, fix faded areas and add natural colour. Keep every face exactly the same.\"\n2. فقط تمیز کردن:\n\"Only remove scratches and dust. Do not colour it and do not change any face or detail.\"\n3. رنگ طبیعی:\n\"Colourise this black-and-white photo with realistic colours for the ___s. Keep faces, clothes and background unchanged.\"\n\nهمیشه با عکس اصلی مقایسه کن و اصلش رو نگه دار."
+  },
+  {
+   "id": "n2026-11-15-1530",
+   "caption_starts": "لغت انگلیسی حفظ می‌کنی و یادت می‌ره؟ هوش مصنوعی رو معلم خصوص",
+   "keywords": [
+    "لغت"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611151530\n\n\n۳ پرامپت لغت 👇\n\n1. معلم روزانه:\n\"Be my English vocabulary coach. My level is ___ and my goal is ___. Each day give me 10 words with Persian meaning and an example, then quiz me on yesterday's words first.\"\n2. امتحان:\n\"Quiz me on all the words from this chat. One at a time. If I get one wrong, explain it again and ask it later.\"\n3. داستان:\n\"Write a short story in easy English using these words: ___. Bold each one and add the Persian meaning at the end.\"\n\nبرنامه‌ی ۳۰ روزه: روزی ۱۰ لغت، هر جمعه امتحان کل هفته، آخر ماه امتحان ۳۰۰ لغت."
+  },
+  {
+   "id": "n2026-11-16-0600",
+   "caption_starts": "تا امتحان چند هفته مونده و نمی‌دونی از کجا شروع کنی؟ برنامه‌",
+   "keywords": [
+    "برنامه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611160600\n\n\n۳ پرامپت برنامه‌ی درسی 👇\n\n1. برنامه:\n\"I have these exams: ___ on these dates: ___. I can study ___ hours a day. Make a day-by-day plan in Persian as a table with breaks, review days and a full revision before each exam.\"\n2. گزارش شب:\n\"Today I finished ___ but not ___. Adjust the rest of my plan without adding more hours.\"\n3. روز آخر:\n\"It is the day before my ___ exam. Make a 6-hour revision plan with short breaks and the 10 most likely topics.\"\n\nقالب جدول: روز | درس | فصل | مرور | تست\nیه روز در هفته رو خالی بذار."
+  },
+  {
+   "id": "n2026-11-16-1530",
+   "caption_starts": "یه حیوون یه میلی‌متری ۱۲ روز بدون هیچ محافظی تو فضا موند و ز",
+   "keywords": [
+    "خرس"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611161530\n\n\n۵ حقیقت دیگه درباره‌ی خرس آبی 👇\n\n1. هشت تا پا داره، هر کدوم با چنگک‌های ریز.\n2. اسم «خرس آبی کوچیک» رو یوهان گوتسه، طبیعی‌دان آلمانی، سال ۱۷۷۳ روش گذاشت؛ چون شبیه خرس آروم راه می‌ره.\n3. آزمایش فضایی سال ۲۰۰۷ اسمش TARDIS بود و دانشمندهای سوئدی و آلمانی انجامش دادن.\n4. موقع خشک شدن، بدنش جمع می‌شه و مثل یه دونه‌ی ریز می‌مونه تا دوباره آب برسه.\n5. تحمل تابشش هم خیلی بالاست؛ برای همین دانشمندها دارن بررسی می‌کنن سلول‌هاش چطور DNA و غشا رو سالم نگه می‌دارن.\n\nمنبع: آژانس فضایی اروپا (ESA)"
+  },
+  {
+   "id": "n2026-11-17-0600",
+   "caption_starts": "ایمیل انگلیسیت غلط داره؟ قبل از فرستادن، تو ۱۰ ثانیه بده چکش",
+   "keywords": [
+    "گرامر"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611170600\n\n\n۳ پرامپت گرامر 👇\n\n1. چک با دلیل:\n\"Fix the grammar and spelling of my text. Keep my words and tone. Then list each change with a one-line reason in Persian: ___\"\n2. لحن رسمی:\n\"Rewrite this email to sound polite and professional for a professor or manager. Keep it short and keep all facts: ___\"\n3. از فارسی به ایمیل:\n\"Here is what I want to say in Persian: ___. Write it as a clear, natural English email with a subject line.\"\n\nاسم‌ها و عددها رو بعدش خودت چک کن."
+  },
+  {
+   "id": "n2026-11-17-1530",
+   "caption_starts": "عکس محصول پیجت رو بدون عکاس استودیویی کن؛ فقط با گوشی و یه پ",
+   "keywords": [
+    "محصول"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611171530\n\n\n۳ پرامپت عکس محصول 👇\nعکس رو تو نور روز بگیر و تو جمنای یا ChatGPT آپلود کن:\n\n1. سفید استودیویی:\n\"Put this exact product on a clean white studio background with a soft shadow. Do not change the product, logo or label.\"\n2. صحنه:\n\"Place this exact product on a wooden café table with warm morning light. Keep the product unchanged.\"\n3. رنگی برای پست:\n\"Put this exact product on a plain ___ background for an Instagram post, centred, with space at the top for text.\"\n\nقبل از پست، برچسب رو زوم کن."
+  },
+  {
+   "id": "n2026-11-18-0600",
+   "caption_starts": "حالت معلم ChatGPT رو دیدی؟ جمنای هم یکی دا",
+   "keywords": [
+    "یادگیری",
+    "یاد گیری"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611180600\n\n\nراهنمای حالت معلم جمنای (Guided Learning) 👇\n۱. برو gemini.google.com یا اپ جمنای\n۲. ابزارها (Tools) > Guided Learning\n۳. موضوع یا سوالت رو بنویس، یا PDF و عکس جزوه رو بفرست\n۴. به‌جای جواب آماده، قدم‌به‌قدم سوال می‌پرسه تا خودت برسی\nتو ChatGPT هم: دکمه‌ی + > Study and learn\n\n۳ پرامپت:\n1. یاد گرفتن از صفر:\n\"Teach me ___ step by step. Don't give me the answer. Ask me one question at a time and wait for my reply. Explain in Persian.\"\n2. حل تمرین:\n\"Here is my homework problem: ___. Don't solve it. Give me one hint at a time and check each step I write.\"\n3. آزمون قبل از امتحان:\n\"Quiz me on this chapter: ___. 10 questions, one by one. After each answer tell me what I got wrong and why, in Persian.\""
+  },
+  {
+   "id": "n2026-11-18-1530",
+   "caption_starts": "مقاله‌ی ۳۰ صفحه‌ای انگلیسی داری؟ تو ۵ دقیقه",
+   "keywords": [
+    "مقاله",
+    "مقالە"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611181530\n\n\nراهنمای خلاصه‌ی مقاله با NotebookLM 👇\n۱. برو notebooklm.google.com (رایگانه)\n۲. New notebook بزن و PDF مقاله رو آپلود کن\n۳. تو چت سوالت رو بپرس (پرامپت‌های زیر)\n۴. کنار هر جواب شماره‌ی منبع هست؛ بزنی همون تیکه از مقاله رو نشون می‌ده\nجمنای، ChatGPT یا Claude هم PDF می‌گیرن، همین پرامپت‌ها اون‌جا هم کار می‌کنه.\n\n۳ پرامپت:\n1. خلاصه‌ی ۵ دقیقه‌ای:\n\"Summarize this paper in Persian: the question, the method, the 3 main findings and the limitations. Keep technical terms in English in parentheses.\"\n2. فقط بخش مهم:\n\"Which sections and figures of this paper should I read first if I only have 10 minutes? Explain each in 2 lines in Persian.\"\n3. چک فهمیدن:\n\"Ask me 5 questions to test if I understood this paper, then correct my answers in Persian.\"\n\nنکته: عدد و نتیجه‌ی مهم رو با خود مقاله چک کن."
+  },
+  {
+   "id": "n2026-11-19-0600",
+   "asked": "سوال",
+   "after": "2026-11-19T05:00:00+0000",
+   "keywords": [
+    "سوال",
+    "سؤال",
+    "سوآل"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611190600\n\n\nاینم بسته‌ی نمونه‌سوال:\n\n۱) از نمونه‌سوال سال قبل یه عکس صاف و واضح بگیر و تو ChatGPT یا جمنای آپلود کن.\n\n۲) پرامپت اول:\n«این نمونه‌سوال امتحان پارساله. سبک سؤال‌ها، سطح سختی و مبحث هر سؤال رو برام لیست کن.»\n\n۳) پرامپت دوم:\n«حالا ۲۰ تا سؤال تازه دقیقاً به همین سبک و همین سطح از همین مبحث‌ها بساز. جواب‌ها رو فعلاً نده.»\n\n۴) بعد از اینکه جواب دادی:\n«جواب‌های من اینه: ... . تصحیح کن، بگو کجا اشتباه کردم و کدوم مبحث رو باید دوباره بخونم.»\n\nنکته: جواب‌های عددی و فرمول‌ها رو خودت با جزوه چک کن."
+  },
+  {
+   "id": "n2026-11-19-1530",
+   "asked": "ضبط",
+   "after": "2026-11-19T14:30:00+0000",
+   "keywords": [
+    "ضبط"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611191530\n\n\nاینم جزوه‌ساز کلاس:\n\n۱) فایل صوتی جلسه رو تو notebooklm.google.com به‌عنوان منبع اضافه کن.\n\n۲) این سه تا رو پشت سر هم بفرست:\n\n«از این فایل صوتی یه جزوه‌ی مرتب فارسی بساز: سرفصل‌ها، تعریف‌ها، فرمول‌ها و چیزهایی که استاد تأکید کرد.»\n\n«هر جای فایل که استاد گفت این مهمه یا امتحان میاد رو جدا لیست کن.»\n\n«از همین محتوا ۲۰ تا سؤال کوتاه با جواب بساز، از آسون به سخت.»\n\n۳) از بخش Studio فلش‌کارت و آزمون بگیر.\n\nنکته: روی فارسیِ تند اشتباه می‌کنه، عدد و فرمول رو خودت چک کن."
+  },
+  {
+   "id": "n2026-11-20-0600",
+   "asked": "فلش",
+   "after": "2026-11-20T05:00:00+0000",
+   "keywords": [
+    "فلش"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611200600\n\n\nاینم بسته‌ی فلش‌کارت:\n\n۱) جزوه یا PDF فصل رو آپلود کن.\n\n۲) این رو بفرست:\n\n«از این فصل ۵۰ تا فلش‌کارت بساز. یه طرف سؤال کوتاه، طرف دیگه جواب حداکثر دو خط. فقط مفاهیم امتحانی. خروجی رو جدول دو ستونی بده: سؤال | جواب.»\n\n۳) بعدش:\n\n«۱۰ تا از سخت‌ترین‌هاش رو جدا کن و برای هرکدوم یه مثال بزن.»\n\n۴) جدول رو کپی کن تو یه فایل txt، تو Anki بزن Import و جداکننده رو Tab یا | بذار.\n\nانکی رایگانه و آفلاین هم کار می‌کنه."
+  },
+  {
+   "id": "n2026-11-20-1530",
+   "asked": "منبع",
+   "after": "2026-11-20T14:30:00+0000",
+   "keywords": [
+    "منبع"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611201530\n\n\nاینم بسته‌ی منبع‌یابی:\n\n۱) برای پیدا کردن مقاله: consensus.app، elicit.com، semanticscholar.org و scholar.google.com\n\n۲) پرامپت مرور ادبیات:\n\n«سؤال پژوهشی من اینه: ... . مقاله‌های کلیدی این حوزه رو با عنوان، نویسنده، سال و DOI بیار و برای هرکدوم یافته‌ی اصلی رو یه خط بنویس.»\n\n۳) بعدش:\n\n«این مقاله‌ها رو بر اساس رویکردشون دسته‌بندی کن و بگو کجاها با هم اختلاف نظر دارن.»\n\n۴) قانون همیشگی: هر منبع رو با DOI یا عنوان تو Google Scholar سرچ کن. باز نشد، تو مقاله‌ت ننویس."
+  },
+  {
+   "id": "n2026-11-21-0600",
+   "asked": "ایمیل",
+   "after": "2026-11-21T05:00:00+0000",
+   "keywords": [
+    "ایمیل"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611210600\n\n\nاینم سه قالب ایمیل:\n\n۱) ایمیل عادی به استاد:\n«این متن فارسی رو به ایمیل رسمی انگلیسی به استاد دانشگاه تبدیل کن. کوتاه، مؤدب، بدون اغراق. موضوع ایمیل رو هم بنویس: ...»\n\n۲) کوتاه‌کردن:\n«همین ایمیل رو ۳۰ درصد کوتاه‌تر کن و جمله‌های تعارفی رو بردار.»\n\n۳) درخواست پذیرش:\n«رزومه و علاقه‌ی پژوهشی من اینه: ... . یه ایمیل درخواست پذیرش به این استاد بنویس و به یکی از مقاله‌هاش اشاره کن. حداکثر ۱۵۰ کلمه.»\n\nقبل از ارسال، اسم و عنوان استاد و اسم دانشگاه رو خودت چک کن."
+  },
+  {
+   "id": "n2026-11-21-1530",
+   "asked": "حافظه",
+   "after": "2026-11-21T14:30:00+0000",
+   "keywords": [
+    "حافظه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611211530\n\n\nاینم برنامه‌ی مرور:\n\nجدول فاصله‌ها برای هر مبحث:\nمرور ۱: همون روز، شب\nمرور ۲: فردا\nمرور ۳: سه روز بعد\nمرور ۴: یک هفته بعد\nمرور ۵: دو هفته بعد\n\nروش پنج دقیقه‌ای:\n۱) کتاب و جزوه رو ببند.\n۲) پنج دقیقه هرچی از مبحث یادته روی کاغذ سفید بنویس.\n۳) بعد جزوه رو باز کن و فقط چیزهایی که جا انداختی رو با رنگ دیگه اضافه کن.\n۴) دفعه‌ی بعد فقط همون رنگ دیگه‌ها رو مرور کن.\n\nهمین کار ساده جای ساعت‌ها دوباره‌خوانی رو می‌گیره."
+  },
+  {
+   "id": "n2026-11-22-0600",
+   "asked": "پایان",
+   "after": "2026-11-22T05:00:00+0000",
+   "keywords": [
+    "پایان"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611220600\n\n\nاینم بسته‌ی پایان‌نامه:\n\n۱) اسکلت:\n«موضوع پایان‌نامه‌ی من اینه: ... . رشته: ... . روش: ... . یه ساختار کامل بده: فصل‌ها، زیربخش‌ها، یک خط توضیح برای هر زیربخش و تعداد صفحه‌ی تقریبی.»\n\n۲) تیز کردن سؤال:\n«سه نسخه از سؤال اصلی پژوهش من بنویس، از کلی به دقیق، و بگو هرکدوم چه داده‌ای لازم داره.»\n\n۳) نقد فصل خودت:\n«این بخش رو خودم نوشتم. متن رو بازنویسی نکن. فقط بگو ساختارش کجا می‌لنگه، کدوم ادعا بدون پشتوانه‌ست و کجا تکرار داره.»\n\nمتن نهایی رو خودت بنویس، همون چیزیه که ازت می‌پرسن."
+  },
+  {
+   "id": "n2026-11-22-1530",
+   "asked": "ویدیو",
+   "after": "2026-11-22T14:30:00+0000",
+   "keywords": [
+    "ویدیو"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611221530\n\n\nاینم روش ویدیو:\n\n۱) لینک ویدیو رو تو notebooklm.google.com به‌عنوان منبع اضافه کن.\n\n۲) پرامپت اول:\n«از این ویدیو یه خلاصه‌ی فارسی بساز و کنار هر بخش دقیقه‌ی مربوطه رو بنویس.»\n\n۳) پرامپت دوم:\n«فقط دنبال این مفهومم: ... . بگو تو کدوم دقیقه‌ها توضیح داده شده و خلاصه‌ی همون قسمت رو بنویس.»\n\n۴) پرامپت سوم:\n«از همین ویدیو ۱۰ تا سؤال امتحانی با جواب بساز.»\n\nاگه ویدیو زیرنویس نداشته باشه جواب نمی‌ده، چون متن رو از زیرنویس می‌خونه."
+  },
+  {
+   "id": "n2026-11-23-0600",
+   "asked": "ساده",
+   "after": "2026-11-23T05:00:00+0000",
+   "keywords": [
+    "ساده"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611230600\n\n\nاینم سه پرامپت فهمیدن:\n\n۱) سه سطح:\n«این مفهوم رو سه بار توضیح بده: برای بچه‌ی ده ساله، برای دانشجوی همین رشته، و در حد جواب امتحان. مفهوم: ...»\n\n۲) مثال روزمره:\n«همین رو با یه مثال از زندگی روزمره و بدون فرمول توضیح بده.»\n\n۳) امتحان خودت:\n«من این مفهوم رو اینجوری فهمیدم: ... . بهم نگو آفرین. فقط بگو کجاش غلطه، کجاش ناقصه و چی رو جا انداختم.»\n\nتو ChatGPT از منوی ابزارها حالت مطالعه (study and learn) رو هم روشن کن، رو نسخه‌ی رایگان هست."
+  },
+  {
+   "id": "n2026-11-23-1530",
+   "asked": "بورسیه",
+   "after": "2026-11-23T14:30:00+0000",
+   "keywords": [
+    "بورسیه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611231530\n\n\nاینم بسته‌ی انگیزه‌نامه:\n\n۱) ساختار:\n«این یادداشت‌های خام من رو به ساختار انگیزه‌نامه تبدیل کن: پاراگراف اول، سوابق، چرا این دانشگاه، برنامه‌ی آینده. متن نهایی ننویس، فقط بگو هر پاراگراف چی باید بگه. یادداشت‌ها: ...»\n\n۲) نقد متن خودت:\n«این انگیزه‌نامه رو خودم نوشتم. بازنویسی نکن. جمله‌های کلیشه‌ای و ادعاهای بدون مثال رو علامت بزن و بگو کجا باید ماجرای واقعی اضافه کنم.»\n\n۳) مخصوص‌سازی:\n«این برنامه‌ی تحصیلی دانشگاه رو بخون و بگو کجای متن من باید به استاد یا درس مشخص اشاره کنم.»"
+  },
+  {
+   "id": "n2026-11-24-0600",
+   "asked": "خواب",
+   "after": "2026-11-24T05:00:00+0000",
+   "keywords": [
+    "خواب"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611240600\n\n\nاینم برنامه‌ی شب امتحان:\n\n۱) سخت‌ترین مبحث رو برای یک ساعت آخر قبل خواب بذار، نه اول شب.\n\n۲) بعد از مرور، گوشی رو کنار بذار. نیم ساعت فاصله بین صفحه و خواب.\n\n۳) صبح، قبل از هر چیز، همون مبحث رو پنج دقیقه با کتاب بسته مرور کن.\n\n۴) اگه شب کم خوابیدی، چرت بیست دقیقه‌ای بعدازظهر. بیشتر از سی دقیقه نه، چون گیج بیدار می‌شی.\n\n۵) شب قبل امتحان، بیداری کامل بدترین انتخابه. سه ساعت خواب هم از صفر بهتره."
+  },
+  {
+   "id": "n2026-11-24-1530",
+   "asked": "خلاصه",
+   "after": "2026-11-24T14:30:00+0000",
+   "keywords": [
+    "خلاصه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611241530\n\n\nاینم بسته‌ی شب امتحان:\n\n۱) همه‌ی جزوه‌ها و PDFها رو تو یه نوت‌بوک تو notebooklm.google.com بریز.\n\n۲) برگه‌ی خلاصه:\n«از همه‌ی این منبع‌ها یه برگه‌ی خلاصه‌ی یک صفحه‌ای بساز: فقط تعریف‌ها، فرمول‌ها و نکته‌هایی که بیشترین احتمال سؤال دارن.»\n\n۳) نقشه‌ی ذهنی: از بخش Studio گزینه‌ی Mind Map رو بزن.\n\n۴) آزمون آخر:\n«۳۰ تا سؤال کوتاه ازم بپرس، یکی یکی. بعد از هر جواب بگو درسته یا نه و کجای جزوه رو دوباره بخونم.»\n\nخلاصه رو یه بار با دست بازنویسی کن، چند برابر بیشتر می‌مونه."
+  },
+  {
+   "id": "n2026-11-25-0600",
+   "asked": "کد",
+   "after": "2026-11-25T05:00:00+0000",
+   "keywords": [
+    "کد"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611250600\n\n\nاینم سه پرامپت کد:\n\n۱) دیباگ یاد بده:\n«این کد و این ارور رو ببین. جواب درست رو ننویس. فقط بگو ارور یعنی چی و اولین جایی که باید دنبال مشکل بگردم کجاست.»\n\n۲) بعد از حل شدن:\n«کدم کار می‌کنه. بگو کجاش رو می‌شد تمیزتر یا سریع‌تر نوشت و چرا، در حد کسی که تازه یاد می‌گیره.»\n\n۳) تمرین:\n«سه تمرین شبیه همین بساز، از ساده به سخت، بدون جواب. جواب‌ها رو فقط وقتی خواستم بده.»\n\nکدی که نمی‌فهمی چی کار می‌کنه رو تحویل نده."
+  },
+  {
+   "id": "n2026-11-25-1530",
+   "asked": "خط",
+   "after": "2026-11-25T14:30:00+0000",
+   "keywords": [
+    "خط"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611251530\n\n\nاینم روش تایپ جزوه:\n\n۱) از صفحه‌ها عکس عمود و با نور یکدست بگیر.\n\n۲) پرامپت اول:\n«این عکس‌ها جزوه‌ی دست‌نویسه. متنش رو دقیق تایپ کن و چیزی از خودت اضافه نکن. هر جا ناخوانا بود بنویس [ناخوانا].»\n\n۳) پرامپت دوم:\n«همین متن رو با عنوان و زیرعنوان مرتب کن و فرمول‌ها رو جدا بنویس.»\n\n۴) پرامپت سوم:\n«از همین متن ۱۵ تا سؤال کوتاه با جواب بساز.»\n\nعدد و فرمول رو خودت با عکس تطبیق بده، بیشترین اشتباه همون‌جاست."
+  },
+  {
+   "id": "n2026-11-26-0600",
+   "asked": "ورد",
+   "after": "2026-11-26T05:00:00+0000",
+   "keywords": [
+    "ورد"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611260600\n\n\nاینم راه آوردن هوش مصنوعی داخل سند:\n\n۱) Google Docs: منوی Extensions بعد Add-ons بعد Get add-ons، دنبال افزونه‌های نوشتن بگرد و رایگان‌هاش رو نصب کن.\n\n۲) Word: تب Insert بعد Add-ins بعد Get Add-ins.\n\n۳) بدون نصب: فایل رو مستقیم تو ChatGPT یا جمنای آپلود کن.\n\n۴) پرامپت‌ها:\n«این متن رو روان‌تر کن ولی لحن و معنی رو عوض نکن.»\n«بگو کدوم پاراگراف‌ها اضافه‌ان و چرا.»\n«این متن رو به یه خلاصه‌ی ده خطی تبدیل کن.»\n\nسند محرمانه رو آپلود نکن."
+  },
+  {
+   "id": "n2026-11-26-1530",
+   "asked": "رزومه",
+   "after": "2026-11-26T14:30:00+0000",
+   "keywords": [
+    "رزومه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611261530\n\n\nاینم سه پرامپت رزومه:\n\n۱) ساختن:\n«این‌ها همه‌ی کارهاییه که کردم: [درس‌ها، پروژه‌ها، کار پاره‌وقت، کار داوطلبانه]. برام بولت‌پوینت رزومه بنویس، با فعل‌های قوی و عدد هر جا که می‌شه.»\n\n۲) تنظیم برای آگهی:\n«این متن آگهیه: [...]. رزومه‌م رو برای همین آگهی تنظیم کن. هیچ چیزی که انجام ندادم رو اضافه نکن.»\n\n۳) نقد:\n«مثل یه استخدام‌کننده به رزومه‌م از ۱۰ نمره بده و سه خط ضعیفش رو بگو.»\n\nقالب: تو canva.com بنویس Resume و یه قالب ساده‌ی یک‌صفحه‌ای بردار.\n\nپرامپت‌های انگلیسی هم تو اسلایدهاست."
+  },
+  {
+   "id": "n2026-11-27-0600",
+   "asked": "نمودار",
+   "after": "2026-11-27T05:00:00+0000",
+   "keywords": [
+    "نمودار"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611270600\n\n\nاینم روش Napkin:\n\n۱) برو napkin.ai و با ایمیل یا حساب گوگل ثبت‌نام کن. پلن رایگان کارت نمی‌خواد.\n۲) یه صفحه‌ی جدید بساز و متنت رو بچسبون.\n۳) کنار پاراگراف دکمه‌ی Generate Visual رو بزن و یکی از مدل‌ها رو انتخاب کن.\n۴) خروجی PNG یا PDF بگیر.\n\nسه پرامپت برای ساختن متن نمودارپسند با ChatGPT:\n«[مبحث] رو در ۵ قدم کوتاه توضیح بده، هر قدم یه خط.»\n«[الف] و [ب] رو در ۴ ویژگی با هم مقایسه کن، هر ویژگی یه خط.»\n«مراحل [فرایند] رو به ترتیب زمانی، هر مرحله یه خط بنویس.»\n\nاگه فارسی تو نمودار به‌هم ریخت، متن رو انگلیسی بده."
+  },
+  {
+   "id": "n2026-11-27-1530",
+   "asked": "مکالمه",
+   "after": "2026-11-27T14:30:00+0000",
+   "keywords": [
+    "مکالمه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611271530\n\n\nاینم ۵ سناریوی تمرین. حالت صوتی رو روشن کن و یکی رو بگو:\n\n۱) «You are my English speaking partner. Talk about my day. Ask one question at a time.»\n۲) «Role-play: you are the interviewer for my student visa. Ask me the usual questions.»\n۳) «Role-play: you are a professor. I'm asking for an extension on my assignment.»\n۴) «Role-play: we're at an airport check-in and my bag is overweight.»\n۵) «Role-play: a job interview for a part-time job in a café.»\n\nبعد از هر کدوم بگو:\n«After each answer, repeat my sentence back the correct way.»\nو آخرش:\n«List 10 words I needed today and didn't know.»"
+  },
+  {
+   "id": "n2026-11-28-0600",
+   "asked": "فرمول",
+   "after": "2026-11-28T05:00:00+0000",
+   "keywords": [
+    "فرمول"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611280600\n\n\nاینم ۱۰ فرمول پرکاربرد اکسل:\n\nSUM جمع\nAVERAGE میانگین\nAVERAGEIF میانگین با شرط\nCOUNTIF شمارش با شرط\nIF اگر... آنگاه\nVLOOKUP یا XLOOKUP پیدا کردن از جدول دیگه\nROUND گرد کردن\nMAX و MIN بیشترین و کمترین\nRANK رتبه‌بندی\nCONCAT چسبوندن متن\n\nپرامپت:\n«شیت من: ستون A ...، ستون B ...، داده‌ها از ردیف ۲ تا ... . این رو می‌خوام: ... . فرمول و مراحلش رو بده.»\nفرمول ارور داد:\n«این فرمول #N/A می‌ده: ... . چرا؟ درستش کن.»\n\nاگه ارور داد، کاما رو به نقطه‌ویرگول عوض کن."
+  },
+  {
+   "id": "n2026-11-29-0600",
+   "asked": "نمره",
+   "after": "2026-11-29T05:00:00+0000",
+   "keywords": [
+    "نمره"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611290600\n\n\nاینم چهار پرامپت نمره:\n\n۱) «این صورت تکلیف و معیارهای نمره‌دهیه: [...]. یادت بمونه.»\n۲) «مقاله‌م رو با همین معیارها نمره بده. برای هر معیار نمره بده و جمله‌ای که نمره‌م رو کم کرده عیناً بیار.»\n۳) «متنم رو بازنویسی نکن. فقط سه تغییری که بیشترین نمره رو اضافه می‌کنه بگو.»\n۴) «یه استاد سخت‌گیر چه سه سؤالی درباره‌ی استدلال من می‌پرسه؟»\n\nنمره‌ش تقریبیه، ولی ضعف‌ها رو قبل از تحویل نشون می‌ده."
+  },
+  {
+   "id": "n2026-11-29-1530",
+   "asked": "داده",
+   "after": "2026-11-29T14:30:00+0000",
+   "keywords": [
+    "داده"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611291530\n\n\nاینم پرامپت‌های تحلیل داده:\n\nقبلش: ردیف اول اسم ستون‌ها، هر ردیف یه نمونه.\n\n۱) «یه نمودار میله‌ای از میانگین [ستون] برای هر [ستون] بکش. محورها رو واضح نام‌گذاری کن.»\n۲) «سه روند مهم این داده‌ها رو به فارسی ساده توضیح بده.»\n۳) «داده‌ی پرت یا عجیب داره؟ کدوم ردیف‌ها؟»\n۴) «نمودار رو PNG بده و یه پاراگراف برای گزارش کار درباره‌ش بنویس.»\n\nعکس جدول نده، خود فایل اکسل یا CSV رو بده."
+  },
+  {
+   "id": "n2026-11-30-0600",
+   "asked": "ارائه",
+   "after": "2026-11-30T05:00:00+0000",
+   "keywords": [
+    "ارائه",
+    "ارایه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611300600\n\n\nاینم چهار پرامپت تمرین ارائه:\n\n۱) «یه ارائه‌ی ۵ دقیقه‌ای درباره‌ی [موضوع] دارم. نقش استادم رو بازی کن: گوش بده، بعد سه سؤال سخت یکی‌یکی بپرس.»\n۲) حالت صوتی رو روشن کن و با صدای بلند ارائه بده.\n۳) «بگو کجا گنگ، طولانی یا تکراری بودم.»\n۴) «یه جمله‌ی شروع قوی و یه جمله‌ی پایان برای این ارائه بده.»\n\nسؤالی که جوابش رو بلد نبودی رو قبل از کلاس بخون."
+  },
+  {
+   "id": "n2026-11-30-1530",
+   "asked": "رفرنس",
+   "after": "2026-11-30T14:30:00+0000",
+   "keywords": [
+    "رفرنس"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202611301530\n\n\nاینم پرامپت‌ها و چک‌لیست رفرنس:\n\n۱) «این منبع‌ها رو به سبک APA ویرایش ۷ بنویس. فقط از اطلاعاتی که دادم استفاده کن. هر چی کم بود بنویس [missing]، حدس نزن.»\n۲) «به ترتیب الفبا مرتبشون کن و ارجاع داخل متن هر کدوم رو بده.»\n۳) «همین فهرست رو به سبک Harvard تبدیل کن.»\n\nچک‌لیست:\n✔️ نویسنده‌ها، سال، عنوان، مجله، شماره، صفحه، DOI\n✔️ هر DOI رو یه بار تو مرورگر باز کن\n✔️ هیچ‌وقت نخواه خودش منبع پیدا کنه\n✔️ فقط منبعی که خوندی"
+  },
+  {
+   "id": "n2026-12-01-0600",
+   "asked": "مسئله",
+   "after": "2026-12-01T05:00:00+0000",
+   "keywords": [
+    "مسئله",
+    "مساله"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612010600\n\nاینم پرامپت‌های حل قدم‌به‌قدم:\n\n۱) معادله‌ها: Photomath، از مسئله عکس بگیر و Steps رو بزن. رایگانه و فارسی داره.\n\n۲) مسئله‌ی متنی، عکسش رو تو جمنای بفرست:\n«قدم به قدم حلش کن و هر قدم رو به فارسی ساده توضیح بده.»\n\n۳) یادگرفتن به‌جای جواب گرفتن:\n«فقط قدم اول رو بگو. صبر کن من قدم بعدی رو بنویسم.»\n\n۴) پیدا کردن اشتباه خودت:\n«این راه‌حل منه. بگو اولین اشتباهم کدوم خطه و چرا.»\n\n۵) بعد از حل:\n«یه مسئله‌ی شبیه همین ولی کمی سخت‌تر بده، بدون جواب.»\n\nجواب آخر رو با ماشین‌حساب یا جواب کتاب چک کن."
+  },
+  {
+   "id": "n2026-12-01-1530",
+   "asked": "چکیده",
+   "after": "2026-12-01T14:30:00+0000",
+   "keywords": [
+    "چکیده"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612011530\n\nاینم ۶ سؤال مقاله‌خوانی. PDF رو تو ChatGPT یا جمنای بفرست و یکی‌یکی بپرس:\n\n۱) «سؤال اصلی این مقاله چیه و جوابش در سه خط چیه؟»\n۲) «روش تحقیق، تعداد نمونه و داده‌هاش رو بگو و بگو کجای مقاله نوشته.»\n۳) «یافته‌ی اصلی با عددش چیه؟ جدول یا شکلش رو هم بگو.»\n۴) «محدودیت‌هایی که خود نویسنده‌ها گفتن چیه؟ عین جمله رو بیار.»\n۵) «این مقاله به این سؤال تحقیق من کمک می‌کنه یا نه؟ سؤال من: ...»\n۶) «سه منبع مهمی که این مقاله بهشون ارجاع داده رو بگو.»\n\nهر عدد یا جمله‌ای که می‌خوای بیاری رو تو خود PDF پیدا کن."
+  },
+  {
+   "id": "n2026-12-02-1530",
+   "asked": "معادله",
+   "after": "2026-12-02T14:30:00+0000",
+   "keywords": [
+    "معادله"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612021530\n\nاینم مراحل فرمول در ورد:\n\n۱) از فرمول عکس بگیر و تو جمنای یا ChatGPT بفرست:\n«Convert this formula to LaTeX. Output only the LaTeX code.»\n\n۲) چند فرمول با هم:\n«Convert each formula in this photo to LaTeX, one per line, numbered.»\n\n۳) تو ورد Alt و = رو بزن. از تب Equation گزینه‌ی LaTeX رو انتخاب کن.\n\n۴) کد رو بچسبون و از Convert گزینه‌ی Professional رو بزن.\n\n۵) راه دوم: Insert بعد Equation بعد Ink Equation و فرمول رو با موس بنویس.\n\nاندیس‌ها و پرانتزها رو با عکس اصلی چک کن. ورد ۲۰۱۶ به بعد این رو داره."
+  },
+  {
+   "id": "n2026-12-03-0600",
+   "asked": "تقویم",
+   "after": "2026-12-03T05:00:00+0000",
+   "keywords": [
+    "تقویم"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612030600\n\nاینم ۴ پرامپت برنامه‌ریزی:\n\n۱) «امتحان‌هام: [درس و تاریخ]. فصل‌ها: [...]. روزی [ساعت] وقت دارم. برنامه‌ی روزبه‌روز بده و دو روز آخر فقط مرور باشه.»\n\n۲) «درس‌هایی که توش ضعیف‌ترم: [...]. وقت بیشتری بهشون بده و روزهای مرورشون رو جدا کن.»\n\n۳) «همین رو جدول کن: تاریخ، درس، فصل، نوع کار (خوندن، تست، مرور).»\nتو جمنای زیر جدول Export to Sheets رو بزن.\n\n۴) «دیروز نتونستم بخونم. بقیه‌ی برنامه رو دوباره بچین ولی مرور آخر رو حذف نکن.»\n\nبرنامه رو واقعی بچین: از ساعت‌هایی که واقعاً آزادی بنویس، نه ایده‌آل."
+  },
+  {
+   "id": "n2026-12-03-1530",
+   "asked": "تایپ",
+   "after": "2026-12-03T14:30:00+0000",
+   "keywords": [
+    "تایپ"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612031530\n\nاینم مراحل تایپ صوتی فارسی:\n\n۱) تو docs.google.com یه سند باز کن (کروم، اج یا سافاری روی کامپیوتر).\n۲) منوی Tools بعد Voice typing.\n۳) بالای میکروفون زبان رو فارسی کن و روی میکروفون بزن.\n۴) آروم و واضح حرف بزن. علامت‌ها رو آخر کار خودت بذار.\n\nبعدش متن رو تو ChatGPT یا جمنای بچسبون:\n«این متن رو نوشتاری و مرتب کن و نقطه‌گذاری کن، ولی حرفی اضافه نکن.»\n«همین رو به پاراگراف‌های کوتاه با تیتر تقسیم کن.»\n\nاسم‌ها و اصطلاح‌های تخصصی رو آخر کار یه بار چک کن."
+  },
+  {
+   "id": "n2026-12-04-0600",
+   "asked": "پیام",
+   "after": "2026-12-04T05:00:00+0000",
+   "keywords": [
+    "پیام"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612040600\n\nاینم روش خوندن ویس:\n\n۲) تو gemini.google.com یا اپ جمنای فایل رو آپلود کن. نسخه‌ی رایگان تا ۱۰ دقیقه صوت قبول می‌کنه.\n۳) پرامپت:\n«متن کامل این ویس رو بنویس، بعد در ۵ خط خلاصه‌ش کن و کارهایی که باید انجام بدم رو جدا لیست کن.»\n۴) برای جواب دادن:\n«یه جواب کوتاه و مؤدبانه به این ویس بنویس.»\n\nنسخه‌ی رایگان ChatGPT فایل صوتی نمی‌گیره.\nاسم‌ها و تاریخ‌ها رو با خود ویس چک کن و ویس خصوصی بقیه رو آپلود نکن."
+  },
+  {
+   "id": "n2026-12-04-1530",
+   "asked": "گزارش",
+   "after": "2026-12-04T14:30:00+0000",
+   "keywords": [
+    "گزارش"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612041530\n\nاینم ۴ پرامپت گزارش کار:\n\n۱) «آزمایشم این بود: [...]. اسکلت گزارش کار بده و زیر هر بخش بنویس چی باید بیاد. متن نهایی ننویس.»\n\n۲) «این اعداد اندازه‌گیری منه: [...]. یه جدول با واحد بساز و خطای نسبی رو با فرمولش حساب کن.»\n\n۳) «نتیجه‌ی من با مقدار مرجع [...] فرق داره. سه منبع خطای احتمالی تو این آزمایش رو بگو.»\n\n۴) «این بخش بحث رو خودم نوشتم. بازنویسی نکن، فقط بگو کجا ادعای بدون عدد دارم.»\n\nساختار: عنوان، هدف، تئوری، وسایل، روش کار، داده‌ها، محاسبات، بحث و نتیجه‌گیری، منابع.\nعدد از خودش نسازه، داده‌ها مال آزمایش خودته."
+  },
+  {
+   "id": "n2026-12-05-0600",
+   "asked": "پروژه",
+   "after": "2026-12-05T05:00:00+0000",
+   "keywords": [
+    "پروژه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612050600\n\nاینم ۵ پرامپت پروژه‌ی گروهی:\n\n۱) «پروژه‌مون اینه: [...]. مهلت: [...]. کل کار رو به کارهای کوچیک با زمان تقریبی تقسیم کن.»\n\n۲) «ما [تعداد] نفریم. مهارت‌ها: [...]. کارها رو طوری تقسیم کن که حجم کار هر نفر تقریباً برابر باشه.»\n\n۳) «همین رو جدول کن: کار، مسئول، مهلت، وضعیت.» جدول رو تو یه گوگل شیت مشترک بذار.\n\n۴) «این یادداشت‌های جلسه‌ست: [...]. تصمیم‌ها و کار هر نفر تا جلسه‌ی بعد رو لیست کن.»\n\n۵) «این بخش‌ها رو چند نفر نوشتن. لحن رو یکی کن ولی محتوا رو عوض نکن.»\n\nجدول رو از روز اول با همه به اشتراک بذار."
+  },
+  {
+   "id": "n2026-12-06-0600",
+   "asked": "شیت",
+   "after": "2026-12-06T05:00:00+0000",
+   "keywords": [
+    "شیت"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612060600\n\nاینم روش عکس به جدول:\n\n۱) از جدول یه عکس صاف و روشن بگیر.\n۲) تو gemini.google.com آپلودش کن و بنویس:\n«این رو جدول کن. ستون‌ها و عددها رو دقیقاً همون‌طور بنویس.»\n۳) زیر جدول Export to Sheets رو بزن.\n۴) تو گوگل شیت از File بعد Download فایل اکسل (xlsx) بگیر.\n\nپرامپت‌های بعدی:\n«ستون جمع و میانگین هر ردیف رو اضافه کن.»\n«عددهای فارسی رو به انگلیسی تبدیل کن.»\n\nدست‌خط رو خوب نمی‌خونه. چند عدد رو با عکس تطبیق بده، مخصوصاً ممیزها."
+  },
+  {
+   "id": "n2026-12-06-1530",
+   "asked": "کتاب",
+   "after": "2026-12-06T14:30:00+0000",
+   "keywords": [
+    "کتاب"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612061530\n\nاینم ۴ پرامپت کتاب انگلیسی. از صفحه عکس بگیر و تو ChatGPT، جمنای یا Claude بفرست:\n\n۱) «این صفحه رو به فارسی ساده توضیح بده. اصطلاح‌های تخصصی رو انگلیسی نگه دار و کنارش معنی کن.»\n\n۲) «از همین صفحه یه واژه‌نامه‌ی ۱۰ تایی بساز: اصطلاح انگلیسی، معنی فارسی، یه مثال.»\n\n۳) «سه سؤالی که استاد ممکنه از همین صفحه بپرسه رو با جواب کوتاه بنویس.»\n\n۴) «این مفهوم رو با یه مثال از زندگی روزمره توضیح بده: ...»\n\nاصطلاح‌ها رو با واژه‌نامه‌ی آخر کتاب چک کن."
+  },
+  {
+   "id": "n2026-12-07-0600",
+   "asked": "تست",
+   "after": "2026-12-07T05:00:00+0000",
+   "keywords": [
+    "تست"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612070600\n\nاینم ۴ پرامپت تست‌ساز. جزوه رو تو Claude، ChatGPT یا جمنای آپلود کن:\n\n۱) «از این جزوه ۳۰ تست چهارگزینه‌ای بساز، از آسون به سخت. جواب‌ها رو آخر بده.»\n\n۲) «گزینه‌های غلط رو از اشتباه‌های رایج دانشجوها بساز، نه گزینه‌های بی‌ربط.»\n\n۳) «تست‌ها رو یکی‌یکی ازم بپرس و بعد از هر جواب بگو درسته یا نه.»\n\n۴) «تست‌های [شماره‌ها] رو غلط زدم. بگو چرا گزینه‌ی درست درسته و جواب من کجا اشتباه بود.»\n\nگاهی تستی با دو جواب درست می‌سازه، با جزوه چک کن.\nتست‌های واقعی سال‌های قبل رو هم حتماً بزن."
+  },
+  {
+   "id": "n2026-12-07-1530",
+   "asked": "نامه",
+   "after": "2026-12-07T14:30:00+0000",
+   "keywords": [
+    "نامه"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612071530\n\nاینم ۴ پرامپت نامه‌ی اداری:\n\n۱) «حرف من اینه، خودمونی: [...]. یه نامه‌ی اداری رسمی فارسی به [مدیر آموزش] بنویس، با موضوع، متن و پایان.»\n\n۲) «نامه رو نصف کن. تعارف‌های اضافه رو بردار ولی مؤدب بمونه.»\n\n۳) «برای این درخواست چه مدرکی ضمیمه کنم که قبول بشه؟»\n\n۴) «همین نامه رو برای ایمیل رسمی به استاد بازنویسی کن، کوتاه‌تر.»\n\nقبل از ارسال، اسم، شماره‌ی دانشجویی، تاریخ و سمت مسئول رو خودت بنویس.\nاگه دانشگاه قالب رسمی داره، همون رو استفاده کن."
+  },
+  {
+   "id": "n2026-12-08-0600",
+   "asked": "گیف",
+   "after": "2026-12-08T05:00:00+0000",
+   "keywords": [
+    "گیف",
+    "gif",
+    "GIF",
+    "جیف"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612080600\n\n۵ تا پرامپت گیف برای ChatGPT:\n\n۱) «از این عکس یه گیف حلقه‌ای بساز که توش دست تکون می‌دم و لبخند می‌زنم.»\n۲) «یه گیف کارتونی از یه گربه که پشت لپ‌تاپ تند تند تایپ می‌کنه.»\n۳) «از این عکس منظره یه گیف بساز که ابرها آروم حرکت کنن و آب موج بزنه.»\n۴) «یه گیف تبریک تولد با کیک و شمعی که خاموش میشه، متن فارسی: تولدت مبارک.»\n۵) «لوگوی من رو (عکس ضمیمه) یه گیف ۲ ثانیه‌ای کن که آروم بچرخه.»\n\nنکته: بعد از ساخت، سرعت رو عوض کن یا بگو فقط فریم آخر رو درست کن.\nاگه گزینه‌ی گیف هنوز برات نیومده، چند روز دیگه دوباره امتحان کن."
+  },
+  {
+   "id": "n2026-12-08-1530",
+   "asked": "شروع",
+   "after": "2026-12-08T14:30:00+0000",
+   "keywords": [
+    "شروع",
+    "شروغ"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612081530\n\n۱۰ پرامپت ساده برای هفته‌ی اول:\n\n۱) «من [شغل/رشته] هستم. با زبان ساده توضیح بده [موضوع] چیه.»\n۲) «قبل از جواب، ۳ سؤال ازم بپرس.»\n۳) «اینو مثل یه بچه‌ی ۱۲ ساله برام توضیح بده.»\n۴) «این متن رو کوتاه‌تر و رسمی‌تر کن: [...]»\n۵) «یه برنامه‌ی ۷ روزه برای یاد گرفتن [مهارت] بده، روزی ۲۰ دقیقه.»\n۶) «از این متن ۵ تا نکته‌ی اصلی دربیار: [...]»\n۷) «سه تا ایده برای [کار] بده و بگو هر کدوم چه ضعفی داره.»\n۸) «جوابت رو جدول کن.»\n۹) «کجای جوابت رو مطمئن نیستی؟»\n۱۰) «حالا همینو با یه مثال واقعی توضیح بده.»\n\nهر جواب رو پیش‌نویس بدون و با یکی دو بار «بهترش کن» صیقلش بده."
+  },
+  {
+   "id": "n2026-12-09-0600",
+   "asked": "دنیا",
+   "after": "2026-12-09T05:00:00+0000",
+   "keywords": [
+    "دنیا",
+    "دنیآ"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612090600\n\nGenie 4 هنوز عمومی نشده، ولی می‌تونی دنیای خودت رو با چت‌بات‌های رایگان (ChatGPT یا Gemini) طراحی کنی:\n\n۱) «یه دنیای خیالی برای یه بازی طراحی کن: جغرافیا، آب‌وهوا، ۳ شهر و قانون‌های عجیبش. همه‌چی با جزئیات.»\n\n۲) «توی همین دنیا نقش راوی رو بازی کن. من یه مسافر تازه‌واردم. هر بار ۳ گزینه بهم بده که چیکار کنم و بعد از انتخابم، بگو دنیا چه واکنشی نشون میده.»\n\n۳) «از مهم‌ترین شهر این دنیا یه عکس سینمایی بساز، از نمای بالا، موقع غروب.»\n\nنکته: پرامپت ۲ رو چند بار ادامه بده؛ تقریباً شبیه همون تجربه‌ایه که Genie 4 با تصویر می‌سازه، فقط با متن."
+  },
+  {
+   "id": "n2026-12-09-1530",
+   "asked": "کدوم",
+   "after": "2026-12-09T14:30:00+0000",
+   "keywords": [
+    "کدوم",
+    "کدام"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612091530\n\nلینک‌ها و اولین پرامپت هر کدوم:\n\nChatGPT: chatgpt.com\n«یه برنامه‌ی هفتگی برای [هدفم] بنویس.»\n\nGemini: gemini.google.com\n«آخرین ۵ ایمیلم رو خلاصه کن.» (باید Gmail رو وصل کرده باشی)\n\nClaude: claude.ai\n«این فایل رو بخون و ۱۰ نکته‌ی اصلیش رو بگو.»\n\nPerplexity: perplexity.ai\n«[سؤالت] رو با منبع جواب بده.»\n\nNotebookLM: notebooklm.google.com\nجزوه‌ت رو آپلود کن و بنویس: «ازش ۱۰ سؤال امتحانی بساز.»\n\nهمه نسخه‌ی رایگان دارن. از ایران معمولاً برای بازکردنشون فیلترشکن لازمه."
+  },
+  {
+   "id": "n2026-12-10-0600",
+   "asked": "حریم",
+   "after": "2026-12-10T05:00:00+0000",
+   "keywords": [
+    "حریم",
+    "حريم"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612100600\n\nتنظیمات حریم خصوصی، قدم‌به‌قدم:\n\nChatGPT:\n۱) Settings ← Data controls\n۲) گزینه‌ی Improve the model for everyone رو خاموش کن.\n۳) برای حرفای حساس، از Temporary chat استفاده کن؛ توی تاریخچه نمی‌مونه.\n۴) چت‌های قدیمی حساس رو جدا جدا پاک کن.\n\nGemini:\n۱) برو به myactivity.google.com/product/gemini\n۲) فعالیت Gemini (Keep Activity) رو خاموش کن.\n۳) از همون‌جا تاریخچه‌ی قبلی رو پاک کن.\n\nیادت باشه: رمز، شماره کارت، کد ملی و عکس مدارک رو هیچ‌وقت توی هیچ چت‌باتی ننویس."
+  },
+  {
+   "id": "n2026-12-10-1530",
+   "asked": "چک",
+   "after": "2026-12-10T14:30:00+0000",
+   "keywords": [
+    "چک",
+    "چِک"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612101530\n\n۵ روش سریع برای چک کردن جواب هوش مصنوعی:\n\n۱) روی لینک منبع بزن و دنبال همون جمله بگرد (Ctrl+F یا Find in page).\n۲) عدد، تاریخ و اسم رو جدا توی گوگل سرچ کن.\n۳) همون سؤال رو از یه هوش مصنوعی دیگه بپرس؛ اگه جواب‌ها فرق داشت، بیشتر بگرد.\n۴) این پرامپت رو بزن:\n«کنار هر جمله‌ی جوابت منبعش رو بذار و بگو کدوم قسمت رو مطمئن نیستی.»\n۵) بپرس: «اگه بخوای جواب خودت رو رد کنی، قوی‌ترین دلیلت چیه؟»\n\nبرای هر چیزی درباره‌ی پول، سلامتی یا قانون، همیشه منبع اصلی رو خودت ببین."
+  },
+  {
+   "id": "n2026-12-11-0600",
+   "asked": "امتحان",
+   "after": "2026-12-11T05:00:00+0000",
+   "keywords": [
+    "امتحان",
+    "امتحانن",
+    "امتحانات",
+    "emtehan",
+    "emtehaan"
+   ],
+   "message": "سلام! مرسی که کامنت گذاشتی 😊\n📌 همه‌ی جزئیات روی سایت: https://www.novabeautyclinic.com/post/danestani-ruz#viewer-kn202612110600\n\nاینم برنامه‌ی ساده‌ی جوش فصل امتحان.\nصبح: صورت رو با شوینده‌ی ملایم بشور، نساب. بعد بنزوئیل پراکساید ۵٪.\nشب: بعد از شستن، آداپالن ۰.۱٪، یک بار قبل خواب.\nهر دو حدود ۶ هفته وقت می‌خوان تا اثرشون معلوم بشه.\nآداپالن در بارداری ممنوعه.\nاگه پوستت اذیت شد، با پزشک یا داروساز مشورت کن."
+  }
+ ]
 }
