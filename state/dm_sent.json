@@ -21213,16 +21213,22 @@
     }
   },
   "_report": {
-    "at": "2026-12-10T14:58:06.098059+00:00",
+    "at": "2026-12-10T14:59:12.600502+00:00",
     "mode": "live",
     "sent": 1,
-    "failed": 0,
+    "failed": 1,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": []
+    "failures": [
+      {
+        "post": "n2026-11-19-1530",
+        "user": "argon20v1",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"AA0Yqq0fqLYPW-7Zp9yDFZ2\"}}"
+      }
+    ]
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26398,19 +26404,21 @@
     "17934706128426020": "n2026-12-10-0600"
   },
   "_health": {
-    "last_sent_at": "2026-12-10T14:58:06.098059+00:00",
-    "at": "2026-12-10T14:58:06.098059+00:00",
+    "last_sent_at": "2026-12-10T14:59:12.600502+00:00",
+    "at": "2026-12-10T14:59:12.600502+00:00",
     "mode": "live",
-    "waiting": {},
-    "waiting_total": 0,
+    "waiting": {
+      "n2026-11-19-1530": 1
+    },
+    "waiting_total": 1,
     "unmatched_posts": [],
     "posts_read": 149,
     "posts_with_rule": 149,
     "problems": [],
     "queue_left": 0,
     "inbox_waiting": 3,
-    "oldest_waiting_at": null,
-    "oldest_waiting_hours": 0.0,
+    "oldest_waiting_at": "2026-12-10T14:49:16+0000",
+    "oldest_waiting_hours": 0.17,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -32030,10 +32038,11 @@
     "17887601097629387": 1,
     "18130289878916044": 1,
     "18655733140022190": 1,
-    "17867921169694159": 1
+    "17867921169694159": 1,
+    "17922355983537405": 1
   },
   "_desk": {
-    "at": "2026-12-10T14:58:06.098059+00:00",
+    "at": "2026-12-10T14:59:12.600502+00:00",
     "items": [
       {
         "id": "18182954368449905",
@@ -69984,6 +69993,11 @@
       "user": "rasoul.abrari",
       "at": "2026-12-10T04:27:26.122721+00:00",
       "c_at": "2026-12-10T04:16:19+0000"
+    },
+    "18071721905685786": {
+      "user": "hkh23341",
+      "at": "2026-12-10T14:59:12.600502+00:00",
+      "c_at": "2026-12-10T14:59:20+0000"
     }
   },
   "18116595788125065": {
