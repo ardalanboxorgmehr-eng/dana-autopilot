@@ -21213,16 +21213,22 @@
     }
   },
   "_report": {
-    "at": "2026-12-11T12:04:06.806458+00:00",
+    "at": "2026-12-11T12:05:29.556190+00:00",
     "mode": "live",
-    "sent": 1,
-    "failed": 0,
+    "sent": 0,
+    "failed": 1,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": []
+    "failures": [
+      {
+        "post": "n2026-11-27-0600",
+        "user": "javad.etedali",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"AVDPIN2ZnVbDnkI7HIhIfRV\"}}"
+      }
+    ]
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26400,19 +26406,21 @@
     "17964782550252879": "n2026-12-11-0600"
   },
   "_health": {
-    "last_sent_at": "2026-12-11T12:04:06.806458+00:00",
-    "at": "2026-12-11T12:04:06.806458+00:00",
+    "last_sent_at": "2026-12-11T10:49:06.837641+00:00",
+    "at": "2026-12-11T12:05:29.556190+00:00",
     "mode": "live",
-    "waiting": {},
-    "waiting_total": 0,
+    "waiting": {
+      "n2026-11-27-0600": 1
+    },
+    "waiting_total": 1,
     "unmatched_posts": [],
     "posts_read": 151,
     "posts_with_rule": 151,
     "problems": [],
     "queue_left": 0,
-    "inbox_waiting": 2,
-    "oldest_waiting_at": null,
-    "oldest_waiting_hours": 0.0,
+    "inbox_waiting": 3,
+    "oldest_waiting_at": "2026-12-11T11:55:26+0000",
+    "oldest_waiting_hours": 0.17,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -32033,10 +32041,11 @@
     "18130289878916044": 1,
     "18655733140022190": 1,
     "17867921169694159": 1,
-    "17922355983537405": 1
+    "17922355983537405": 1,
+    "18067308422530867": 1
   },
   "_desk": {
-    "at": "2026-12-11T12:04:06.806458+00:00",
+    "at": "2026-12-11T12:05:29.556190+00:00",
     "items": [
       {
         "id": "18182954368449905",
@@ -33074,7 +33083,7 @@
       "at": "2026-11-06T05:13:35.810998+00:00"
     }
   },
-  "_inbox_hash": "491695374b78befc",
+  "_inbox_hash": "5edb2311e46c3f4b",
   "_alerted": {
     "18093324797690475": "2026-11-01T14:18:42.086579+00:00",
     "17877206406587822": "2026-11-04T11:19:43.103207+00:00",
