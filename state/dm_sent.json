@@ -21218,7 +21218,7 @@
     }
   },
   "_report": {
-    "at": "2026-12-14T04:35:10.700677+00:00",
+    "at": "2026-12-14T04:50:10.585679+00:00",
     "mode": "live",
     "sent": 0,
     "failed": 1,
@@ -21231,7 +21231,7 @@
       {
         "post": "n2026-11-28-0600",
         "user": "peyman_ghorbani_z",
-        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}}"
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"AWbnvOXsn9plXt1GL2d-wS9\"}}"
       }
     ]
   },
@@ -26412,7 +26412,7 @@
   },
   "_health": {
     "last_sent_at": "2026-12-14T04:20:11.000440+00:00",
-    "at": "2026-12-14T04:35:10.700677+00:00",
+    "at": "2026-12-14T04:50:10.585679+00:00",
     "mode": "live",
     "waiting": {
       "n2026-11-28-0600": 1
@@ -26425,7 +26425,7 @@
     "queue_left": 0,
     "inbox_waiting": 1,
     "oldest_waiting_at": "2026-12-14T04:31:49+0000",
-    "oldest_waiting_hours": 0.06,
+    "oldest_waiting_hours": 0.31,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -32059,10 +32059,10 @@
     "17922355983537405": 1,
     "18067308422530867": 1,
     "18178504009465073": 1,
-    "18138199661496886": 1
+    "18138199661496886": 2
   },
   "_desk": {
-    "at": "2026-12-14T04:35:10.700677+00:00",
+    "at": "2026-12-14T04:50:10.585679+00:00",
     "items": [
       {
         "id": "18657865462001935",
