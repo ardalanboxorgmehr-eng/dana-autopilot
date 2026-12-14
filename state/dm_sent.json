@@ -21218,16 +21218,22 @@
     }
   },
   "_report": {
-    "at": "2026-12-14T04:20:11.000440+00:00",
+    "at": "2026-12-14T04:35:10.700677+00:00",
     "mode": "live",
-    "sent": 1,
-    "failed": 0,
+    "sent": 0,
+    "failed": 1,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": []
+    "failures": [
+      {
+        "post": "n2026-11-28-0600",
+        "user": "peyman_ghorbani_z",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}}"
+      }
+    ]
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26406,18 +26412,20 @@
   },
   "_health": {
     "last_sent_at": "2026-12-14T04:20:11.000440+00:00",
-    "at": "2026-12-14T04:20:11.000440+00:00",
+    "at": "2026-12-14T04:35:10.700677+00:00",
     "mode": "live",
-    "waiting": {},
-    "waiting_total": 0,
+    "waiting": {
+      "n2026-11-28-0600": 1
+    },
+    "waiting_total": 1,
     "unmatched_posts": [],
     "posts_read": 151,
     "posts_with_rule": 151,
     "problems": [],
     "queue_left": 0,
     "inbox_waiting": 1,
-    "oldest_waiting_at": null,
-    "oldest_waiting_hours": 0.0,
+    "oldest_waiting_at": "2026-12-14T04:31:49+0000",
+    "oldest_waiting_hours": 0.06,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -32050,10 +32058,11 @@
     "17867921169694159": 1,
     "17922355983537405": 1,
     "18067308422530867": 1,
-    "18178504009465073": 1
+    "18178504009465073": 1,
+    "18138199661496886": 1
   },
   "_desk": {
-    "at": "2026-12-14T04:20:11.000440+00:00",
+    "at": "2026-12-14T04:35:10.700677+00:00",
     "items": [
       {
         "id": "18657865462001935",
