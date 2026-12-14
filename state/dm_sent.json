@@ -21218,7 +21218,7 @@
     }
   },
   "_report": {
-    "at": "2026-12-14T05:05:10.464026+00:00",
+    "at": "2026-12-14T05:20:10.501266+00:00",
     "mode": "live",
     "sent": 0,
     "failed": 1,
@@ -21231,7 +21231,7 @@
       {
         "post": "n2026-11-28-0600",
         "user": "peyman_ghorbani_z",
-        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"Al5rFVK8s3tx5bVihBGOyhq\"}}"
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"A2NwL7Vz3EktSEvDjcSiKMt\"}}"
       }
     ]
   },
@@ -26412,20 +26412,18 @@
   },
   "_health": {
     "last_sent_at": "2026-12-14T04:20:11.000440+00:00",
-    "at": "2026-12-14T05:05:10.464026+00:00",
+    "at": "2026-12-14T05:20:10.501266+00:00",
     "mode": "live",
-    "waiting": {
-      "n2026-11-28-0600": 1
-    },
-    "waiting_total": 1,
+    "waiting": {},
+    "waiting_total": 0,
     "unmatched_posts": [],
     "posts_read": 151,
     "posts_with_rule": 151,
     "problems": [],
     "queue_left": 0,
     "inbox_waiting": 1,
-    "oldest_waiting_at": "2026-12-14T04:31:49+0000",
-    "oldest_waiting_hours": 0.56,
+    "oldest_waiting_at": null,
+    "oldest_waiting_hours": 0.0,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -32062,7 +32060,7 @@
     "18138199661496886": 3
   },
   "_desk": {
-    "at": "2026-12-14T05:05:10.464026+00:00",
+    "at": "2026-12-14T05:20:10.501266+00:00",
     "items": [
       {
         "id": "18657865462001935",
@@ -70346,6 +70344,15 @@
       "user": "mohammadsadegh28",
       "at": "2026-12-13T13:01:01.627760+00:00",
       "c_at": "2026-12-13T12:50:29+0000"
+    },
+    "18138199661496886": {
+      "user": "peyman_ghorbani_z",
+      "at": "2026-12-14T05:20:10.501266+00:00",
+      "failed": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"A2NwL7Vz3EktSEvDjcSiKMt\"}}",
+      "tries": 4,
+      "c_at": "2026-12-14T04:31:49+0000",
+      "text": "فرمول",
+      "bounced": "2026-12-14T05:20:10.501266+00:00"
     }
   },
   "18225926935340737": {
