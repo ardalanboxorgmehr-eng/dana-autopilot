@@ -21223,16 +21223,22 @@
     }
   },
   "_report": {
-    "at": "2026-12-15T16:13:36.566494+00:00",
+    "at": "2026-12-15T16:14:51.240732+00:00",
     "mode": "live",
-    "sent": 1,
-    "failed": 0,
+    "sent": 0,
+    "failed": 1,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": []
+    "failures": [
+      {
+        "post": "n2026-12-15-0600",
+        "user": "asena_alz",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"Ap20tGkLH-EqDHZZbG6_BnN\"}}"
+      }
+    ]
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26423,19 +26429,21 @@
     "17898972783615954": "n2026-12-15-0600"
   },
   "_health": {
-    "last_sent_at": "2026-12-15T16:13:36.566494+00:00",
-    "at": "2026-12-15T16:13:36.566494+00:00",
+    "last_sent_at": "2026-12-15T15:58:36.213663+00:00",
+    "at": "2026-12-15T16:14:51.240732+00:00",
     "mode": "live",
-    "waiting": {},
-    "waiting_total": 0,
+    "waiting": {
+      "n2026-12-15-0600": 1
+    },
+    "waiting_total": 1,
     "unmatched_posts": [],
     "posts_read": 152,
     "posts_with_rule": 152,
     "problems": [],
     "queue_left": 0,
     "inbox_waiting": 1,
-    "oldest_waiting_at": null,
-    "oldest_waiting_hours": 0.0,
+    "oldest_waiting_at": "2026-12-15T16:08:28+0000",
+    "oldest_waiting_hours": 0.11,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -32070,10 +32078,11 @@
     "18067308422530867": 1,
     "18178504009465073": 1,
     "18138199661496886": 3,
-    "18124521562985294": 1
+    "18124521562985294": 1,
+    "18083403350733377": 1
   },
   "_desk": {
-    "at": "2026-12-15T16:13:36.566494+00:00",
+    "at": "2026-12-15T16:14:51.240732+00:00",
     "items": [
       {
         "id": "18657865462001935",
