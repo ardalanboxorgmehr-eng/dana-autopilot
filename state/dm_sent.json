@@ -21223,22 +21223,16 @@
     }
   },
   "_report": {
-    "at": "2026-12-16T08:02:42.372587+00:00",
+    "at": "2026-12-16T08:17:42.964397+00:00",
     "mode": "live",
     "sent": 0,
-    "failed": 1,
+    "failed": 0,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": [
-      {
-        "post": "n2026-12-03-0600",
-        "user": "mat_manouchehri",
-        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"AJWupkCiFOBFj3onf5tZavL\"}}"
-      }
-    ]
+    "failures": []
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26431,20 +26425,18 @@
   },
   "_health": {
     "last_sent_at": "2026-12-16T07:16:49.586309+00:00",
-    "at": "2026-12-16T08:02:42.372587+00:00",
+    "at": "2026-12-16T08:17:42.964397+00:00",
     "mode": "live",
-    "waiting": {
-      "n2026-12-03-0600": 1
-    },
-    "waiting_total": 1,
+    "waiting": {},
+    "waiting_total": 0,
     "unmatched_posts": [],
     "posts_read": 153,
     "posts_with_rule": 153,
     "problems": [],
     "queue_left": 0,
     "inbox_waiting": 0,
-    "oldest_waiting_at": "2026-12-16T07:58:47+0000",
-    "oldest_waiting_hours": 0.07,
+    "oldest_waiting_at": null,
+    "oldest_waiting_hours": 0.0,
     "swept_all_posts": true
   },
   "_thanked": {
@@ -32084,7 +32076,7 @@
     "18102926732439481": 1
   },
   "_desk": {
-    "at": "2026-12-16T08:02:42.372587+00:00",
+    "at": "2026-12-16T08:17:42.964397+00:00",
     "items": [
       {
         "id": "18657865462001935",
