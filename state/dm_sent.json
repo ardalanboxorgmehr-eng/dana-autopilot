@@ -21233,16 +21233,32 @@
     }
   },
   "_report": {
-    "at": "2026-12-18T07:30:24.586723+00:00",
+    "at": "2026-12-18T07:31:06.223903+00:00",
     "mode": "live",
     "sent": 0,
-    "failed": 0,
+    "failed": 3,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": []
+    "failures": [
+      {
+        "post": "n2026-12-18-0600",
+        "user": "esmaeilzamzam7",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"ABB0a-8GTXd5oxdX4YcqZSa\"}}"
+      },
+      {
+        "post": "n2026-12-18-0600",
+        "user": "parisa.parisa7171",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"A7uHS9aMTppyHlKhGnKlsd9\"}}"
+      },
+      {
+        "post": "n2026-12-18-0600",
+        "user": "gita.digital.agency",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"AFmU4cwz7pRb71GEN_45YTY\"}}"
+      }
+    ]
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26436,20 +26452,27 @@
     "17958538413343467": "n2026-12-18-0600"
   },
   "_health": {
-    "last_sent_at": "2026-12-18T07:15:24.651280+00:00",
-    "at": "2026-12-18T07:30:24.586723+00:00",
+    "last_sent_at": "2026-12-18T01:13:09.049033+00:00",
+    "at": "2026-12-18T07:31:06.223903+00:00",
     "mode": "live",
-    "waiting": {},
-    "waiting_total": 0,
+    "waiting": {
+      "n2026-12-18-0600": 6,
+      "n2026-12-03-0600": 1,
+      "n2026-11-27-0600": 1
+    },
+    "waiting_total": 8,
     "unmatched_posts": [],
     "posts_read": 155,
     "posts_with_rule": 155,
-    "problems": [],
+    "problems": [
+      "a keyword comment has been waiting 2.6 hours; 8 waiting across 3 post(s), worst: n2026-12-18-0600 (6), n2026-12-03-0600 (1), n2026-11-27-0600 (1)"
+    ],
     "queue_left": 0,
     "inbox_waiting": 2,
-    "oldest_waiting_at": null,
-    "oldest_waiting_hours": 0.0,
-    "swept_all_posts": true
+    "oldest_waiting_at": "2026-12-18T04:56:17+0000",
+    "oldest_waiting_hours": 2.58,
+    "swept_all_posts": true,
+    "alerted_at": "2026-12-18T07:31:06.223903+00:00"
   },
   "_thanked": {
     "18130502443748401": {
@@ -32086,10 +32109,13 @@
     "18124521562985294": 1,
     "18083403350733377": 1,
     "18102926732439481": 1,
-    "18110712278143357": 1
+    "18110712278143357": 1,
+    "18139084405663373": 1,
+    "17878174923643650": 1,
+    "17902123566412429": 1
   },
   "_desk": {
-    "at": "2026-12-18T07:30:24.586723+00:00",
+    "at": "2026-12-18T07:31:06.223903+00:00",
     "items": [
       {
         "id": "18657865462001935",
