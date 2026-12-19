@@ -21233,12 +21233,12 @@
     }
   },
   "_report": {
-    "at": "2026-12-19T13:36:37.991077+00:00",
+    "at": "2026-12-19T13:51:37.989300+00:00",
     "mode": "live",
     "sent": 0,
     "failed": 0,
     "skipped": 0,
-    "inbox_sent": 0,
+    "inbox_sent": 1,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
@@ -23351,6 +23351,12 @@
       "uid": "1829596934857087",
       "rule": "n2026-12-09-1530",
       "at": "2026-12-15T15:13:36.990454+00:00"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTk1MTM5NDQwNzk1ODgzNjozMzE2MTQ4ODA5NzE3NDA0ODU0MTMyMzczOTkzODE2MDY0MAZDZD": {
+      "user": "sabashaahi",
+      "uid": "4644498962431411",
+      "rule": "n2026-12-03-0600",
+      "at": "2026-12-19T13:51:37.989300+00:00"
     }
   },
   "18630278164012008": {
@@ -26438,8 +26444,8 @@
     "18150065332596069": "n2026-12-19-0600"
   },
   "_health": {
-    "last_sent_at": "2026-12-19T13:06:37.516165+00:00",
-    "at": "2026-12-19T13:36:37.991077+00:00",
+    "last_sent_at": "2026-12-19T13:51:37.989300+00:00",
+    "at": "2026-12-19T13:51:37.989300+00:00",
     "mode": "live",
     "waiting": {},
     "waiting_total": 0,
@@ -26448,7 +26454,7 @@
     "posts_with_rule": 157,
     "problems": [],
     "queue_left": 0,
-    "inbox_waiting": 0,
+    "inbox_waiting": 1,
     "oldest_waiting_at": null,
     "oldest_waiting_hours": 0.0,
     "swept_all_posts": true
@@ -32178,7 +32184,7 @@
     "17902123566412429": 1
   },
   "_desk": {
-    "at": "2026-12-19T13:36:37.991077+00:00",
+    "at": "2026-12-19T13:51:37.989300+00:00",
     "items": [],
     "posts": {}
   },
@@ -33133,7 +33139,7 @@
       "at": "2026-11-06T05:13:35.810998+00:00"
     }
   },
-  "_inbox_hash": "4f53cda18c2baa0c",
+  "_inbox_hash": "b31f7b6f9b49f4ee",
   "_alerted": {
     "18093324797690475": "2026-11-01T14:18:42.086579+00:00",
     "17877206406587822": "2026-11-04T11:19:43.103207+00:00",
