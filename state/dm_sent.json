@@ -21233,16 +21233,22 @@
     }
   },
   "_report": {
-    "at": "2026-12-20T12:12:05.254930+00:00",
+    "at": "2026-12-20T12:13:39.222988+00:00",
     "mode": "live",
-    "sent": 1,
-    "failed": 0,
+    "sent": 0,
+    "failed": 1,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": []
+    "failures": [
+      {
+        "post": "n2026-11-30-1530",
+        "user": "l.pearlynx",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"A4OLz0n7a8ui3X9ZUyG3M_z\"}}"
+      }
+    ]
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26446,20 +26452,25 @@
     "17993860509080455": "n2026-12-20-0600"
   },
   "_health": {
-    "last_sent_at": "2026-12-20T12:12:05.254930+00:00",
-    "at": "2026-12-20T12:12:05.254930+00:00",
+    "last_sent_at": "2026-12-20T09:57:05.872482+00:00",
+    "at": "2026-12-20T12:13:39.222988+00:00",
     "mode": "live",
-    "waiting": {},
-    "waiting_total": 0,
+    "waiting": {
+      "n2026-11-30-1530": 1
+    },
+    "waiting_total": 1,
     "unmatched_posts": [],
     "posts_read": 159,
     "posts_with_rule": 159,
-    "problems": [],
+    "problems": [
+      "1 keyword comments waiting and nothing sent for 2+ hours: {'n2026-11-30-1530': 1}"
+    ],
     "queue_left": 0,
     "inbox_waiting": 0,
-    "oldest_waiting_at": null,
-    "oldest_waiting_hours": 0.0,
-    "swept_all_posts": true
+    "oldest_waiting_at": "2026-12-20T12:06:27+0000",
+    "oldest_waiting_hours": 0.12,
+    "swept_all_posts": true,
+    "alerted_at": "2026-12-20T12:13:39.222988+00:00"
   },
   "_thanked": {
     "18130502443748401": {
@@ -32184,10 +32195,11 @@
     "18139084405663373": 1,
     "17878174923643650": 1,
     "17902123566412429": 1,
-    "18103094729388049": 1
+    "18103094729388049": 1,
+    "17871000777675712": 1
   },
   "_desk": {
-    "at": "2026-12-20T12:12:05.254930+00:00",
+    "at": "2026-12-20T12:13:39.222988+00:00",
     "items": [],
     "posts": {}
   },
