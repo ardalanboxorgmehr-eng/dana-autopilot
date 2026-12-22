@@ -21233,7 +21233,7 @@
     }
   },
   "_report": {
-    "at": "2026-12-22T16:56:22.558606+00:00",
+    "at": "2026-12-22T16:57:25.566400+00:00",
     "mode": "live",
     "sent": 0,
     "failed": 0,
@@ -26450,7 +26450,7 @@
   },
   "_health": {
     "last_sent_at": "2026-12-22T16:26:22.136043+00:00",
-    "at": "2026-12-22T16:56:22.558606+00:00",
+    "at": "2026-12-22T16:57:25.566400+00:00",
     "mode": "live",
     "waiting": {},
     "waiting_total": 0,
@@ -26459,7 +26459,7 @@
     "posts_with_rule": 162,
     "problems": [],
     "queue_left": 0,
-    "inbox_waiting": 4,
+    "inbox_waiting": 2,
     "oldest_waiting_at": null,
     "oldest_waiting_hours": 0.0,
     "swept_all_posts": true
@@ -32192,7 +32192,7 @@
     "17956286841057217": 1
   },
   "_desk": {
-    "at": "2026-12-22T16:56:22.558606+00:00",
+    "at": "2026-12-22T16:57:25.566400+00:00",
     "items": [],
     "posts": {}
   },
@@ -33147,7 +33147,7 @@
       "at": "2026-11-06T05:13:35.810998+00:00"
     }
   },
-  "_inbox_hash": "377dfa14bb61395a",
+  "_inbox_hash": "dfdf057fa2c83f6e",
   "_alerted": {
     "18093324797690475": "2026-11-01T14:18:42.086579+00:00",
     "17877206406587822": "2026-11-04T11:19:43.103207+00:00",
@@ -37561,6 +37561,12 @@
     },
     "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTM0NjQ3NDc3NTk5MTU3NzozMzE2MzUxODczMjAwMjQ4OTExNTQwMDQ5MjYwNjgxNjI1NgZDZD": {
       "at": "2026-12-21T17:05:55.938576+00:00"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI2MDczNTgxNjMxMTQzNzQ3MjozMzE2NjQxMjk3MjMwNjUzMzQ3MzU1ODU0MjI4OTk5MzcyOAZDZD": {
+      "at": "2026-12-22T16:57:25.566400+00:00"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTY0ODg5MjYyMTk3OTUyNzozMzE2NTk4MTQxNzc3MDU4NjIwNzExMTU1OTM5ODgxNzc5MgZDZD": {
+      "at": "2026-12-22T16:57:25.566400+00:00"
     }
   },
   "17909885199538481": {
