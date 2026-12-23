@@ -21233,16 +21233,27 @@
     }
   },
   "_report": {
-    "at": "2026-12-23T08:45:01.864802+00:00",
+    "at": "2026-12-23T08:46:20.563768+00:00",
     "mode": "live",
     "sent": 0,
-    "failed": 0,
+    "failed": 2,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": []
+    "failures": [
+      {
+        "post": "n2026-12-03-0600",
+        "user": "norouzi0429",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"AJhnxhO1PYUjBQj6KOtHJGM\"}}"
+      },
+      {
+        "post": "n2026-12-03-0600",
+        "user": "ainaznazz",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"Aa3gn_Ln5_SbJom9yFTbAyG\"}}"
+      }
+    ]
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26450,20 +26461,25 @@
     "18122285257821160": "n2026-12-23-0600"
   },
   "_health": {
-    "last_sent_at": "2026-12-23T08:30:01.171760+00:00",
-    "at": "2026-12-23T08:45:01.864802+00:00",
+    "last_sent_at": "2026-12-23T01:28:17.930089+00:00",
+    "at": "2026-12-23T08:46:20.563768+00:00",
     "mode": "live",
-    "waiting": {},
-    "waiting_total": 0,
+    "waiting": {
+      "n2026-12-03-0600": 2
+    },
+    "waiting_total": 2,
     "unmatched_posts": [],
     "posts_read": 163,
     "posts_with_rule": 163,
-    "problems": [],
+    "problems": [
+      "a keyword comment has been waiting 2.2 hours; 2 waiting across 1 post(s), worst: n2026-12-03-0600 (2)"
+    ],
     "queue_left": 0,
     "inbox_waiting": 3,
-    "oldest_waiting_at": null,
-    "oldest_waiting_hours": 0.0,
-    "swept_all_posts": true
+    "oldest_waiting_at": "2026-12-23T06:34:32+0000",
+    "oldest_waiting_hours": 2.2,
+    "swept_all_posts": true,
+    "alerted_at": "2026-12-23T08:46:20.563768+00:00"
   },
   "_thanked": {
     "18130502443748401": {
@@ -32190,10 +32206,12 @@
     "17902123566412429": 1,
     "18103094729388049": 1,
     "17871000777675712": 1,
-    "17956286841057217": 1
+    "17956286841057217": 1,
+    "18122980640012335": 1,
+    "18099850307683298": 1
   },
   "_desk": {
-    "at": "2026-12-23T08:45:01.864802+00:00",
+    "at": "2026-12-23T08:46:20.563768+00:00",
     "items": [],
     "posts": {}
   },
@@ -33178,7 +33196,7 @@
     "18117761483134157": "2026-12-03T17:40:26.267323+00:00",
     "18149777704598770": "2026-12-05T08:07:02.760670+00:00"
   },
-  "_alerted_dm": "2026-12-23T08:00:01.580679+00:00",
+  "_alerted_dm": "2026-12-23T08:46:20.563768+00:00",
   "18135383341710257": {
     "18097620227542206": {
       "user": "farshidjenabi",
