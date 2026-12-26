@@ -21233,16 +21233,22 @@
     }
   },
   "_report": {
-    "at": "2026-12-26T05:21:51.464440+00:00",
+    "at": "2026-12-26T05:22:41.936612+00:00",
     "mode": "live",
-    "sent": 1,
-    "failed": 0,
+    "sent": 0,
+    "failed": 1,
     "skipped": 0,
     "inbox_sent": 0,
     "bounce_backlog": 0,
     "queue_replies": 0,
     "thanks": 0,
-    "failures": []
+    "failures": [
+      {
+        "post": "n2026-12-03-0600",
+        "user": "made.by.haniye",
+        "error": "POST /me/messages -> HTTP 500: {\"error\":{\"message\":\"The comment you are trying to reply to, already has a reply.\",\"type\":\"IGApiException\",\"code\":-1,\"error_subcode\":2534023,\"fbtrace_id\":\"ANc9LG6NhJo5UiJFba0cPW6\"}}"
+      }
+    ]
   },
   "18098287586435729": {
     "18368066743301055": {
@@ -26452,11 +26458,13 @@
     "18478471201136002": "n2026-12-25-0600"
   },
   "_health": {
-    "last_sent_at": "2026-12-26T05:21:51.464440+00:00",
-    "at": "2026-12-26T05:21:51.464440+00:00",
+    "last_sent_at": "2026-12-25T22:20:40.401704+00:00",
+    "at": "2026-12-26T05:22:41.936612+00:00",
     "mode": "live",
-    "waiting": {},
-    "waiting_total": 0,
+    "waiting": {
+      "n2026-12-03-0600": 1
+    },
+    "waiting_total": 1,
     "unmatched_posts": [
       {
         "id": "17916900426583860",
@@ -26467,12 +26475,13 @@
     "posts_read": 165,
     "posts_with_rule": 165,
     "problems": [
+      "1 keyword comments waiting and nothing sent for 2+ hours: {'n2026-12-03-0600': 1}",
       "1 post(s) ask for a keyword but have no DM rule: Do you rinse after brushing?\nDon't. Rinsing washes the fluor"
     ],
     "queue_left": 0,
     "inbox_waiting": 1,
-    "oldest_waiting_at": null,
-    "oldest_waiting_hours": 0.0,
+    "oldest_waiting_at": "2026-12-26T05:07:04+0000",
+    "oldest_waiting_hours": 0.26,
     "swept_all_posts": true,
     "alerted_at": "2026-12-25T18:04:28.338100+00:00"
   },
@@ -32204,10 +32213,11 @@
     "17956286841057217": 1,
     "18122980640012335": 1,
     "18099850307683298": 1,
-    "18115358930622983": 1
+    "18115358930622983": 1,
+    "18115896968352237": 1
   },
   "_desk": {
-    "at": "2026-12-26T05:21:51.464440+00:00",
+    "at": "2026-12-26T05:22:41.936612+00:00",
     "items": [],
     "posts": {}
   },
