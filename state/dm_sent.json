@@ -21233,9 +21233,9 @@
     }
   },
   "_report": {
-    "at": "2026-12-28T06:49:48.196790+00:00",
+    "at": "2026-12-28T07:04:48.972103+00:00",
     "mode": "live",
-    "sent": 0,
+    "sent": 1,
     "failed": 0,
     "skipped": 0,
     "inbox_sent": 0,
@@ -23357,6 +23357,20 @@
       "uid": "4644498962431411",
       "rule": "n2026-12-03-0600",
       "at": "2026-12-19T13:51:37.989300+00:00"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTI3NjA4MTgxMzA1MTA3MDozMzE3NTM3Njk3Njg3NDQyNjg2NDYwMzkwMjMyMjQwOTQ3MgZDZD": {
+      "user": "opal1.4044",
+      "uid": "1130164596245655",
+      "rule": "n2026-12-26-0600",
+      "at": "2026-12-28T07:04:48.972103+00:00",
+      "skipped": "already has it"
+    },
+    "aWdfZAG1faXRlbToxOklHTWVzc2FnZAUlEOjE3ODQxNDYyODU3NzIyMTQwOjM0MDI4MjM2Njg0MTcxMDMwMTI0NDI1OTI3NjA4MTgxMzA1MTA3MDozMzE3NTM3NzA0NDA2MjMwMTgyODAwMTQwMTIxMDQwNDg2NAZDZD": {
+      "user": "opal1.4044",
+      "uid": "1130164596245655",
+      "rule": "n2026-12-26-0600",
+      "at": "2026-12-28T07:04:48.972103+00:00",
+      "skipped": "already has it"
     }
   },
   "18630278164012008": {
@@ -26455,8 +26469,8 @@
     "17961253788300377": "n2026-12-28-0600"
   },
   "_health": {
-    "last_sent_at": "2026-12-28T05:49:48.872160+00:00",
-    "at": "2026-12-28T06:49:48.196790+00:00",
+    "last_sent_at": "2026-12-28T07:04:48.972103+00:00",
+    "at": "2026-12-28T07:04:48.972103+00:00",
     "mode": "live",
     "waiting": {},
     "waiting_total": 0,
@@ -32224,7 +32238,7 @@
     "18459669508133699": 1
   },
   "_desk": {
-    "at": "2026-12-28T06:49:48.196790+00:00",
+    "at": "2026-12-28T07:04:48.972103+00:00",
     "items": [],
     "posts": {}
   },
@@ -75495,6 +75509,11 @@
       "user": "_dark_majesty_369",
       "at": "2026-12-28T05:49:48.872160+00:00",
       "c_at": "2026-12-28T05:36:55+0000"
+    },
+    "17986162209132326": {
+      "user": "opal1.4044",
+      "at": "2026-12-28T07:04:48.972103+00:00",
+      "c_at": "2026-12-28T06:51:28+0000"
     }
   },
   "18043131314900486": {
