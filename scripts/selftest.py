@@ -130,7 +130,24 @@ def main():
     check("asked-word rule ignores older posts", pick("📩 کلمه‌ی «تست» رو کامنت کن", "2026-11-10T06:00:00+0000") is None)
     check("asked-word rule needs a call to comment", pick("«تست»", "2026-11-20T06:00:00+0000") is None)
     dm_reply.RULES = saved
-    dm_reply.load_rules()
+    rules, exclude = dm_reply.load_rules()
+
+    # The English word gets the English DM, the Farsi word the Farsi one (29 Dec 2026)
+    long_en = [f"{rid} ({len(m)})" for rid, (_, m) in dm_reply.ENGLISH.items() if len(m) > dm_reply.MAX_DM_CHARS]
+    check("every English DM fits too", not long_en, ", ".join(long_en))
+    wrong = []
+    for _, kws, msg, rid in rules:
+        if rid not in dm_reply.ENGLISH:
+            continue
+        en_kws, en_msg = dm_reply.ENGLISH[rid]
+        for k in kws:
+            want = en_msg if k in en_kws else msg
+            for t in (k, k.upper(), k + " 🙏", k + "!"):
+                if not dm_reply.matches(t, kws, exclude) or dm_reply.dm_for(rid, kws, msg, t) != want:
+                    wrong.append(f"{rid} {t}")
+        if any("\u0600" <= ch <= "\u06ff" for ch in en_msg):
+            wrong.append(f"{rid}: Farsi in the English DM")
+    check("each word gets the DM in its own language", not wrong, ", ".join(wrong))
 
     httpd.shutdown()
     shutil.rmtree(work, ignore_errors=True)

@@ -167,7 +167,7 @@ def items():
             continue
         post = dict(posts.get(it["media"], {}))
         kws, msg = msgs.get(it.get("rule"), ([post.get("keyword", "")], ""))
-        post["message"] = msg
+        post["message"] = job.dm_for(it.get("rule"), kws, msg, it["text"])
         post["keyword"] = post.get("keyword") or (kws[0] if kws else "")
         g = dc.group_of(it["text"], post["keyword"], near)
         if auto["groups"].get(g, {}).get("on"):
@@ -608,7 +608,7 @@ def failed():
             except (ValueError, TypeError):
                 age_days = 99
             out.append({"id": cid, "media": mid, "post": rid, "title": title or old_rules.get(rid, ""),
-                        "keyword": kws[0] if kws else "", "message": msg, "user": r.get("user", ""),
+                        "keyword": kws[0] if kws else "", "message": job.dm_for(rid, kws, msg, r.get("text", "")), "user": r.get("user", ""),
                         "text": r.get("text", ""), "at": r.get("at", ""), "reason": reason_of(r["failed"]),
                         "bounced": bool(r.get("bounced")), "can_dm": age_days < 6.8 and bool(msg),
                         "got_later": got_later, "queued": cid in queued,

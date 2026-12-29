@@ -76,6 +76,11 @@ PUBLIC_REPLIES = [
     "دایرکتت رو ببین، اونجاست ✨",
     "تو دایرکت منتظرته 📩",
 ]
+PUBLIC_REPLIES_EN = [
+    "Just sent it, check your DMs 📩",
+    "It's in your DMs 🌱",
+    "Sent! Have a look at your DMs ✨",
+]
 BOUNCE_CODE = "2534001"      # inbox closed to pages / thread deleted: retrying never helps
 # Follow gate, 26 Nov 2026 (Ehsan, like Higgsfield): with config dm.gate on, the
 # comment gets a short DM with a button instead of the content. The tap goes to
@@ -85,7 +90,9 @@ GATE_BUTTON = "بفرستش برام 📩"
 INBOX_HOURS = 24             # Instagram's reply window for a message they sent us
 
 
-def bounce_text(keyword):
+def bounce_text(keyword, english=False):
+    if english:
+        return f"We couldn't send it, your DMs are closed to pages 🙏 Send us a DM with the word {keyword.upper()} and we'll reply with it"
     return f"نشد برات بفرستم، دایرکتت برای پیج‌ها بسته‌ست 🙏 یه دایرکت «{keyword}» بهمون بده تا برات بفرستیم"
 
 
@@ -176,6 +183,9 @@ def save(path, data):
 
 
 GREETING = "سلام! مرسی که کامنت گذاشتی 😊"
+GREETING_EN = "Hi! Thanks for your comment 😊"
+GREETINGS_EN = [GREETING_EN, "Hi! Thank you for commenting 😊", "Hi 👋 Thanks for commenting!",
+                "Hello! Thanks for your comment 🌱", "Hello! Thank you for your comment ✨"]
 GREETINGS = [GREETING, "سلام! ممنون از کامنتت 😊", "سلام 👋 مرسی که کامنت گذاشتی!",
              "سلام! خوشحالم که کامنت گذاشتی 🌱", "سلام! مرسی از کامنتت ✨"]
 
@@ -185,9 +195,12 @@ def vary(msg):
     private replies in a row is what Meta throttles with HTTP 500 code 1."""
     if msg.startswith(GREETING):
         return random.choice(GREETINGS) + msg[len(GREETING):]
+    if msg.startswith(GREETING_EN):
+        return random.choice(GREETINGS_EN) + msg[len(GREETING_EN):]
     return msg
 
 
+ENGLISH = {}   # rule id -> (English keywords, English message) for rules that have both languages
 ASKED = {}   # rule id -> (asked word, earliest post time) for rules matched by the asked word
 
 
@@ -199,10 +212,13 @@ def load_rules():
     old = load(RULES, {"rules": [], "exclude": []})
     exclude = old.get("exclude", [])
     ASKED.clear()
+    ENGLISH.clear()
     for r in old.get("rules", []):
         out.append((r.get("caption_starts", ""), r["keywords"], r["message"], r["id"]))
         if r.get("asked") and not r.get("caption_starts"):
             ASKED[r["id"]] = (r["asked"], r.get("after", ""))
+        if r.get("message_en") and r.get("keywords_en"):
+            ENGLISH[r["id"]] = (r["keywords_en"], r["message_en"])
     for d in sorted(glob.glob(os.path.join(CONTENT, "*", "dm.json"))):
         folder = os.path.dirname(d)
         cap_path = os.path.join(folder, "caption.txt")
@@ -214,6 +230,33 @@ def load_rules():
         if dm.get("dm_single") and dm.get("keywords"):
             out.append((first[:40], dm["keywords"], dm["dm_single"], os.path.basename(folder)))
     return out, exclude
+
+
+def wants_english(rid, kws, text):
+    """True when a comment used the post's English word, so it gets the English DM
+    (Ehsan, 29 Dec 2026: GLASS gets English, «استکان» gets Farsi). keywords_en is a
+    subset of keywords. The Farsi word wins if both are there. A Latin misspelling
+    goes to the closest word."""
+    if rid not in ENGLISH:
+        return False
+    t, words = norm(text), tokens(text)
+    en = [norm(k) for k in ENGLISH[rid][0]]
+    fa = [k for k in map(norm, kws) if k not in en]
+
+    def exact(ks):
+        return any(k in words if len(k) <= 3 else k in t for k in ks)
+    if exact(fa):
+        return False
+    if exact(en):
+        return True
+    if any("\u0600" <= ch <= "\u06ff" for ch in t):
+        return False                     # written in Farsi, no English word in it
+    return min(edit_distance(t, k) for k in en) <= min((edit_distance(t, k) for k in fa), default=99)
+
+
+def dm_for(rid, kws, msg, text):
+    """The DM text for this comment or message, in the language of the word it used."""
+    return ENGLISH[rid][1] if wants_english(rid, kws, text) else msg
 
 
 def asked_words(caption):
@@ -451,7 +494,10 @@ def run(ig, cfg, state, now, log=print, checkpoint=None):
                 continue
             if not sending:
                 break                    # budget spent: this post is only being counted now
-            if len(msg) > MAX_DM_CHARS:
+            english = wants_english(rid, kws, c.get("text", ""))
+            text = dm_for(rid, kws, msg, c.get("text", ""))
+            word = ENGLISH[rid][0][0] if english else kws[0]
+            if len(text) > MAX_DM_CHARS:
                 # Too long: Instagram would refuse it and the person would wrongly be told
                 # their inbox is closed. Leave the comment waiting; health() raises the alert.
                 continue
@@ -466,7 +512,7 @@ def run(ig, cfg, state, now, log=print, checkpoint=None):
                 if (cfg.get("dm") or {}).get("gate"):
                     ig.private_reply_button(c["id"], rid)
                 else:
-                    ig.private_reply(c["id"], vary(msg))
+                    ig.private_reply(c["id"], vary(text))
             except IGError as e:
                 errors += 1
                 streak += 1
@@ -484,19 +530,21 @@ def run(ig, cfg, state, now, log=print, checkpoint=None):
                     # them to DM the keyword, so nobody is left without an answer.
                     done[c["id"]] = {"user": user, "at": now.isoformat(), "failed": err, "tries": tries.pop(c["id"]),
                                      "c_at": c.get("timestamp", ""), "text": (c.get("text") or "")[:120]}
-                    bounce(ig, c["id"], done[c["id"]], kws[0], now, log, rid)
+                    bounce(ig, c["id"], done[c["id"]], word, now, log, rid, english)
                 time.sleep(SEND_GAP_S * 3)
                 continue
             streak = 0
             # c_at added 9 Nov 2026: without it the comment-to-DM wait cannot be measured.
             done[c["id"]] = {"user": user, "at": now.isoformat(), "c_at": c.get("timestamp", "")}
+            if english:
+                done[c["id"]]["lang"] = "en"
             users_done.add(user)
             sends += 1
             if checkpoint:
                 checkpoint()
             log(f"DM sent {rid} @{user}")
             try:
-                ig.public_reply(c["id"], random.choice(PUBLIC_REPLIES))
+                ig.public_reply(c["id"], random.choice(PUBLIC_REPLIES_EN if english else PUBLIC_REPLIES))
             except IGError as e:
                 done[c["id"]]["public_failed"] = str(e)[:200]
                 log(f"public reply failed {rid} @{user}: {e}")
@@ -540,7 +588,8 @@ def run(ig, cfg, state, now, log=print, checkpoint=None):
                         "queue_replies": queue_sent, "thanks": thanked,
                         "failures": failures[:20]}
     log(f"done: {sends} sent, {errors} failed, {skipped} skipped, {inbox_sent} answered from the inbox")
-    too_long = sorted({f"{r[3]} ({len(r[2])})" for _, r in active if len(r[2]) > MAX_DM_CHARS})
+    too_long = sorted({f"{r[3]} ({len(text)})" for _, r in active
+                       for text in (r[2], ENGLISH.get(r[3], ([], ""))[1]) if len(text) > MAX_DM_CHARS})
     alert = health(state, now, mode, sends + inbox_sent, waiting, unmatched,
                    posts_read, len(active), log, too_long, oldest)
     # Fail the job (GitHub then emails the owner) when sending is broken
@@ -624,7 +673,7 @@ def auto_items(state, now, log):
         elif g == "tip":
             kind, text = "thanks", desk_common.TIP_REPLIES[len(out) % len(desk_common.TIP_REPLIES)]
         elif msg and now - at < timedelta(days=7):
-            kind, text = "dm", msg
+            kind, text = "dm", dm_for(it.get("rule"), kws, msg, it["text"])
         else:
             kind, text = "nudge", "یه دایرکت «%s» بهمون بده تا برات بفرستیم 📩" % kw
         out.append({"id": it["id"], "media": it["media"], "user": it["user"], "kind": kind, "text": text,
@@ -664,7 +713,8 @@ def run_queue(ig, state, own, mode, now, log, extra=()):
                 if item.get("media"):
                     state.setdefault(item["media"], {})[cid] = {"user": item.get("user", ""), "at": now.isoformat(), "via": "desk"}
                 try:
-                    ig.public_reply(cid, random.choice(PUBLIC_REPLIES))
+                    ig.public_reply(cid, random.choice(
+                        PUBLIC_REPLIES_EN if item["text"].startswith(GREETING_EN) else PUBLIC_REPLIES))
                 except IGError:
                     pass
             else:
@@ -985,10 +1035,10 @@ def forget_retryable(state):
                 del recs[cid]
 
 
-def bounce(ig, comment_id, rec, keyword, now, log, rid):
+def bounce(ig, comment_id, rec, keyword, now, log, rid, english=False):
     """Public threaded reply when the DM could not be delivered. Once per comment."""
     try:
-        ig.public_reply(comment_id, bounce_text(keyword))
+        ig.public_reply(comment_id, bounce_text(keyword, english))
         rec["bounced"] = now.isoformat()
         log(f"bounce reply left {rid} @{rec.get('user')}")
     except IGError as e:
@@ -1028,6 +1078,7 @@ def answer_inbox(ig, state, active, own, exclude, mode, since, now, budget, log)
             if not hit:
                 continue
             m, kws, msg, rid = hit
+            msg = dm_for(rid, kws, msg, mm.get("message", ""))
             if m["id"] not in got:
                 got[m["id"]] = {v.get("user") for v in state.get(m["id"], {}).values() if "failed" not in v}
             if user in got[m["id"]] or any(v.get("uid") == uid and v.get("rule") == rid and "failed" not in v
