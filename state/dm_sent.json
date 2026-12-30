@@ -21233,7 +21233,7 @@
     }
   },
   "_report": {
-    "at": "2026-12-30T15:18:02.943500+00:00",
+    "at": "2026-12-30T15:33:02.878035+00:00",
     "mode": "live",
     "sent": 0,
     "failed": 0,
@@ -26471,28 +26471,19 @@
   },
   "_health": {
     "last_sent_at": "2026-12-30T12:16:19.943205+00:00",
-    "at": "2026-12-30T15:18:02.943500+00:00",
+    "at": "2026-12-30T15:33:02.878035+00:00",
     "mode": "live",
     "waiting": {},
     "waiting_total": 0,
-    "unmatched_posts": [
-      {
-        "id": "17916900426583860",
-        "caption": "Do you rinse after brushing?\nDon't. Rinsing washes the fluor",
-        "asks_for": ""
-      }
-    ],
+    "unmatched_posts": [],
     "posts_read": 169,
     "posts_with_rule": 169,
-    "problems": [
-      "1 post(s) ask for a keyword but have no DM rule: Do you rinse after brushing?\nDon't. Rinsing washes the fluor"
-    ],
+    "problems": [],
     "queue_left": 0,
     "inbox_waiting": 1,
     "oldest_waiting_at": null,
     "oldest_waiting_hours": 0.0,
-    "swept_all_posts": true,
-    "alerted_at": "2026-12-30T06:29:34.401849+00:00"
+    "swept_all_posts": true
   },
   "_thanked": {
     "18130502443748401": {
@@ -32239,7 +32230,7 @@
     "18459669508133699": 1
   },
   "_desk": {
-    "at": "2026-12-30T15:18:02.943500+00:00",
+    "at": "2026-12-30T15:33:02.878035+00:00",
     "items": [],
     "posts": {}
   },
